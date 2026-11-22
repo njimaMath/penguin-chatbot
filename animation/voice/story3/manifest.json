@@ -1,0 +1,923 @@
+{
+  "54_02_chick": {
+    "file": "voice/story1_poe_v3/51_02_chick.mp3",
+    "sha256": "14a3aee5777e9fa3457205f34e9b78509d3ab997e0574161007db4377edfa27d",
+    "text": "次回も、ほとんど確実に見てね！",
+    "reading": "じかいも、ほとんどかくじつに、みてね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, happily] じかいも、ほとんどかくじつに……みてね！"
+  },
+  "02_01_chick": {
+    "file": "voice/story3/japanese-poe/02_01_chick.mp3",
+    "sha256": "9ec90c6a1b413b08684e4a880e40a597e4a34ae57e0467e9abf8fda94a637db1",
+    "text": "ケロくん、毎晩どこへ行ってるんだろう……今夜こそ、つきとめる！",
+    "reading": "けろくん、まいばんどこへいってるんだろう……こんやこそ、つきとめる！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくん、まいばんどこへいってるんだろう……こんやこそ、つきとめる！"
+  },
+  "03_01_frog": {
+    "file": "voice/story3/03_01_frog.mp3",
+    "sha256": "3612126ab0f0ad1450a730c4a5874e64476ac9f9ef68e52b9345c155312b0f86",
+    "text": "……ここ、どこケロ？",
+    "reading": "……ここ、どこけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "……ここ、どこけろ？"
+  },
+  "04_01_chick": {
+    "file": "voice/story3/japanese-poe/04_01_chick.mp3",
+    "sha256": "dc75d15e73ffc4b3a960cca1c2c52e78306b4866bcd781fee4d253aabcb1866c",
+    "text": "あっ、待って……！ ……ぼくも、ここどこ！？",
+    "reading": "あっ、まって……！ ……ぼくも、ここどこ！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "あっ、まって……！ ……ぼくも、ここどこ！？"
+  },
+  "06_01_chick": {
+    "file": "voice/story3/japanese-poe/06_01_chick.mp3",
+    "sha256": "9ede9befcdb28b61e596eae152a6aae599f7ab28f4622d9278f161199943ce1a",
+    "text": "捜査の結果……迷子はぼくでした",
+    "reading": "そうさのけっか……まいごはぼくでした。",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "そうさのけっか……まいごはぼくでした。"
+  },
+  "08_01_chick": {
+    "file": "voice/story3/japanese-poe/08_01_chick.mp3",
+    "sha256": "b95e34920b0d3ff2ae667f874080882d2c807e454f7d97ad9b86ac00e9c3d62f",
+    "text": "ケロくん！ 毎晩でたらめに跳んで、毎朝ちゃんとおうちにいるなんて、どういうこと！？",
+    "reading": "けろくん！ まいばんでたらめにとんで、まいあさちゃんとおうちにいるなんて、どういうこと！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくん！ まいばんでたらめにとんで、まいあさちゃんとおうちにいるなんて、どういうこと！？"
+  },
+  "09_01_frog": {
+    "file": "voice/story3/09_01_frog.mp3",
+    "sha256": "58641d0ca9e1c92c251efea59352af62a29d50bcb83cde919425509165440f38",
+    "text": "どっちに跳ぶかは、このルーレットで決めてるケロ。帰り道なんて、考えたことないケロ",
+    "reading": "どっちにとぶかは、このるーれっとできめてるけろ。かえりみちなんて、かんがえたことないけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "どっちにとぶかは、このるーれっとできめてるけろ。かえりみちなんて、かんがえたことないけろ。"
+  },
+  "10_01_bear": {
+    "file": "voice/story3/japanese-poe/10_01_bear.mp3",
+    "sha256": "42144191e6323263844037764b491d79fb26128610476d365adba56048c0e7b4",
+    "text": "運がいいだけだ！ 俺なら、一晩で迷子になる自信があるぞ！",
+    "reading": "うんがいいだけだ！ おれなら、ひとばんでまいごになるじしんがあるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "うんがいいだけだ！ おれなら、ひとばんでまいごになるじしんがあるぞ！"
+  },
+  "10_02_rabbit": {
+    "file": "voice/story3/edits/10_02_rabbit-8dd295b995.wav",
+    "sha256": "5d50fb44e8aba49c850ceb6b383b75a721ca0c1232585a130bfe3fbcc75e8832",
+    "text": "そこ、自信をもつところじゃないです……",
+    "reading": "そこ、じしんをもつところじゃないです……",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "そこ、じしんをもつところじゃないです……",
+    "edit": {
+      "source": "voice/story3/10_02_rabbit.mp3",
+      "source_sha256": "7c06d4f17fa143a53888cd6b0ad54963cd429f75254bb4875a507a9111024085",
+      "segments": [
+        [
+          0,
+          2.28
+        ]
+      ],
+      "reason": "Remove the improvised extra ending after the complete scripted line"
+    }
+  },
+  "11_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/11_01_blue_bird.mp3",
+    "sha256": "25c498d2f5bd7c16a688f6cddd4d9c2c6825bac47155d330ba83d33ef905c0e3",
+    "text": "ただいまっ！ 空のもっと上まで行ってきたよっ！ はちみつの崖は、なかったけどっ",
+    "reading": "ただいまっ！ そらのもっとうえまでいってきたよっ！ はちみつのがけは、なかったけどっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ただいまっ！ そらのもっとうえまでいってきたよっ！ はちみつのがけは、なかったけどっ。"
+  },
+  "12_02_blue_bird": {
+    "file": "voice/story3/japanese-poe/12_02_blue_bird.mp3",
+    "sha256": "58b0b94a65dbb87abe6e76cd724f4004531e1f12d4fe9388e6937e6320d59906",
+    "text": "まっすぐ上がって、まっすぐ下りただけだもんっ",
+    "reading": "まっすぐあがって、まっすぐおりただけだもんっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "まっすぐあがって、まっすぐおりただけだもんっ。"
+  },
+  "14_01_frog": {
+    "file": "voice/story3/14_01_frog.mp3",
+    "sha256": "c61a71da9ddda8566c159723be6e0c646790dbb598729712b46cd3a62b38eb70",
+    "text": "池は平らだから……2次元ケロ？",
+    "reading": "いけはたいらだから……にじげんけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "いけはたいらだから……にじげんけろ？"
+  },
+  "15_01_chick": {
+    "file": "voice/story3/japanese-poe/15_01_chick.mp3",
+    "sha256": "8032b1c6dbf89cc25ea6f703bc9039ae08867c17cb91dd31f6d72e5c90c96ef2",
+    "text": "表なら右、裏なら左ね！ スタートは、このお花の石！",
+    "reading": "おもてならみぎ、うらならひだりね！ すたーとは、このおはなのいし！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "おもてならみぎ、うらならひだりね！ すたーとは、このおはなのいし！"
+  },
+  "16_01_bear": {
+    "file": "voice/story3/japanese-poe/16_01_bear.mp3",
+    "sha256": "08e02e611c8b6c3110934032242ad03e957d6a7b030d6eefc2a5a38f2abce5eb",
+    "text": "賭けてもいい。一度離れたら、もう戻ってこないぞ！",
+    "reading": "かけてもいい。いちどはなれたら、もうもどってこないぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かけてもいい。いちどはなれたら、もうもどってこないぞ！"
+  },
+  "16_02_rabbit": {
+    "file": "voice/story3/16_02_rabbit.mp3",
+    "sha256": "4c4538f37d2d465f761613e58fac717b9f97662103ff5af70d102229ccae5384",
+    "text": "ゴローさん、賭けはもうこりごりなんですよね？",
+    "reading": "ごろーさん、かけはもうこりごりなんですよね？",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ごろーさん、かけはもうこりごりなんですよね？"
+  },
+  "16_03_bear": {
+    "file": "voice/story3/japanese-poe/16_03_bear.mp3",
+    "sha256": "a82554fe880563f1bd504c593e2497dfbedbba629e08ca9554d76a56031ca318",
+    "text": "……い、今のは、なしだ",
+    "reading": "……い、いまのは、なしだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "……い、いまのは、なしだ。"
+  },
+  "17_01_chick": {
+    "file": "voice/story3/japanese-poe/17_01_chick.mp3",
+    "sha256": "746011f605a9e1d0444b202adee54936e474b796d673ef288f80f285add783aa",
+    "text": "戻ってきたー！",
+    "reading": "もどってきたー！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "もどってきたー！"
+  },
+  "17_02_bear": {
+    "file": "voice/story3/japanese-poe/17_02_bear.mp3",
+    "sha256": "4fe33668ac2cd3a42b683e55f439806dbdb90052f0dff3ec4ab181897ec569aa",
+    "text": "ぐぬぬ……たまたまだ！",
+    "reading": "ぐぬぬ……たまたまだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ぐぬぬ……たまたまだ！"
+  },
+  "21_01_bear": {
+    "file": "voice/story3/japanese-poe/21_01_bear.mp3",
+    "sha256": "4489be85a15a57c2e8259c00f34e79d4c92d7027699e7c894ee33ecec6f26507",
+    "text": "ほらみろ！ 小さくなるなら、そのうち帰れなくなる！",
+    "reading": "ほらみろ！ ちいさくなるなら、そのうちかえれなくなる！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ほらみろ！ ちいさくなるなら、そのうちかえれなくなる！"
+  },
+  "22_02_chick": {
+    "file": "voice/story3/japanese-poe/22_02_chick.mp3",
+    "sha256": "06037566be892df2697e97ff93195259e9d76f19b6f884aa8876f107247171d4",
+    "text": "帰ってきた回数は、灯ったランタンの数だね！",
+    "reading": "かえってきたかいすうは、ともったらんたんのかずだね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かえってきたかいすうは、ともったらんたんのかずだね！"
+  },
+  "24_02_chick": {
+    "file": "voice/story3/japanese-poe/24_02_chick.mp3",
+    "sha256": "0e324463bee822432bd432539665c702f39aaa31d716a8729b527c518945bdf3",
+    "text": "帰ってくる回数の平均が……無限大！ 発散だ！",
+    "reading": "かえってくるかいすうのへいきんが……むげんだい！ はっさんだ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かえってくるかいすうのへいきんが……むげんだい！ はっさんだ！"
+  },
+  "27_01_chick": {
+    "file": "voice/story3/japanese-poe/27_01_chick.mp3",
+    "sha256": "f4e3dc91b26a574c9a246535c70f07da73028286d226e2d701c1a81a4262aaad",
+    "text": "でも、帰ってくる回数の平均は、無限大だった……！ だから、帰る確率は1！",
+    "reading": "でも、かえってくるかいすうのへいきんは、むげんだいだった……！ だから、かえるかくりつはいち！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でも、かえってくるかいすうのへいきんは、むげんだいだった……！ だから、かえるかくりつはいち！"
+  },
+  "27_02_bear": {
+    "file": "voice/story3/japanese-poe/27_02_bear.mp3",
+    "sha256": "027e018c6ae607ab44044625524cd69efb4474cc02a54c1164b0a1e7ccb42126",
+    "text": "なにぃっ！？",
+    "reading": "なにぃっ！？",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "なにぃっ！？"
+  },
+  "30_01_chick": {
+    "file": "voice/story3/japanese-poe/30_01_chick.mp3",
+    "sha256": "299027aa63b80ba6ff3aece752d5e9b8689798a8bcd93718a24b8017e94cde92",
+    "text": "でも、4方向もあると、数えるのがたいへんそう……",
+    "reading": "でも、よんほうこうもあると、かぞえるのがたいへんそう……",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でも、よんほうこうもあると、かぞえるのがたいへんそう……"
+  },
+  "33_01_frog": {
+    "file": "voice/story3/33_01_frog.mp3",
+    "sha256": "ea53b26dc1e7db20a76df1e49d20fcb52e3f2ff903e3de08a9c140bc99360576",
+    "text": "6歩目は、uだけ帰っても、だめケロ？",
+    "reading": "ろっぽめは、ゆーだけかえっても、だめけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ろっぽめは、ゆーだけかえっても、だめけろ？"
+  },
+  "35_01_chick": {
+    "file": "voice/story3/japanese-poe/35_01_chick.mp3",
+    "sha256": "eb0102f8080e4bd70f3d5453b01bac913bb25ca7d188452bc7e184310008b126",
+    "text": "調和級数だ！ 2個、4個、8個とまとめると、どのまとまりも2分の1より大きい。だから、どこまでも大きくなる！",
+    "reading": "ちょうわきゅうすうだ！ にこ、よんこ、はっことまとめると、どのまとまりもにぶんのいちよりおおきい。だから、どこまでもおおきくなる！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ちょうわきゅうすうだ！ にこ、よんこ、はっことまとめると、どのまとまりもにぶんのいちよりおおきい。だから、どこまでもおおきくなる！"
+  },
+  "36_01_bear": {
+    "file": "voice/story3/japanese-poe/36_01_bear.mp3",
+    "sha256": "de3386df0a0bb3a93e55b969afce26e6e3e33838926445a47d6ec1e07fe7e627",
+    "text": "1万歩で、3回足らず！？ おそすぎるぞ！",
+    "reading": "いちまんぽで、さんかいたらず！？ おそすぎるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "いちまんぽで、さんかいたらず！？ おそすぎるぞ！"
+  },
+  "37_01_frog": {
+    "file": "voice/story3/37_01_frog.mp3",
+    "sha256": "7d42e2c01e72eda6fd0aac7e8ae8e13a9039794926f2a385d7e93bcc08e47af1",
+    "text": "調和級数が、ぼくをおうちに帰してくれてたケロ",
+    "reading": "ちょうわきゅうすうが、ぼくをおうちにかえしてくれてたけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ちょうわきゅうすうが、ぼくをおうちにかえしてくれてたけろ。"
+  },
+  "38_01_chick": {
+    "file": "voice/story3/japanese-poe/38_01_chick.mp3",
+    "sha256": "dbe18d6903152e8859390152a11fdc1514fc4e1ac15cb0a361b59365d831e20c",
+    "text": "じゃあ、もし全部足しても、有限だったら？",
+    "reading": "じゃあ、もしぜんぶたしても、ゆうげんだったら？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "じゃあ、もしぜんぶたしても、ゆうげんだったら？"
+  },
+  "40_01_chick": {
+    "file": "voice/story3/japanese-poe/40_01_chick.mp3",
+    "sha256": "f312deb027098ceab1dec9fb23b497b34e2ce35b4ef64af6fdbcdc6aecef1c58",
+    "text": "じゃあ、和が無限なら、無限回起きるの？",
+    "reading": "じゃあ、わがむげんなら、むげんかいおきるの？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "じゃあ、わがむげんなら、むげんかいおきるの？"
+  },
+  "41_01_chick": {
+    "file": "voice/story3/japanese-poe/41_01_chick.mp3",
+    "sha256": "ce72f7971def66a7aafd4cce698b980885dd909a8449693ecc76a286ab3b4cb7",
+    "text": "ケロくんは、毎朝ちゃんと帰ってくるから、安心ですね！",
+    "reading": "けろくんは、まいあさちゃんとかえってくるから、あんしんですね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくんは、まいあさちゃんとかえってくるから、あんしんですね！"
+  },
+  "46_01_frog": {
+    "file": "voice/story3/46_01_frog.mp3",
+    "sha256": "d1fe9f79e681a32d2d1e42dffadda4b607b5fab83ec7f264e7f2bed7b161dd23",
+    "text": "な、なるべく早く帰るケロ！！",
+    "reading": "な、なるべくはやくかえるけろ！！",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "な、なるべくはやくかえるけろ！！"
+  },
+  "47_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/47_01_blue_bird.mp3",
+    "sha256": "c38703a5e4ec80045df58711cd42db6a441543473d901ffb2a8c65e82f3b6df6",
+    "text": "でたらめに飛んでも、ほとんど確実に帰ってこられるの……？ それって、どこまでも冒険できるってことだよねっ！",
+    "reading": "でたらめにとんでも、ほとんどかくじつにかえってこられるの……？ それって、どこまでもぼうけんできるってことだよねっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でたらめにとんでも、ほとんどかくじつにかえってこられるの……？ それって、どこまでもぼうけんできるってことだよねっ！"
+  },
+  "48_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/48_01_blue_bird.mp3",
+    "sha256": "22c5493c1cfd41f1d5f984cffe384b3902e9997deee1bbb56fa18a587b91bdeb",
+    "text": "空なら、ルーレットじゃなくてサイコロっ！ 6つの目で、上・下・前・後・左・右！",
+    "reading": "そらなら、るーれっとじゃなくてさいころっ！ むっつのめで、うえ、した、まえ、うしろ、ひだり、みぎ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "そらなら、るーれっとじゃなくてさいころっ！ むっつのめで、うえ、した、まえ、うしろ、ひだり、みぎ！"
+  },
+  "50_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/50_01_blue_bird.mp3",
+    "sha256": "02f635d2cfa338caffa150c8bc53fcfde5cbf630f8c5284ccd3af9db089f23cf",
+    "text": "いってきまーすっ！",
+    "reading": "いってきまーすっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "いってきまーすっ！"
+  },
+  "54_01_rabbit": {
+    "file": "voice/story3/54_01_rabbit.mp3",
+    "sha256": "6984b1f2d3776fdc9dd8ba28ec8e49e04b965588f0794198d27c3c1238d7f5b4",
+    "text": "ご先祖さま、わたしたち、大丈夫ですよね……？ 次回『うさぎ、ふえるか きえるか』",
+    "reading": "ごせんぞさま、わたしたち、だいじょうぶですよね……？ じかい、うさぎ、ふえるか、きえるか。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ごせんぞさま、わたしたち、だいじょうぶですよね……？ じかい、うさぎ、ふえるか、きえるか。"
+  },
+  "05_01_frog_mom": {
+    "file": "voice/story3/edits/05_01_frog_mom-c4e57445a6.wav",
+    "sha256": "364911bdc98774004f1d70fc2cb30da754ed951fbbfc59fdcb5cd386d19345ff",
+    "text": "おはよう、ケロ",
+    "reading": "おはよう、けろ。",
+    "voice": "Aki - Soft and Calm",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "おはよう、けろ。",
+    "voice_id": "WMgOZbpTeDXopZbv3Zdz",
+    "edit": {
+      "source": "voice/story3/creative/05_01_frog_mom.jp",
+      "source_sha256": "e0192fa67b0fd70257f1fa174199492f7e8f0636f450e1b1c5000200bb5aca65",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Same voice, submitted using the reviewed Japanese text only"
+    }
+  },
+  "12_01_penguin": {
+    "file": "voice/story3/edits/12_01_penguin-1e80f53d3f.wav",
+    "sha256": "d231595439a71cfd7d6b41c26c14cb1a3fab99343bcfaaa99c19f079b7fc8a0d",
+    "text": "……帰ってきたか",
+    "reading": "……かえってきたか。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "……かえってきたか。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/12_01_penguin.jp",
+      "source_sha256": "9d5ca058958732596209a43a85c24bbb4ada006bef75995c145f89bbc32d0d51",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Same voice, submitted using the reviewed Japanese text only"
+    }
+  },
+  "13_01_penguin": {
+    "file": "voice/story3/edits/13_01_penguin-e98463e59d.wav",
+    "sha256": "79b917bb2bebe06e824a25abf3f5a9baf8b552f201d2e84e0187705288ed28d3",
+    "text": "運じゃない。定理だ。……ケロ、きみの池。それ、何次元？",
+    "reading": "うんじゃない。ていりだ。……けろ、きみのいけ。それ、なんじげん？",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "うんじゃない。ていりだ。……けろ、きみのいけ。それ、なんじげん？",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/13_01_penguin.jp",
+      "source_sha256": "4a944a23107138dcefa5deb2b44a9c224185e9b4279af601af4419482ed7d4f3",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Same voice, submitted using the reviewed Japanese text only"
+    }
+  },
+  "14_02_penguin": {
+    "file": "voice/story3/creative/14_02_penguin.wav",
+    "sha256": "e16a9a88e7f649903ec022fe69002bd19cb059a41d169a9f3e9cbcad53cd6c25",
+    "text": "なら、帰れる。でも、まずは1次元。線の上で考えよう",
+    "reading": "なら、かえれる。でも、まずはいちじげん。せんのうえでかんがえよう。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, calmly inviting them into the demonstration] なら、かえれる。でも、まずはいちじげん。せんのうえでかんがえよう。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "18_01_penguin": {
+    "file": "voice/story3/edits/18_01_penguin-fa0986f222.wav",
+    "sha256": "1c8018f77dfc23f7c069864314ac26094d4d2dc056cc578bc03ab639a7eb647e",
+    "text": "1歩ごとに、石の色が入れかわる。だから、花の石に戻れるのは、2歩、4歩、6歩……偶数歩のときだけだ",
+    "reading": "いっぽごとに、いしのいろがいれかわる。だから、はなのいしにもどれるのは、にほ、よんほ、ろっぽ……ぐうすうほのときだけだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "いっぽごとに、いしのいろがいれかわる。だから、はなのいしにもどれるのは、にほ、よんほ、ろっぽ……ぐうすうほのときだけだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/18_01_penguin.jp",
+      "source_sha256": "e7f7acf5febe5cc86d0a0c964b99b2f66a1549f127010f7f067e90ef4b003b57",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Same voice, submitted using the reviewed Japanese text only"
+    }
+  },
+  "19_01_penguin": {
+    "file": "voice/story3/edits/19_01_penguin-0020e18186.wav",
+    "sha256": "f6c9a22e7423954f5be528a15fbc0c2d2ca99f4b3468877e38c5e9c6a1f12cda",
+    "text": "4回投げると、表と裏の並び方は、全部で16通り。そのうち、表と裏が2回ずつなのは6通り。だから、4歩後に花の石にいる確率は、16分の6だ",
+    "reading": "よんかいなげると、おもてとうらのならびかたは、ぜんぶでじゅうろくとおり。そのうち、おもてとうらがにかいずつなのはろくとおり。だから、よんほごにはなのいしにいるかくりつは、じゅうろくぶんのろくだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "よんかいなげると、おもてとうらのならびかたは、ぜんぶでじゅうろくとおり。そのうち、おもてとうらがにかいずつなのはろくとおり。だから、よんほごにはなのいしにいるかくりつは、じゅうろくぶんのろくだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/19_01_penguin.jp",
+      "source_sha256": "25f7ebd95cd8febbf3f626c2b124eee7d0bcd97a474223f2d5b84dff3a9c4b9b",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Same voice, submitted using the reviewed Japanese text only"
+    }
+  },
+  "20_01_penguin": {
+    "file": "voice/story3/creative/20_01_penguin.wav",
+    "sha256": "fb176d6fd5ee0784d4e767c444fa0e3349d7a35ceec6509d05fd2e2bb91ac6a6",
+    "text": "2n歩なら、表と裏がn回ずつ。nが大きくなると、この確率は、だいたいルートパイエヌ分の1。歩くほど、小さくなる",
+    "reading": "にえぬほなら、おもてとうらがえぬかいずつ。えぬがおおきくなると、このかくりつは、だいたいるーとぱいえぬぶんのいち。あるくほど、ちいさくなる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, thoughtful explanation with a small pause before the approximation] にえぬほなら、おもてとうらがえぬかいずつ。えぬがおおきくなると、このかくりつは、だいたいるーとぱいえぬぶんのいち。あるくほど、ちいさくなる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "22_01_penguin": {
+    "file": "voice/story3/edits/22_01_penguin-1ccf68ee6f.wav",
+    "sha256": "0f89c53662320de5596e9b92b053386836b648a0a61a6d2412b63207b5b922bf",
+    "text": "小さくなることと、0になることは違う。数えてみよう。偶数歩ごとにランタンを置いて、そのとき花の石にいたら灯す",
+    "reading": "ちいさくなることと、ぜろになることはちがう。かぞえてみよう。ぐうすうほごとにらんたんをおいて、そのときはなのいしにいたらともす。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, gentle correction, then shows the lanterns] ちいさくなることと、ぜろになることはちがう。かぞえてみよう。ぐうすうほごとにらんたんをおいて、そのときはなのいしにいたらともす。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/22_01_penguin.wav",
+      "source_sha256": "5efc917c2e32a3e1b3830a7227f83d9480eccfaebac87e5cbcc7a56802e13ea5",
+      "segments": [
+        [
+          1.72,
+          null
+        ]
+      ],
+      "reason": "Repeated opening words before the complete take"
+    }
+  },
+  "23_01_penguin": {
+    "file": "voice/story3/creative/23_01_penguin.wav",
+    "sha256": "315f97c0a42015dd5ba0e85942b5675a017057ceb695b1facd2b62cafd2863c5",
+    "text": "灯る数の平均は、ランタン1つずつの、灯る確率を全部足したものになる",
+    "reading": "ともるかずのへいきんは、らんたんひとつずつの、ともるかくりつをぜんぶたしたものになる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, measured explanatory tone] ともるかずのへいきんは、らんたんひとつずつの、ともるかくりつをぜんぶたしたものになる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "24_01_penguin": {
+    "file": "voice/story3/edits/24_01_penguin-5b05a4e1f1.wav",
+    "sha256": "ab199f21aa8c9a87691ddf93e5e596e045d811367cf6877c77d20ba381dead1e",
+    "text": "どの積み木も、2ルートn分の1以上の高さがある。最初のN個を足すと、少なくともルートNの半分になる。Nを大きくすれば、どこまでも大きくなる",
+    "reading": "どのつみきも、にるーとえぬぶんのいちいじょうのたかさがある。さいしょのえぬこをたすと、すくなくともるーとえぬのはんぶんになる。えぬをおおきくすれば、どこまでもおおきくなる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "どのつみきも、にるーとえぬぶんのいちいじょうのたかさがある。さいしょのえぬこをたすと、すくなくともるーとえぬのはんぶんになる。えぬをおおきくすれば、どこまでもおおきくなる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/24_01_penguin.pickup",
+      "source_sha256": "32c9ff4a989a0272d0cde87707eff6adf0f4797a6c1566572806d6dbaba29628",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Pickup without the spoken direction or repeated opening"
+    }
+  },
+  "25_01_penguin": {
+    "file": "voice/story3/creative/25_01_penguin.wav",
+    "sha256": "25b8dba6d4c581eed5775606a9e31b2750f24097a1a35aee30d77b393d51a74d",
+    "text": "いつか帰ってくる確率を考えよう。帰ってきた瞬間、ピヨはスタートと同じ場所にいる。コインは、それまでの結果を覚えていない。だから、もう一度帰ってくる確率も、最初と同じだ",
+    "reading": "いつかかえってくるかくりつをかんがえよう。かえってきたしゅんかん、ぴよはすたーととおなじばしょにいる。こいんは、それまでのけっかをおぼえていない。だから、もういちどかえってくるかくりつも、さいしょとおなじだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, unhurried, leaving a moment after each claim] いつかかえってくるかくりつをかんがえよう。かえってきたしゅんかん、ぴよはすたーととおなじばしょにいる。こいんは、それまでのけっかをおぼえていない。だから、もういちどかえってくるかくりつも、さいしょとおなじだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "26_01_penguin": {
+    "file": "voice/story3/creative/26_01_penguin.wav",
+    "sha256": "bf4c0ee69bc6ee489cb788d5a8a9585874112ded0bdaf58f83e9c430587e1d84",
+    "text": "もし帰る確率が1より小さかったら、帰るたびに、\"もう帰らない\"くじに当たるかもしれない。たとえば帰る確率が0.9なら、回数の平均は9回で止まる",
+    "reading": "もしかえるかくりつがいちよりちいさかったら、かえるたびに、もうかえらないくじにあたるかもしれない。たとえばかえるかくりつがれいてんきゅうなら、かいすうのへいきんはきゅうかいでとまる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, slightly suspenseful, then gives the concrete example] もしかえるかくりつがいちよりちいさかったら、かえるたびに、もうかえらないくじにあたるかもしれない。たとえばかえるかくりつがれいてんきゅうなら、かいすうのへいきんはきゅうかいでとまる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "28_01_penguin": {
+    "file": "voice/story3/edits/28_01_penguin-84029cfdca.wav",
+    "sha256": "45866a49cb7b0a94d7e2badc637a0bdcb9b783c3976458e5b0e2c394438c25be",
+    "text": "1次元では、ほとんど確実に帰ってくる。帰るたびに、またまっさらになるから……何度でも、だ",
+    "reading": "いちじげんでは、ほとんどかくじつにかえってくる。かえるたびに、またまっさらになるから……なんどでも、だ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, reassuring, letting the conclusion settle] いちじげんでは、ほとんどかくじつにかえってくる。かえるたびに、またまっさらになるから……なんどでも、だ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/28_01_penguin.alternate",
+      "source_sha256": "8eac16857671b6d0255c86b45b2cef3f20b18a5e6876657cbaf71d782fa45d02",
+      "segments": [
+        [
+          3.95,
+          null
+        ]
+      ],
+      "reason": "Complete alternate preserves the scripted ending and trims the duplicate opening sentence"
+    }
+  },
+  "29_01_penguin": {
+    "file": "voice/story3/edits/29_01_penguin-76a15ab491.wav",
+    "sha256": "ce27b0ece399ed6a4ec52178d402b57cf6c8d002362475863a92817b7e451b5f",
+    "text": "次はケロの池だ。作戦は同じ。2n歩後に家にいる確率を求めて、全部足せばいい",
+    "reading": "つぎはけろのいけだ。さくせんはおなじ。にえぬほごにいえにいるかくりつをもとめて、ぜんぶたせばいい。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, reset the scene lightly, then lay out the plan] つぎはけろのいけだ。さくせんはおなじ。にえぬほごにいえにいるかくりつをもとめて、ぜんぶたせばいい。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/29_01_penguin.wav",
+      "source_sha256": "8f5eeb74c1eeaa1ce46477e60d18ed5b711617f597eb9e957d04ae1f9e977e93",
+      "segments": [
+        [
+          3.8,
+          null
+        ]
+      ],
+      "reason": "Repeated opening sentence before the complete take"
+    }
+  },
+  "30_02_penguin": {
+    "file": "voice/story3/creative/30_02_penguin.wav",
+    "sha256": "168a6ae34074733a2d7cdac6a5ada892bfec23c127ab8a38bc7f158174abb968",
+    "text": "池を、45度まわしてみよう",
+    "reading": "いけを、よんじゅうごどまわしてみよう。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, quiet, as if sharing a clever idea] いけを、よんじゅうごどまわしてみよう。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "31_01_penguin": {
+    "file": "voice/story3/edits/31_01_penguin-67ed2794ab.wav",
+    "sha256": "7ecbcb1e1c50fd53fb34e43b789183a66a23c4f9bcf3f1d6904515a0f5b7771c",
+    "text": "斜めの物差しを2本当てる。すると、どのジャンプでも、uとvが、それぞれ1つずつ動く",
+    "reading": "ななめのものさしをにほんあてる。すると、どのじゃんぷでも、ゆーとぶいが、それぞれひとつずつうごく。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, precise, keep the two coordinate names distinct] ななめのものさしをにほんあてる。すると、どのじゃんぷでも、ゆーとぶいが、それぞれひとつずつうごく。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/31_01_penguin.wav",
+      "source_sha256": "20b1498d3115b8ea5801a64b61c898c3741f146fce4ffd42ede73f536f35ab12",
+      "segments": [
+        [
+          3.8,
+          null
+        ]
+      ],
+      "reason": "Repeated opening sentence before the complete take"
+    }
+  },
+  "32_01_penguin": {
+    "file": "voice/story3/creative/32_01_penguin.wav",
+    "sha256": "389d7f369a226a6f0e96b7378c99b9d3b25a56a1fecd36911106569972929432",
+    "text": "4つのジャンプは、それぞれ4分の1。これは、uとvで別々にコインを投げるのと、まったく同じだ。池の上の1本の道は、小川の道2本になる",
+    "reading": "よっつのじゃんぷは、それぞれよんぶんのいち。これは、ゆーとぶいでべつべつにこいんをなげるのと、まったくおなじだ。いけのうえのいっぽんのみちは、おがわのみちにほんになる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, a little wonder in the last sentence] よっつのじゃんぷは、それぞれよんぶんのいち。これは、ゆーとぶいでべつべつにこいんをなげるのと、まったくおなじだ。いけのうえのいっぽんのみちは、おがわのみちにほんになる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "33_02_penguin": {
+    "file": "voice/story3/edits/33_02_penguin-01e13678ce.wav",
+    "sha256": "1c2b0f7abdfd26bffcee99654edd948bb15d1ba4f29d4bfa79e60dcba03bf5a6",
+    "text": "そう。uとv、両方そろって、はじめて家だ",
+    "reading": "そう。ゆーとぶい、りょうほうそろって、はじめていえだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, warm confirmation followed by a clear emphasis on both] そう。ゆーとぶい、りょうほうそろって、はじめていえだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/33_02_penguin.wav",
+      "source_sha256": "448b4a3127a7fd97276be910ff010544235ee285e0c927e8006c8fff7df5558f",
+      "segments": [
+        [
+          1.16,
+          null
+        ]
+      ],
+      "reason": "Repeated opening words before the complete take"
+    }
+  },
+  "34_01_penguin": {
+    "file": "voice/story3/creative/34_01_penguin.wav",
+    "sha256": "2433338823472aa985b20bdb5d63effabe9511450e4887cc62c7cd9a7e6cf7fc",
+    "text": "uとvが同時に0になる確率は、1次元の確率の2乗。だいたい、パイエヌ分の1だ",
+    "reading": "ゆーとぶいがどうじにぜろになるかくりつは、いちじげんのかくりつのにじょう。だいたい、ぱいえぬぶんのいちだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, deliberate, measured] ゆーとぶいがどうじにぜろになるかくりつは、いちじげんのかくりつのにじょう。だいたい、ぱいえぬぶんのいちだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "36_02_penguin": {
+    "file": "voice/story3/edits/36_02_penguin-8d13f4f0a8.wav",
+    "sha256": "35e4a8f61a00957ba4679a9d1f399a74de45e3b73ea2f4842f5cf01dc1c01880",
+    "text": "おそいけど、止まらない。だから、さっきのくじの話が、そのまま使える。2次元でも、帰る確率は1だ",
+    "reading": "おそいけど、とまらない。だから、さっきのくじのはなしが、そのままつかえる。にじげんでも、かえるかくりつはいちだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, let the three sentences land individually] おそいけど、とまらない。だから、さっきのくじのはなしが、そのままつかえる。にじげんでも、かえるかくりつはいちだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/36_02_penguin.wav",
+      "source_sha256": "3974eab4ec6467c818c4c0dc03d351f799b8395a509c9457a69d36bb94bdd463",
+      "segments": [
+        [
+          3.42,
+          null
+        ]
+      ],
+      "reason": "Remove audible English direction before the first complete Japanese clause"
+    }
+  },
+  "38_02_penguin": {
+    "file": "voice/story3/creative/38_02_penguin.wav",
+    "sha256": "66a7a42bdeda6f83bce85857c021aafa55d3cd2633d15767d797fb119ec88f16",
+    "text": "そのときは、帰ってくる回数の平均が、有限になる",
+    "reading": "そのときは、かえってくるかいすうのへいきんが、ゆうげんになる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, direct and calm] そのときは、かえってくるかいすうのへいきんが、ゆうげんになる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "39_01_penguin": {
+    "file": "voice/story3/edits/39_01_penguin-c6af792d45.wav",
+    "sha256": "9d834f64bf7f5204bdbe651d9e9fffed28437057d6f00ac9a2b51b58607ca6dd",
+    "text": "平均が有限なのに、無限回起きる確率が少しでもあったら、平均も無限大になってしまう。だから、ほとんど確実に、有限回で終わる。これが、ボレル＝カンテリの補題だ",
+    "reading": "へいきんがゆうげんなのに、むげんかいおきるかくりつがすこしでもあったら、へいきんもむげんだいになってしまう。だから、ほとんどかくじつに、ゆうげんかいでおわる。これが、ぼれる かんてりのほだいだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "へいきんがゆうげんなのに、むげんかいおきるかくりつがすこしでもあったら、へいきんもむげんだいになってしまう。だから、ほとんどかくじつに、ゆうげんかいでおわる。これが、ぼれる かんてりのほだいだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/39_01_penguin.pickup",
+      "source_sha256": "3cc770419a83f4040cf5a8a9a0cfee3674f3bf20453f0b581a5826b02dd7dfe8",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Pickup without the repeated clause"
+    }
+  },
+  "40_02_penguin": {
+    "file": "voice/story3/creative/40_02_penguin.wav",
+    "sha256": "4c0287c57b19564ceb7068dd9fd7e042dab56ba130786a962814ed311cee16bd",
+    "text": "独立なら、そっちの向きも成り立つ。家に帰る出来事どうしは、独立じゃない。2歩目に帰ったとすると、4歩目に家にいる確率は2分の1。何も知らないときは、16分の6だ",
+    "reading": "どくりつなら、そっちのむきもなりたつ。いえにかえるできごとどうしは、どくりつじゃない。にほめにかえったとすると、よんほめにいえにいるかくりつはにぶんのいち。なにもしらないときは、じゅうろくぶんのろくだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, gentle distinction, then contrasts the two probabilities] どくりつなら、そっちのむきもなりたつ。いえにかえるできごとどうしは、どくりつじゃない。にほめにかえったとすると、よんほめにいえにいるかくりつはにぶんのいち。なにもしらないときは、じゅうろくぶんのろくだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "40_03_penguin": {
+    "file": "voice/story3/creative/40_03_penguin.wav",
+    "sha256": "459d59ac87c4a015bdeef9645c8665b096345f6f1450f97cda1061d177e7d878",
+    "text": "だから今日は、くじの話を使った。……この補題は、いつか使うことになる",
+    "reading": "だからきょうは、くじのはなしをつかった。……このほだいは、いつかつかうことになる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, quietly foreshadowing another day] だからきょうは、くじのはなしをつかった。……このほだいは、いつかつかうことになる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "41_02_frog_mom": {
+    "file": "voice/story3/creative/41_02_frog_mom.wav",
+    "sha256": "59ae996804bc43e232855bc0990bb4530aa513c4e9e65f7d67335817ae5f1b01",
+    "text": "あら、毎朝じゃないのよ。このあいだなんて、三日も帰ってこなかったんだから",
+    "reading": "あら、まいあさじゃないのよ。このあいだなんて、みっかもかえってこなかったんだから。",
+    "voice": "Aki - Soft and Calm",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[a gentle, calm mother, gently amused, matter-of-fact] あら、まいあさじゃないのよ。このあいだなんて、みっかもかえってこなかったんだから。",
+    "voice_id": "WMgOZbpTeDXopZbv3Zdz"
+  },
+  "42_01_penguin": {
+    "file": "voice/story3/creative/42_01_penguin.wav",
+    "sha256": "1c08813b3a1f014894ba800385034eb45da3cc1edd3d8975f76f6fd0d0052b00",
+    "text": "帰ってきた割合は、歩くほど1に近づく。でも、そのスピードは、とてもゆっくりだ",
+    "reading": "かえってきたわりあいは、あるくほどいちにちかづく。でも、そのすぴーどは、とてもゆっくりだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, unhurried, with feeling on the final words] かえってきたわりあいは、あるくほどいちにちかづく。でも、そのすぴーどは、とてもゆっくりだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "43_01_penguin": {
+    "file": "voice/story3/edits/43_01_penguin-8b1136cf37.wav",
+    "sha256": "38cd4130156d419ab658c2630dec381c289dfd58441a39baca124143158c7e06",
+    "text": "1次元でさえ、2n歩たってもまだ帰っていない確率は、その歩数で原点にいる確率と同じ。だいたいルートパイエヌ分の1だ。平均の時間は、その合計だから、また無限大。2次元は、もっと遅い",
+    "reading": "いちじげんでさえ、にえぬほたってもまだかえっていないかくりつは、そのほすうでげんてんにいるかくりつとおなじ。だいたいるーとぱいえぬぶんのいちだ。へいきんのじかんは、そのごうけいだから、またむげんだい。にじげんは、もっとおそい。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "いちじげんでさえ、にえぬほたってもまだかえっていないかくりつは、そのほすうでげんてんにいるかくりつとおなじ。だいたいるーとぱいえぬぶんのいちだ。へいきんのじかんは、そのごうけいだから、またむげんだい。にじげんは、もっとおそい。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/43_01_penguin.pickup",
+      "source_sha256": "24bc62aaea87305a5c85a365c12d68ed6e2e98b206492333b526bb7d0e4af968",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Pickup without the repeated opening"
+    }
+  },
+  "44_01_penguin": {
+    "file": "voice/story3/edits/44_01_penguin-57ef104528.wav",
+    "sha256": "58722a61805b6bb6aa1dc818f8af23f171cf6f110b2b93283d94acf5c44743c7",
+    "text": "……ほとんど確実に、帰ってきます。でも、帰ってくるまでの時間の期待値は……無限大です",
+    "reading": "……ほとんどかくじつに、かえってきます。でも、かえってくるまでのじかんのきたいちは……むげんだいです。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, politely and gently to Kero's mother, decisive after the pause] ……ほとんどかくじつに、かえってきます。でも、かえってくるまでのじかんのきたいちは……むげんだいです。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/44_01_penguin.wav",
+      "source_sha256": "15a26409a3873fbb3ff2ab57fe27225fe88019a74f555cc6f7c101dd136932b4",
+      "segments": [
+        [
+          1.82,
+          null
+        ]
+      ],
+      "reason": "Repeated opening words before the complete line"
+    }
+  },
+  "45_01_frog_mom": {
+    "file": "voice/story3/creative/45_01_frog_mom.wav",
+    "sha256": "c29a449ba444d1b1e2bf1eaab755033d5a43f19f2aa39403ca6aa811aef6de19",
+    "text": "じゃあ、ごはんも、いつか温めるわね",
+    "reading": "じゃあ、ごはんも、いつかあたためるわね。",
+    "voice": "Aki - Soft and Calm",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[a gentle, calm mother, dry affection; let the joke land without overplaying it] じゃあ、ごはんも、いつかあたためるわね。",
+    "voice_id": "WMgOZbpTeDXopZbv3Zdz"
+  },
+  "49_01_penguin": {
+    "file": "voice/story3/edits/49_01_penguin-41bdbc8777.wav",
+    "sha256": "2dba1552f2282135190b7ba7cd4ea18ac45fc743a749a665b838ba88c5178655",
+    "text": "待て。6方向……それは——",
+    "reading": "まて。ろくほうこう……それは……！",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, suddenly alert, interrupted before the thought finishes] まて。ろくほうこう……それは……！",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/49_01_penguin.wav",
+      "source_sha256": "924dae7ccd696f11910cd73493a6ff56ce38941bdeca48b39021465a98174013",
+      "segments": [
+        [
+          1.24,
+          null
+        ]
+      ],
+      "reason": "Remove the first repeated 待て and retain the second before the rest of the scripted line."
+    }
+  },
+  "51_01_penguin": {
+    "file": "voice/story3/edits/51_01_penguin-f7f7d28ff7.wav",
+    "sha256": "a08e58710f695ec4c89c8faff7a7054069f6e977d0e3e253e5cf218458f2d43f",
+    "text": "——空は、3次元だ！",
+    "reading": "そらは、さんじげんだ！",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, calls out just as Ruri takes off] そらは、さんじげんだ！",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story3/creative/51_01_penguin.alternate",
+      "source_sha256": "76dd9dca66bdac77bbb7f4b350d778d432cb5c5d4b43d9aa9ef5331e3c1daa1d",
+      "segments": [
+        [
+          0,
+          null
+        ]
+      ],
+      "reason": "Checked alternate with a single clear Japanese opening"
+    }
+  },
+  "53_01_penguin": {
+    "file": "voice/story3/creative/53_01_penguin.wav",
+    "sha256": "ca51169d48df48d92e94a99afd0cd06d6455197909ae513af6d709ac11cf98d3",
+    "text": "1次元と2次元のでたらめな歩きは、ほとんど確実に、もとの場所に帰ってくる",
+    "reading": "いちじげんとにじげんのでたらめなあるきは、ほとんどかくじつに、もとのばしょにかえってくる。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, warm, measured recap] いちじげんとにじげんのでたらめなあるきは、ほとんどかくじつに、もとのばしょにかえってくる。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "53_02_penguin": {
+    "file": "voice/story3/creative/53_02_penguin.wav",
+    "sha256": "526d30bc39fd89ca0ff8135cf2885dcab7847e69899c84594ad0b1cd849a9cf9",
+    "text": "酔っぱらいも、カエルも、いつかは家に帰る。……地面の上なら、な",
+    "reading": "よっぱらいも、かえるも、いつかはいえにかえる。……じめんのうえなら、な。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, dry affection, slight hush in the last phrase] よっぱらいも、かえるも、いつかはいえにかえる。……じめんのうえなら、な。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  }
+}

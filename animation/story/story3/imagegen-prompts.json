@@ -1,0 +1,19 @@
+{
+  "tool": "Built-in ImageGen",
+  "reference": "../../production/art/meadow.png",
+  "reference_role": "Visual style reference",
+  "backgrounds": [
+    {
+      "file": "art/pond.jpg",
+      "prompt": "Use case: illustration-story. Project asset for the Japanese children's watercolor cartoon series ランダム島. Style reference attached: match the project meadow's opaque gouache on paper, organic cutout silhouettes, contrast and hand-painted texture. Create one wide 16:9 natural background plate for cel animation: a quiet forest pond with pale lotus leaves and tiny pink flowers in middle distance, viewed from a low camera on the grassy bank, blue hills through the far trees and morning light above. Compose open lawn and shallow water edge across the entire lower third for character sprite staging, keep the middle and right bank relatively clear, attractive tree canopy with dangling reeds at the corners. Soft turquoise water, yellow-green bank, navy-teal woods, periwinkle sky, mottled brushwork. Small old red lantern on a large lotus leaf beyond the open bank off to the far right; the rest is environment. No people, animals, letters, words, labels, border or watermark. Output should be a filled widescreen background as a single scene."
+    },
+    {
+      "file": "art/home.jpg",
+      "prompt": "Use case: illustration-story. A full widescreen 16:9 Japanese children's storybook animation backdrop, matching the provided gouache meadow style reference: contrast, opaque brush edges and paper grain. Create a cozy little frog family's home by a lotus pond at blue hour, medium-wide eye-level view from the open wooden porch. A warm round reed-woven doorway and a red Japanese paper lantern are on the far right under the leafy eave. A glimpse of blue pond and distant reeds through the open left side. In the foreground is a big simple warm low wooden dining table occupying the bottom center, with empty flat top and tiny hand-painted dinner bowls at the far side, leaving the central top clear for compositing a pot. Middle third of scene relatively open for existing cartoon sprite characters, soft amber lamplight against blue outside. Warm, painterly, no animals, people, lettering, logos, or borders."
+    },
+    {
+      "file": "art/village.jpg",
+      "prompt": "Use case: illustration-story. A wide 16:9 atmospheric animation background in the same handmade gouache and textured storybook art as the attached project meadow reference. Night in a tiny rabbits' village at the edge of a Japanese woodland on a gentle slope. Dark blue trees silhouette a clearing and distant navy mountains, a low slate stepping path leads past small burrow doors and rounded wooden houses in tufts of grass. Warm muted amber windows and a crescent moon, with a broad dark green clearing in the middle foreground where the animation will add hanging lanterns. Fairy-tale, intimate and a little mysterious. Keep an area of uninterrupted deep blue sky in the top middle for a title overlay, do not paint text. No animals, characters, lettering, logos, borders."
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "model": "eleven_v3",
+  "provider": "Poe",
+  "voices": {
+    "chick": "Kuon",
+    "bear": "James",
+    "frog": "Hayato",
+    "rabbit": "Blondie"
+  },
+  "entries": {
+    "02_01_chick": {
+      "file": "02_01_chick.mp3",
+      "sha256": "56c04614d70cfe488bffac4ebf2e2588239608c6b893a0b32ea6fe2fe4652221",
+      "reading": "らんだむ……じま？",
+      "prompt": "[puzzled, curious] ランダム……しま？"
+    },
+    "04_01_chick": {
+      "file": "04_01_chick.mp3",
+      "sha256": "c8cc8c9c50a271c4188aac9128aa27acb648ebf3eebd6b8a44350a5eba80c354",
+      "reading": "……ほんとだ",
+      "prompt": "[high-pitched, softly surprised] ほんとだ。"
+    },
+    "05_01_chick": {
+      "file": "05_01_chick.mp3",
+      "sha256": "9f891952d219deaa7bb6d0fefd46069044bfc45f43f66bab610a8e4fa6635224",
+      "reading": "ねえ、らんだむって、なに？",
+      "prompt": "[curious, lightly chirpy] ねえ、ランダムって、なに？"
+    },
+    "07_01_chick": {
+      "file": "07_01_chick.mp3",
+      "sha256": "6a919b22621b74ebe254acd6ed7f6688bb61c0d21bbda703e60ae89efb2ebaec",
+      "reading": "ろくわ？",
+      "prompt": "[very high-pitched, chirpy, surprised] ろくわ！？"
+    },
+    "09_01_rabbit": {
+      "file": "09_01_rabbit.mp3",
+      "sha256": "892a28eda8fd082587616f62ec67f6da02b1e85bfd47da87cf30d4562572fbcc",
+      "reading": "やけましたよ〜。ぴよちゃんの、かんげいかいです。",
+      "prompt": "[warmly, with clear diction] 焼けましたよ〜。ピヨちゃんの歓迎会です！"
+    },
+    "09_02_chick": {
+      "file": "09_02_chick.mp3",
+      "sha256": "986479ab804ebad4f606e6d6aad7e0a3ec1fde1602b28d8c737b58e6b85a0168",
+      "reading": "わあ！",
+      "prompt": "[high-pitched, brightly surprised] わあっ！"
+    },
+    "10_01_frog": {
+      "file": "10_01_frog.mp3",
+      "sha256": "c8336feda423d452f33987605357956a3feb156725df64e019334ea12dc8abc4",
+      "reading": "けろだけろ。ふちっこがおちつくけろ",
+      "prompt": "[low, calm, dryly] けろだけろ。ふちっこが、おちつくけろ。"
+    },
+    "11_01_rabbit": {
+      "file": "11_01_rabbit.mp3",
+      "sha256": "d5388b1ead32d0018914b762d2cf8cf011acf34355fffb5252bae6e74303eea4",
+      "reading": "みみです。きっちり、はんけいにじゅうせんちです。",
+      "prompt": "[warm, measured and clear] みみです。きっちり、はんけいにじゅうせんちです。"
+    },
+    "12_01_bear": {
+      "file": "12_01_bear.mp3",
+      "sha256": "7c75aa93c17df42d419af44f6bbd5f84d4c0aa11df298becd9704b6426dbe1a3",
+      "reading": "ごろーだ！ きたいちはむげんだいだ！",
+      "prompt": "[warm middle-aged man, hearty and clearly] ごろーだ！ きたいちは、むげんだいだ！"
+    },
+    "12_02_chick": {
+      "file": "12_02_chick.mp3",
+      "sha256": "f075ef24469970cee1f83932e5bc60f879db68b67f1240c8427c3135e70d3cdc",
+      "reading": "……どういういみ？",
+      "prompt": "[high-pitched, small and curious] どういう、いみ？"
+    },
+    "13_02_rabbit": {
+      "file": "13_02_rabbit.mp3",
+      "sha256": "1c40b977d98897d4da7a787303eaa3c1abdcc7c0d1323c670863e1118643f131",
+      "reading": "もう、るりちゃんたら",
+      "prompt": "[warm, gently teasing] もう……るりちゃんたら。"
+    },
+    "14_01_chick": {
+      "file": "14_01_chick.mp3",
+      "sha256": "10d8432d21a061831c3ed2bccf75a62b418aefdfc5e2fa8745ca2fbdb3f53c1a",
+      "reading": "あのぺんぎんさんは？",
+      "prompt": "[high-pitched, quietly curious] あの、ぺんぎんさんは？"
+    },
+    "14_02_rabbit": {
+      "file": "14_02_rabbit.mp3",
+      "sha256": "cfa6a6a490f9acf3bddf97eaf6f970ea80c1ed8c0706b1e2a6a87a0d41371f0a",
+      "reading": "ぴーさん。ちょっとかわってるけど、しまでいちばんあたまがいいんですよ",
+      "prompt": "[warmly, confiding] ピーさん。ちょっと、かわってるけど、しまでいちばん、あたまがいいんですよ。"
+    },
+    "15_01_chick": {
+      "file": "15_01_chick.mp3",
+      "sha256": "81c53c8d26bfcddb3d6e4b05b93c64fd3b0703d682d80a2c3aa58bb61a1c8268",
+      "reading": "かんげいしてくれたおれいに、ぼくからげーむ！ このぱんけーきに、らんだむに、まっすぐないふをいれます。",
+      "prompt": "[high-pitched, chirpy, happily] かんげいしてくれたおれいに、ぼくからげーむ！ このぱんけーきに、らんだむに、まっすぐないふをいれます。"
+    },
+    "16_01_chick": {
+      "file": "16_01_chick.mp3",
+      "sha256": "5c1ca004f4c47579f8b7a2aab8a66f1ef5b86ca396dddee84cb857bca1b28e66",
+      "reading": "きりくちが、さんかくけいのへんよりながくなるかくりつは？ あてたひとが、さいしょのひとくち！",
+      "prompt": "[high-pitched, chirpy and clear] きりくちが、さんかくけいのへんよりながくなる、かくりつは？ あてたひとが、さいしょのひとくち！"
+    },
+    "16_02_bear": {
+      "file": "16_02_bear.mp3",
+      "sha256": "f66a1b42b8ad9f4b5dd92486d86b5c49fa602c132e8df2de45d30bfa8befa16c",
+      "reading": "のった！",
+      "prompt": "[warm middle-aged man, energetically] のった！"
+    },
+    "17_02_chick": {
+      "file": "17_02_chick.mp3",
+      "sha256": "d3ee50e10015c0f9bd3590145fef5f255d6940224e61c94f41ecc9a0f8d0bd99",
+      "reading": "かそく？",
+      "prompt": "[high-pitched, puzzled] かそく？",
+      "review_note": "Medial unvoiced frication matches the previously checked Japanese reading."
+    },
+    "18_01_frog": {
+      "file": "18_01_frog.mp3",
+      "sha256": "997fbfd16ab9953af4135eb5e7ce0ff8b6541125da7f2882dd693aa8698820ac",
+      "reading": "ぼくはふちがすきだから、ふちのにてんを、らんだむにえらぶ、けろ。いってんは、こていしていい。もういってんが、はんたいがわのひゃくにじゅうどにはいれば、ながくなる。だから、さんぶんのいち、けろ！",
+      "prompt": "[low, calm and clear] ぼくはふちがすきだから、ふちのにてんを、らんだむにえらぶ、けろ。いってんは、こていしていい。もういってんが、はんたいがわのひゃくにじゅうどにはいれば、ながくなる。だから、さんぶんのいち、けろ！"
+    },
+    "19_01_rabbit": {
+      "file": "19_01_rabbit.mp3",
+      "sha256": "3cf70a41d729baebe2fe52f8bd57bd169961f8ad15d58a357e052711e639f0a4",
+      "reading": "ちゃんとはんけいをいっぽんきめて、そのうえのてんを、らんだむにえらびます。ちゅうしんから、はんぶんよりちかければながくなるので、にぶんのいちです。",
+      "prompt": "[warm, measured and clear] ちゃんとはんけいをいっぽんきめて、そのうえのてんを、らんだむにえらびます。ちゅうしんから、はんぶんよりちかければながくなるので、にぶんのいちです。"
+    },
+    "20_01_bear": {
+      "file": "20_01_bear.mp3",
+      "sha256": "f61dec3b926049656c8d3b043c446f9502383fd78b72d92017ed00d73e837221",
+      "reading": "ちまちまするな！ きりくちのまんなかのてんを、えんのなかから、どーんとえらぶ！ ちいさいえんにはいれば、ながい。めんせきひで、よんぶんのいちだ！",
+      "prompt": "[warm middle-aged man, boisterously] ちまちまするな！ きりくちのまんなかのてんを、えんのなかから、どーんとえらぶ！ ちいさいえんにはいれば、ながい。めんせきひで、よんぶんのいちだ！"
+    },
+    "21_01_frog": {
+      "file": "21_01_frog.mp3",
+      "sha256": "23ba85dabd000600560a8f3dfa7f208f2c596fb2232b01638ed13530a4c9e8fd",
+      "reading": "どれがただしいの！？",
+      "prompt": "[low, dry and surprised] どれが、ただしいの！？"
+    },
+    "21_02_rabbit": {
+      "file": "21_02_rabbit.mp3",
+      "sha256": "4917c0e071674afa2ea67d896bf7998656574fbdf8348a2a1f43e306debb701b",
+      "reading": "どれがただしいの！？",
+      "prompt": "[warm, with sudden surprise] どれがただしいの！？"
+    },
+    "21_03_bear": {
+      "file": "21_03_bear.mp3",
+      "sha256": "27e895db0964641b00b6e860ef9befea9b628712f0220b5bd1287a8ef2ff529e",
+      "reading": "どれがただしいの！？",
+      "prompt": "[warm middle-aged man, taken aback] どれが、ただしいの！？"
+    },
+    "22_01_bear": {
+      "file": "22_01_bear.mp3",
+      "sha256": "d0bd13956c4336cf2df5de3985632a5a36f53284176c37761885202b26ce0903",
+      "reading": "おれのがいちばんおおきくかんがえてる！",
+      "prompt": "[warm middle-aged man, boastfully] おれのが、いちばん、おおきくかんがえてる！"
+    },
+    "22_02_rabbit": {
+      "file": "22_02_rabbit.mp3",
+      "sha256": "1654cff52629f8ad5e3c76151e4c5ff8a8afe0e4573f65d1ec3d17dabeb99158",
+      "reading": "わたしのがいちばんていねいです！",
+      "prompt": "[warm, determined and clear] わたしのが、いちばんていねいです！"
+    },
+    "22_03_frog": {
+      "file": "22_03_frog.mp3",
+      "sha256": "10e23047228c7ceb3f0b68eff882f0cc5362b9a3dae759e623e96f28fc1784ee",
+      "reading": "ぼくのがいちばんらくけろ",
+      "prompt": "[low, dryly] ぼくのが、いちばんらくケロ。"
+    },
+    "23_01_chick": {
+      "file": "23_01_chick.mp3",
+      "sha256": "7d68f109e108dcf1419d4fef0c84147a674e7158ed6127a51a5bedbb72beba9d",
+      "reading": "けいさんは、みんなあってるのに、こたえがばらばらだよぉ……",
+      "prompt": "[high-pitched, puzzled and gentle] けいさんは、みんなあってるのに、こたえがばらばらだよぉ……"
+    },
+    "24_01_chick": {
+      "file": "24_01_chick.mp3",
+      "sha256": "a64a4d0858435df85592f97f48100d0dd21383d92dd031928d3ab18505188aa9",
+      "reading": "……ぼくが、へんなもんだいをだしたから……",
+      "prompt": "[high-pitched, softly, worried] ぼくが、へんなもんだいを、だしたから……。"
+    },
+    "26_01_chick": {
+      "file": "26_01_chick.mp3",
+      "sha256": "d42cce9949a0eb9a0b0fbb11d85ad82714208d0d760acdfdc774f46cc6e6acc4",
+      "reading": "やっぱり、ぼくのもんだいが……",
+      "prompt": "[high-pitched, softly, worried] やっぱり……ぼくのもんだいが……。"
+    },
+    "29_01_chick": {
+      "file": "29_01_chick.mp3",
+      "sha256": "d0e8e84379db2b9ee0d8c1f9314e5a50809c675dfec5ebf7a1f00775c6856476",
+      "reading": "きいていいできごと？ きいちゃだめなできごとなんてあるの？",
+      "prompt": "[high-pitched, chirpy, curious] きいていい、できごと？ きいちゃだめなできごと、なんてあるの？"
+    },
+    "31_01_rabbit": {
+      "file": "31_01_rabbit.mp3",
+      "sha256": "ee367940b4be18bfc62f177eea08b29f33dd216256d3cd80492b72d12cfb910e",
+      "reading": "じゃあ……け、きょく、どうやってきればいいんでしょう。",
+      "prompt": "[warm, slightly hesitant] じゃあ……け、きょく、どうやってきればいいんでしょう。"
+    },
+    "32_01_bear": {
+      "file": "32_01_bear.mp3",
+      "sha256": "e22c33deeee66ca2c74aa7b226ad9ef41dca041c61a933478ea69bb3473d4bc4",
+      "reading": "おれのかちだな！",
+      "prompt": "[warm middle-aged man, pleased] おれの、かちだな！"
+    },
+    "32_02_frog": {
+      "file": "32_02_frog.mp3",
+      "sha256": "d574573d10fe8fec7a4ccf4cba794ae5370fd86035c1db2f35918cd8e2c84ac7",
+      "reading": "まだなげてないけろ",
+      "prompt": "[low, calm, dryly] まだ、なげてないケロ。"
+    },
+    "34_02_chick": {
+      "file": "34_02_chick.mp3",
+      "sha256": "9632f3c4006e1ff3c20e5d6d4c5830a878dc20e428950c3b104e949a97b3d6fd",
+      "reading": "てんはめんせきぜろだから……ぜろ？",
+      "prompt": "[high-pitched, thinking aloud] てんは、めんせきぜろだから……ぜろ？"
+    },
+    "37_01_chick": {
+      "file": "37_01_chick.mp3",
+      "sha256": "57ea28a008d7f481ce9543d467b313b93afc9a98e739b8bc1044f0d8d83798f5",
+      "reading": "かくりつぜろなのに、おきちゃったーー！！",
+      "prompt": "[very high-pitched, chirpy, excited] かくりつぜろなのに、おきちゃったーー！！"
+    },
+    "38_01_bear": {
+      "file": "38_01_bear.mp3",
+      "sha256": "0f7ccfe8f3838e9dde451f60cdac3301fed26f1047bd8e88d10a17391d6ebfe6",
+      "reading": "まんなかがちゅうしんだと……きりくちのむきがきまらないぞ！？",
+      "prompt": "[warm middle-aged man, taken aback] まんなかが、ちゅうしんだと……きりくちのむきが、きまらないぞ！？"
+    },
+    "40_01_rabbit": {
+      "file": "40_01_rabbit.mp3",
+      "sha256": "61ae653d0c7e119922bf78fe79a4294d15acc5809028af703c47ed3a34f07625",
+      "reading": "まんなかをとおるなら……どのむきにもきれますね",
+      "prompt": "[warm, with quiet realization] まんなかをとおるなら……どのむきにも、きれますね。"
+    },
+    "41_01_frog": {
+      "file": "41_01_frog.mp3",
+      "sha256": "96caa527fef281cb960cb5e584ea0177dfe16aff10c374df75df67526c649ebb",
+      "reading": "みんなおなじおおきさけろ",
+      "prompt": "[low, calm and clear] みんな、おなじおおきさけろ。"
+    },
+    "41_02_bear": {
+      "file": "41_02_bear.mp3",
+      "sha256": "7443cfde9ef06da068f22e14ca5d2d9e300bc22ce25cb85ebb5fff4ec53fe5cf",
+      "reading": "……もんくなしだ",
+      "prompt": "[warm middle-aged man, quietly conceding] もんくなしだ。"
+    },
+    "42_01_rabbit": {
+      "file": "42_01_rabbit.mp3",
+      "sha256": "3e96162a562f0ba5feec22b8ffff5f967ff87dea121fc4f6e4856a1f72a0d588",
+      "reading": "「さっき」は、ごめんなさい。",
+      "prompt": "[warmly, apologetic] 「さっき」は、ごめんなさい。"
+    },
+    "42_02_bear": {
+      "file": "42_02_bear.mp3",
+      "sha256": "9f3e6fb2a512e9a85c4d5e8abfaf51880d495934168d1b151b04376d21b4e85e",
+      "reading": "おれもだ",
+      "prompt": "[warm middle-aged man, quietly conceding] おれもだ。"
+    },
+    "42_03_frog": {
+      "file": "42_03_frog.wav",
+      "sha256": "166ce58c4534c5083da9ef49cab78dffe20f4f44436e5f1ad1074f44cd202587",
+      "reading": "けろけろ",
+      "edit": {
+        "segments": [
+          {
+            "take": "10_01_frog",
+            "start": 4.45,
+            "end": 4.885
+          },
+          {
+            "take": "41_01_frog",
+            "start": 2.15,
+            "end": 2.508
+          }
+        ],
+        "pause_seconds": 0.205
+      }
+    },
+    "43_01_chick": {
+      "file": "43_01_chick.mp3",
+      "sha256": "66dd31524d84bd08af5989e821c29f9aaeabe2e2280d0f9a9f4278b0374c2721",
+      "reading": "かくりつぜろのきせきが、いちばんこうへいなきりかたをくれたね！",
+      "prompt": "[delighted] 確率ゼロの奇跡がいちばん公平な切り方をくれたね！"
+    },
+    "44_01_rabbit": {
+      "file": "44_01_rabbit.mp3",
+      "sha256": "4502f665f514480ea0297215d12bc3c872548c5232ef24d547b0970e225da233",
+      "reading": "るりちゃんのぶんは、とっておきますね",
+      "prompt": "[warm, gently considerate] るりちゃんのぶんは、とっておきますね。"
+    },
+    "46_02_chick": {
+      "file": "46_02_chick.mp3",
+      "sha256": "95a6ab9d0aaa269475c242351244daeaa94bc1bedfccbd26dd5668126f662f0c",
+      "reading": "ほとんど、かくじつに……",
+      "prompt": "[high-pitched, soft, thoughtful] ほとんど、かくじつに……。"
+    },
+    "49_01_chick": {
+      "file": "49_01_chick.mp3",
+      "sha256": "75bc47e12e8fa61c03e3c9e451b8ffa22a9db8a3360fd4ef1a4406b77777bfc4",
+      "reading": "ぴー？",
+      "prompt": "[high-pitched, softly curious] ぴー？"
+    },
+    "51_01_bear": {
+      "file": "51_01_bear.mp3",
+      "sha256": "ae41f171b5d6de6adeac1a2a1629840e8283dd0149474f6394917b99518a313c",
+      "reading": "ひっしょうほうをみつけた！ じかい、くまのはちみつひっしょうほう！",
+      "prompt": "[warm middle-aged man, delighted] ひっしょうほうを、みつけた！ じかい……くまの、はちみつひっしょうほう！"
+    },
+    "51_02_chick": {
+      "file": "51_02_chick.mp3",
+      "sha256": "14a3aee5777e9fa3457205f34e9b78509d3ab997e0574161007db4377edfa27d",
+      "reading": "じかいも、ほとんどかくじつに、みてね！",
+      "prompt": "[very high-pitched, chirpy, happily] じかいも、ほとんどかくじつに……みてね！"
+    }
+  }
+}

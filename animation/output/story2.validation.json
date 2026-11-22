@@ -1,0 +1,63 @@
+{
+  "movie": "story2.mp4",
+  "file_bytes": 71104688,
+  "metadata": {
+    "ffmpeg_version": "7.1-essentials_build-www.gyan.dev built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+    "codec": "h264",
+    "pix_fmt": "yuv420p(tv, bt709/unknown/unknown, progressive)",
+    "audio_codec": "aac",
+    "fps": 24.0,
+    "source_size": [
+      1280,
+      720
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "rotate": 0,
+    "duration": 564.67
+  },
+  "expected_frames": 13552,
+  "decoded_frames": 13552,
+  "expected_duration_seconds": 564.6666666666666,
+  "expected_fps": 24,
+  "ffmpeg_returncode": 0,
+  "audio_stream_required": true,
+  "ffmpeg_progress": {
+    "frame": "13552",
+    "fps": "2050.06",
+    "stream_0_0_q": "-0.0",
+    "bitrate": "N/A",
+    "total_size": "N/A",
+    "out_time_us": "564666667",
+    "out_time_ms": "564666667",
+    "out_time": "00:09:24.666667",
+    "dup_frames": "0",
+    "drop_frames": "0",
+    "speed": "85.4x",
+    "progress": "end"
+  },
+  "decode_seconds": 6.69,
+  "decode_messages": "",
+  "passed": true,
+  "subtitle_cues": 122,
+  "shots": 58,
+  "lines": 90,
+  "roles": [
+    "bear",
+    "blue_bird",
+    "chick",
+    "frog",
+    "penguin",
+    "rabbit"
+  ],
+  "minimum_dialogue_correlation": 0.998774,
+  "sha256": "a7780a6b5301fb2d7e74d08361c498067d35ee174eb9c3c654cb71d223f5ec13",
+  "encoded_audio_levels": {
+    "integrated_lufs": -18.7,
+    "true_peak_dbtp": -2.4
+  },
+  "browser_frames_compared": 58,
+  "maximum_mean_rgb_difference_8bit": 2.095
+}

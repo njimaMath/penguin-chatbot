@@ -1,0 +1,362 @@
+{
+  "03_01_frog": {
+    "file": "voice/story3/03_01_frog.mp3",
+    "sha256": "3612126ab0f0ad1450a730c4a5874e64476ac9f9ef68e52b9345c155312b0f86",
+    "text": "……ここ、どこケロ？",
+    "reading": "……ここ、どこけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "……ここ、どこけろ？"
+  },
+  "09_01_frog": {
+    "file": "voice/story3/09_01_frog.mp3",
+    "sha256": "58641d0ca9e1c92c251efea59352af62a29d50bcb83cde919425509165440f38",
+    "text": "どっちに跳ぶかは、このルーレットで決めてるケロ。帰り道なんて、考えたことないケロ",
+    "reading": "どっちにとぶかは、このるーれっとできめてるけろ。かえりみちなんて、かんがえたことないけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "どっちにとぶかは、このるーれっとできめてるけろ。かえりみちなんて、かんがえたことないけろ。"
+  },
+  "10_02_rabbit": {
+    "file": "voice/story3/10_02_rabbit.mp3",
+    "sha256": "7c06d4f17fa143a53888cd6b0ad54963cd429f75254bb4875a507a9111024085",
+    "text": "そこ、自信をもつところじゃないです……",
+    "reading": "そこ、じしんをもつところじゃないです……",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "そこ、じしんをもつところじゃないです……"
+  },
+  "14_01_frog": {
+    "file": "voice/story3/14_01_frog.mp3",
+    "sha256": "c61a71da9ddda8566c159723be6e0c646790dbb598729712b46cd3a62b38eb70",
+    "text": "池は平らだから……2次元ケロ？",
+    "reading": "いけはたいらだから……にじげんけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "いけはたいらだから……にじげんけろ？"
+  },
+  "16_02_rabbit": {
+    "file": "voice/story3/16_02_rabbit.mp3",
+    "sha256": "4c4538f37d2d465f761613e58fac717b9f97662103ff5af70d102229ccae5384",
+    "text": "ゴローさん、賭けはもうこりごりなんですよね？",
+    "reading": "ごろーさん、かけはもうこりごりなんですよね？",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ごろーさん、かけはもうこりごりなんですよね？"
+  },
+  "33_01_frog": {
+    "file": "voice/story3/33_01_frog.mp3",
+    "sha256": "ea53b26dc1e7db20a76df1e49d20fcb52e3f2ff903e3de08a9c140bc99360576",
+    "text": "6歩目は、uだけ帰っても、だめケロ？",
+    "reading": "ろっぽめは、ゆーだけかえっても、だめけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ろっぽめは、ゆーだけかえっても、だめけろ？"
+  },
+  "37_01_frog": {
+    "file": "voice/story3/37_01_frog.mp3",
+    "sha256": "7d42e2c01e72eda6fd0aac7e8ae8e13a9039794926f2a385d7e93bcc08e47af1",
+    "text": "調和級数が、ぼくをおうちに帰してくれてたケロ",
+    "reading": "ちょうわきゅうすうが、ぼくをおうちにかえしてくれてたけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ちょうわきゅうすうが、ぼくをおうちにかえしてくれてたけろ。"
+  },
+  "46_01_frog": {
+    "file": "voice/story3/46_01_frog.mp3",
+    "sha256": "d1fe9f79e681a32d2d1e42dffadda4b607b5fab83ec7f264e7f2bed7b161dd23",
+    "text": "な、なるべく早く帰るケロ！！",
+    "reading": "な、なるべくはやくかえるけろ！！",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "な、なるべくはやくかえるけろ！！"
+  },
+  "54_01_rabbit": {
+    "file": "voice/story3/54_01_rabbit.mp3",
+    "sha256": "6984b1f2d3776fdc9dd8ba28ec8e49e04b965588f0794198d27c3c1238d7f5b4",
+    "text": "ご先祖さま、わたしたち、大丈夫ですよね……？ 次回『うさぎ、ふえるか きえるか』",
+    "reading": "ごせんぞさま、わたしたち、だいじょうぶですよね……？ じかい、うさぎ、ふえるか、きえるか。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ごせんぞさま、わたしたち、だいじょうぶですよね……？ じかい、うさぎ、ふえるか、きえるか。"
+  },
+  "02_01_chick": {
+    "file": "voice/story3/japanese-poe/02_01_chick.mp3",
+    "sha256": "9ec90c6a1b413b08684e4a880e40a597e4a34ae57e0467e9abf8fda94a637db1",
+    "text": "ケロくん、毎晩どこへ行ってるんだろう……今夜こそ、つきとめる！",
+    "reading": "けろくん、まいばんどこへいってるんだろう……こんやこそ、つきとめる！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくん、まいばんどこへいってるんだろう……こんやこそ、つきとめる！"
+  },
+  "04_01_chick": {
+    "file": "voice/story3/japanese-poe/04_01_chick.mp3",
+    "sha256": "dc75d15e73ffc4b3a960cca1c2c52e78306b4866bcd781fee4d253aabcb1866c",
+    "text": "あっ、待って……！ ……ぼくも、ここどこ！？",
+    "reading": "あっ、まって……！ ……ぼくも、ここどこ！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "あっ、まって……！ ……ぼくも、ここどこ！？"
+  },
+  "06_01_chick": {
+    "file": "voice/story3/japanese-poe/06_01_chick.mp3",
+    "sha256": "9ede9befcdb28b61e596eae152a6aae599f7ab28f4622d9278f161199943ce1a",
+    "text": "捜査の結果……迷子はぼくでした",
+    "reading": "そうさのけっか……まいごはぼくでした。",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "そうさのけっか……まいごはぼくでした。"
+  },
+  "08_01_chick": {
+    "file": "voice/story3/japanese-poe/08_01_chick.mp3",
+    "sha256": "b95e34920b0d3ff2ae667f874080882d2c807e454f7d97ad9b86ac00e9c3d62f",
+    "text": "ケロくん！ 毎晩でたらめに跳んで、毎朝ちゃんとおうちにいるなんて、どういうこと！？",
+    "reading": "けろくん！ まいばんでたらめにとんで、まいあさちゃんとおうちにいるなんて、どういうこと！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくん！ まいばんでたらめにとんで、まいあさちゃんとおうちにいるなんて、どういうこと！？"
+  },
+  "10_01_bear": {
+    "file": "voice/story3/japanese-poe/10_01_bear.mp3",
+    "sha256": "42144191e6323263844037764b491d79fb26128610476d365adba56048c0e7b4",
+    "text": "運がいいだけだ！ 俺なら、一晩で迷子になる自信があるぞ！",
+    "reading": "うんがいいだけだ！ おれなら、ひとばんでまいごになるじしんがあるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "うんがいいだけだ！ おれなら、ひとばんでまいごになるじしんがあるぞ！"
+  },
+  "11_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/11_01_blue_bird.mp3",
+    "sha256": "25c498d2f5bd7c16a688f6cddd4d9c2c6825bac47155d330ba83d33ef905c0e3",
+    "text": "ただいまっ！ 空のもっと上まで行ってきたよっ！ はちみつの崖は、なかったけどっ",
+    "reading": "ただいまっ！ そらのもっとうえまでいってきたよっ！ はちみつのがけは、なかったけどっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ただいまっ！ そらのもっとうえまでいってきたよっ！ はちみつのがけは、なかったけどっ。"
+  },
+  "12_02_blue_bird": {
+    "file": "voice/story3/japanese-poe/12_02_blue_bird.mp3",
+    "sha256": "58b0b94a65dbb87abe6e76cd724f4004531e1f12d4fe9388e6937e6320d59906",
+    "text": "まっすぐ上がって、まっすぐ下りただけだもんっ",
+    "reading": "まっすぐあがって、まっすぐおりただけだもんっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "まっすぐあがって、まっすぐおりただけだもんっ。"
+  },
+  "15_01_chick": {
+    "file": "voice/story3/japanese-poe/15_01_chick.mp3",
+    "sha256": "8032b1c6dbf89cc25ea6f703bc9039ae08867c17cb91dd31f6d72e5c90c96ef2",
+    "text": "表なら右、裏なら左ね！ スタートは、このお花の石！",
+    "reading": "おもてならみぎ、うらならひだりね！ すたーとは、このおはなのいし！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "おもてならみぎ、うらならひだりね！ すたーとは、このおはなのいし！"
+  },
+  "16_01_bear": {
+    "file": "voice/story3/japanese-poe/16_01_bear.mp3",
+    "sha256": "08e02e611c8b6c3110934032242ad03e957d6a7b030d6eefc2a5a38f2abce5eb",
+    "text": "賭けてもいい。一度離れたら、もう戻ってこないぞ！",
+    "reading": "かけてもいい。いちどはなれたら、もうもどってこないぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かけてもいい。いちどはなれたら、もうもどってこないぞ！"
+  },
+  "16_03_bear": {
+    "file": "voice/story3/japanese-poe/16_03_bear.mp3",
+    "sha256": "a82554fe880563f1bd504c593e2497dfbedbba629e08ca9554d76a56031ca318",
+    "text": "……い、今のは、なしだ",
+    "reading": "……い、いまのは、なしだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "……い、いまのは、なしだ。"
+  },
+  "17_01_chick": {
+    "file": "voice/story3/japanese-poe/17_01_chick.mp3",
+    "sha256": "746011f605a9e1d0444b202adee54936e474b796d673ef288f80f285add783aa",
+    "text": "戻ってきたー！",
+    "reading": "もどってきたー！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "もどってきたー！"
+  },
+  "17_02_bear": {
+    "file": "voice/story3/japanese-poe/17_02_bear.mp3",
+    "sha256": "4fe33668ac2cd3a42b683e55f439806dbdb90052f0dff3ec4ab181897ec569aa",
+    "text": "ぐぬぬ……たまたまだ！",
+    "reading": "ぐぬぬ……たまたまだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ぐぬぬ……たまたまだ！"
+  },
+  "21_01_bear": {
+    "file": "voice/story3/japanese-poe/21_01_bear.mp3",
+    "sha256": "4489be85a15a57c2e8259c00f34e79d4c92d7027699e7c894ee33ecec6f26507",
+    "text": "ほらみろ！ 小さくなるなら、そのうち帰れなくなる！",
+    "reading": "ほらみろ！ ちいさくなるなら、そのうちかえれなくなる！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ほらみろ！ ちいさくなるなら、そのうちかえれなくなる！"
+  },
+  "22_02_chick": {
+    "file": "voice/story3/japanese-poe/22_02_chick.mp3",
+    "sha256": "06037566be892df2697e97ff93195259e9d76f19b6f884aa8876f107247171d4",
+    "text": "帰ってきた回数は、灯ったランタンの数だね！",
+    "reading": "かえってきたかいすうは、ともったらんたんのかずだね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かえってきたかいすうは、ともったらんたんのかずだね！"
+  },
+  "24_02_chick": {
+    "file": "voice/story3/japanese-poe/24_02_chick.mp3",
+    "sha256": "0e324463bee822432bd432539665c702f39aaa31d716a8729b527c518945bdf3",
+    "text": "帰ってくる回数の平均が……無限大！ 発散だ！",
+    "reading": "かえってくるかいすうのへいきんが……むげんだい！ はっさんだ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "かえってくるかいすうのへいきんが……むげんだい！ はっさんだ！"
+  },
+  "27_01_chick": {
+    "file": "voice/story3/japanese-poe/27_01_chick.mp3",
+    "sha256": "f4e3dc91b26a574c9a246535c70f07da73028286d226e2d701c1a81a4262aaad",
+    "text": "でも、帰ってくる回数の平均は、無限大だった……！ だから、帰る確率は1！",
+    "reading": "でも、かえってくるかいすうのへいきんは、むげんだいだった……！ だから、かえるかくりつはいち！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でも、かえってくるかいすうのへいきんは、むげんだいだった……！ だから、かえるかくりつはいち！"
+  },
+  "27_02_bear": {
+    "file": "voice/story3/japanese-poe/27_02_bear.mp3",
+    "sha256": "027e018c6ae607ab44044625524cd69efb4474cc02a54c1164b0a1e7ccb42126",
+    "text": "なにぃっ！？",
+    "reading": "なにぃっ！？",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "なにぃっ！？"
+  },
+  "30_01_chick": {
+    "file": "voice/story3/japanese-poe/30_01_chick.mp3",
+    "sha256": "299027aa63b80ba6ff3aece752d5e9b8689798a8bcd93718a24b8017e94cde92",
+    "text": "でも、4方向もあると、数えるのがたいへんそう……",
+    "reading": "でも、よんほうこうもあると、かぞえるのがたいへんそう……",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でも、よんほうこうもあると、かぞえるのがたいへんそう……"
+  },
+  "35_01_chick": {
+    "file": "voice/story3/japanese-poe/35_01_chick.mp3",
+    "sha256": "eb0102f8080e4bd70f3d5453b01bac913bb25ca7d188452bc7e184310008b126",
+    "text": "調和級数だ！ 2個、4個、8個とまとめると、どのまとまりも2分の1より大きい。だから、どこまでも大きくなる！",
+    "reading": "ちょうわきゅうすうだ！ にこ、よんこ、はっことまとめると、どのまとまりもにぶんのいちよりおおきい。だから、どこまでもおおきくなる！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "ちょうわきゅうすうだ！ にこ、よんこ、はっことまとめると、どのまとまりもにぶんのいちよりおおきい。だから、どこまでもおおきくなる！"
+  },
+  "36_01_bear": {
+    "file": "voice/story3/japanese-poe/36_01_bear.mp3",
+    "sha256": "de3386df0a0bb3a93e55b969afce26e6e3e33838926445a47d6ec1e07fe7e627",
+    "text": "1万歩で、3回足らず！？ おそすぎるぞ！",
+    "reading": "いちまんぽで、さんかいたらず！？ おそすぎるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "いちまんぽで、さんかいたらず！？ おそすぎるぞ！"
+  },
+  "38_01_chick": {
+    "file": "voice/story3/japanese-poe/38_01_chick.mp3",
+    "sha256": "dbe18d6903152e8859390152a11fdc1514fc4e1ac15cb0a361b59365d831e20c",
+    "text": "じゃあ、もし全部足しても、有限だったら？",
+    "reading": "じゃあ、もしぜんぶたしても、ゆうげんだったら？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "じゃあ、もしぜんぶたしても、ゆうげんだったら？"
+  },
+  "40_01_chick": {
+    "file": "voice/story3/japanese-poe/40_01_chick.mp3",
+    "sha256": "f312deb027098ceab1dec9fb23b497b34e2ce35b4ef64af6fdbcdc6aecef1c58",
+    "text": "じゃあ、和が無限なら、無限回起きるの？",
+    "reading": "じゃあ、わがむげんなら、むげんかいおきるの？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "じゃあ、わがむげんなら、むげんかいおきるの？"
+  },
+  "41_01_chick": {
+    "file": "voice/story3/japanese-poe/41_01_chick.mp3",
+    "sha256": "ce72f7971def66a7aafd4cce698b980885dd909a8449693ecc76a286ab3b4cb7",
+    "text": "ケロくんは、毎朝ちゃんと帰ってくるから、安心ですね！",
+    "reading": "けろくんは、まいあさちゃんとかえってくるから、あんしんですね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "けろくんは、まいあさちゃんとかえってくるから、あんしんですね！"
+  },
+  "47_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/47_01_blue_bird.mp3",
+    "sha256": "c38703a5e4ec80045df58711cd42db6a441543473d901ffb2a8c65e82f3b6df6",
+    "text": "でたらめに飛んでも、ほとんど確実に帰ってこられるの……？ それって、どこまでも冒険できるってことだよねっ！",
+    "reading": "でたらめにとんでも、ほとんどかくじつにかえってこられるの……？ それって、どこまでもぼうけんできるってことだよねっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "でたらめにとんでも、ほとんどかくじつにかえってこられるの……？ それって、どこまでもぼうけんできるってことだよねっ！"
+  },
+  "48_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/48_01_blue_bird.mp3",
+    "sha256": "22c5493c1cfd41f1d5f984cffe384b3902e9997deee1bbb56fa18a587b91bdeb",
+    "text": "空なら、ルーレットじゃなくてサイコロっ！ 6つの目で、上・下・前・後・左・右！",
+    "reading": "そらなら、るーれっとじゃなくてさいころっ！ むっつのめで、うえ、した、まえ、うしろ、ひだり、みぎ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "そらなら、るーれっとじゃなくてさいころっ！ むっつのめで、うえ、した、まえ、うしろ、ひだり、みぎ！"
+  },
+  "50_01_blue_bird": {
+    "file": "voice/story3/japanese-poe/50_01_blue_bird.mp3",
+    "sha256": "02f635d2cfa338caffa150c8bc53fcfde5cbf630f8c5284ccd3af9db089f23cf",
+    "text": "いってきまーすっ！",
+    "reading": "いってきまーすっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "いってきまーすっ！"
+  },
+  "54_02_chick": {
+    "file": "voice/story3/japanese-poe/54_02_chick.mp3",
+    "sha256": "e247ae34b743ab86ca1eda11019b53a7983973acb701ebb485196edd946a501b",
+    "text": "次回も、ほとんど確実に見てね！",
+    "reading": "じかいも、ほとんどかくじつに、みてね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "じかいも、ほとんどかくじつに、みてね！"
+  }
+}

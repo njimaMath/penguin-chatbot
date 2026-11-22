@@ -1,0 +1,17 @@
+{
+  "12_02_chick": {
+    "start": 4.35,
+    "end": null,
+    "source_sha256": "c9e56b4c5bf5246f881f990f0a210df8c6e8890ea37cd1375efbf338880b57ed"
+  },
+  "17_02_chick": {
+    "start": 4.93,
+    "end": null,
+    "source_sha256": "f53dce7b1c6911b3ee73a6a495df93d7eca642fe5ff9b294a67b786361d1375f"
+  },
+  "49_01_chick": {
+    "start": 0,
+    "end": 0.8,
+    "source_sha256": "2e9a12c6d4647841c61183f9eeaac6a8824967480cfc2bae61ed8af7445a7615"
+  }
+}

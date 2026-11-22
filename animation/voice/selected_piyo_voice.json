@@ -1,0 +1,13 @@
+{
+  "character": "ピヨ",
+  "model": "ElevenLabs-v2.5-Turbo",
+  "voice": "Jessica",
+  "reference_audio_file": "animation/voice/output/chick/versions/piyo_voice_20261117_135653/poe_source.mp3",
+  "reference_audio_sha256": "b025d1fd823f087ebb02a7cccb70b774a4f58f921c3592b8ff6caad2a40c9db5",
+  "reference_profile_file": "animation/voice/output/chick/versions/piyo_voice_20261117_135653/sample_profile.json",
+  "direction": "明るく、きゃぴきゃぴと弾む、かわいらしいピヨの声",
+  "processing": "none",
+  "pitch_semitones": 0.0,
+  "tempo": 1.0,
+  "selection_basis": "ユーザーが採用したサンプルのモデルと声名を、本編のピヨ全20発話へ適用。台詞は元のまま。"
+}

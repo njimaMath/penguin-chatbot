@@ -1,0 +1,40 @@
+# Keep the published subtitles, timelines, and validation records in Git.
+/output/*
+!/output/episode.json
+!/output/story[0-9]*.srt
+!/output/story[0-9]*.timeline.json
+!/output/story[0-9]*.validation.json
+/production/runtime_probe/
+
+# Local tools, caches, logs, and Blender backups
+.venv/
+.venv-poe/
+node_modules/
+__pycache__/
+*.py[co]
+.pytest_cache/
+*.log
+*.blend[0-9]*
+
+# Animation footage, recordings, and artwork
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpeg
+*.jpg
+*.webp
+*.gif
+
+# Raw voice takes also use these filename extensions.
+/voice/**/*.source
+/voice/**/*.alternate
+/voice/**/*.jp
+/voice/**/*.pickup
+/voice/**/*.take

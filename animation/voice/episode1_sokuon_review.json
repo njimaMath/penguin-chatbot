@@ -1,0 +1,694 @@
+{
+  "take": "episode1_sokuon",
+  "previous_take": "episode1_take02",
+  "baseline_manifest": "animation/output/voice_takes/episode1_take02/manifest.json",
+  "asr": "Local whisper.cpp v1.8.3; multilingual small-q5_1; Japanese, no text prompt. Orthographic and homophone substitutions are retained.",
+  "inventory": {
+    "matching_lines": 22,
+    "small_tsu_in_speech": 29,
+    "expressive_final_occurrences": 6,
+    "internal_occurrences": 23,
+    "katakana_small_tsu_in_display": 0
+  },
+  "lines": {
+    "03_01_blue_bird": {
+      "display_text": "新入りさんだっ！ ようこそだよっ！ この島はね、天気も木の実の数も、ぜーんぶサイコロで決まるんだよっ",
+      "voice": "Sarah",
+      "previous_input": "しんいりさんだっ！ ようこそだよっ！ このしまはね、てんきも、きのみのかずも、ぜーんぶ、さいころできまるんだよっ！",
+      "previous_sha256": "16685bae8555aa8f3f129c43379cd6222a453dcf20c7c912a37df9c6020bee8c",
+      "sites": [
+        {
+          "position": 8,
+          "context": "さんだっ！ よ",
+          "kind": "expressive_final"
+        },
+        {
+          "position": 17,
+          "context": "そだよっ！ こ",
+          "kind": "expressive_final"
+        },
+        {
+          "position": 56,
+          "context": "んだよっ！",
+          "kind": "expressive_final"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "死にりさんだようこそだよこの島派ねー天気も気のみの数も全部 サイコロできまるんだよ",
+      "selected_transcription": "新入りさんだようこそだよ この島はね天気も木の身の数も全部サイコロで決まるんだよ",
+      "selected_input": "しんいりさんだ！ ようこそだよ！ このしまはね、てんきも、きのみのかずも……ぜーんぶ、さいころできまるんだよ！",
+      "selected_sha256": "20ce37be26076c74d9cabab1fece68c6a547626d60449a80df4b031fcd7e082c",
+      "superseded_sha256": "d28f52deb47a7ec83d05e998a89cd5b526a9d9922668d7412c107362ea8d9316"
+    },
+    "05_01_chick": {
+      "display_text": "ねえ、\"ランダム\"って、なに？",
+      "voice": "Jessica",
+      "previous_input": "ねえ、らんだむって、なに？",
+      "previous_sha256": "5acf7497215ab3aa32b5ad4a2ea08ec7e7d1e76595228a069a7f4410944da5e4",
+      "sites": [
+        {
+          "position": 8,
+          "context": "んだむって、な",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "ねぇランダムって何",
+      "selected_transcription": "ねぇランダムって何"
+    },
+    "09_02_chick": {
+      "display_text": "わあっ……！",
+      "voice": "Jessica",
+      "previous_input": "わあっ……！",
+      "previous_sha256": "4d2e1c2d37bf4b0d480584fe067c09a1e1ecfa882d271120ff1ba10efcfd8817",
+      "sites": [
+        {
+          "position": 3,
+          "context": "わあっ……！",
+          "kind": "expressive_final"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "わっ",
+      "selected_transcription": "わあ",
+      "selected_input": "わあ！",
+      "selected_sha256": "1b1e923f516f9c7f11ca317062a82e00a14d92215b4b54a72d3182a336315ea3"
+    },
+    "10_01_frog": {
+      "display_text": "ケロだケロ。ふちっこが落ち着くケロ",
+      "voice": "Bill",
+      "previous_input": "けろだけろ。ふちっこがおちつくけろ",
+      "previous_sha256": "9e3d97395a6beb9f1d24914a28143ce2428aa75f76231039568a9314e7429b7b",
+      "sites": [
+        {
+          "position": 9,
+          "context": "。ふちっこがお",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "ケロダケロ フチッコが落ちくケロ",
+      "selected_transcription": "ケロダケロ フチッコが落ちくケロ"
+    },
+    "11_01_rabbit": {
+      "display_text": "ミミです。きっちり半径20センチです",
+      "voice": "River",
+      "previous_input": "みみです。きっちり、はんけいにじゅうせんちです。",
+      "previous_sha256": "e248cb61fcebf9d1581f62f38eb4111e9a7c02609a2d244248397c773fc46dcf",
+      "sites": [
+        {
+          "position": 7,
+          "context": "す。きっちり、",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "耳です。きっちり半径に10cmです。",
+      "selected_transcription": "耳です。きっちり半径に10cmです。"
+    },
+    "13_01_blue_bird": {
+      "display_text": "わたしはお空にいるから、あとで分けてねっ！",
+      "voice": "Sarah",
+      "previous_input": "わたしはおそらにいるから、あとでわけてねっ！",
+      "previous_sha256": "f1b4de85d0069b8c41ebf57acaa793622aa02ff55ab5ad3d9cf2f4ade0fdeb7c",
+      "sites": [
+        {
+          "position": 21,
+          "context": "けてねっ！",
+          "kind": "expressive_final"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "私はお空にいるから後で分けて熱",
+      "selected_transcription": "私はお空にいるから後で分けてね",
+      "selected_input": "わたしはおそらにいるから、あとでわけてね！",
+      "selected_sha256": "e93bd6f5c5ade2e16b4ea8d75b163238420b7c769c1606bbbe6856c923190144"
+    },
+    "14_02_rabbit": {
+      "display_text": "ピーさん。ちょっと変わってるけど、島でいちばん頭がいいんですよ",
+      "voice": "River",
+      "previous_input": "ぴーさん。ちょっとかわってるけど、しまでいちばんあたまがいいんですよ",
+      "previous_sha256": "cf1652a3041155610fd7d86ff151595d3812ea68c57de0cfcdc2b4c28df35fb6",
+      "sites": [
+        {
+          "position": 8,
+          "context": "。ちょっとかわ",
+          "kind": "internal"
+        },
+        {
+          "position": 12,
+          "context": "とかわってるけ",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "Pさん ちょっと変わってるけど しまでちバナタマがいいんですよ",
+      "selected_transcription": "Pさん ちょっと変わってるけど しまでちバナタマがいいんですよ"
+    },
+    "15_01_chick": {
+      "display_text": "歓迎してくれたお礼に、ぼくからゲーム！ このパンケーキに\"ランダムに\"まっすぐナイフを入れます",
+      "voice": "Jessica",
+      "previous_input": "かんげいしてくれたおれいに、ぼくからげーむ！ このぱんけーきに、らんだむに、まっすぐないふをいれます。",
+      "previous_sha256": "14d10b001b5870244fa4b73bfa1b7de306a38b48f85ce4970855c177aa5d2cad",
+      "sites": [
+        {
+          "position": 40,
+          "context": "に、まっすぐな",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "歓迎してくれたお礼に僕からゲーム このパンケーキにランダムに真っ直ぐナイフを入れます",
+      "selected_transcription": "歓迎してくれたお礼に僕からゲーム このパンケーキにランダムに真っ直ぐナイフを入れます"
+    },
+    "16_02_bear": {
+      "display_text": "乗った！",
+      "voice": "George",
+      "previous_input": "のった！",
+      "previous_sha256": "57e204510580db40ece9142a5c7407cb854208b23392d5743dc09247b5dc5b41",
+      "sites": [
+        {
+          "position": 2,
+          "context": "のった！",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "乗った",
+      "selected_transcription": "乗った"
+    },
+    "18_01_frog": {
+      "display_text": "ぼくはふちが好きだから、ふちの2点をランダムに選ぶケロ。1点は固定していい。もう1点が反対側の120°に入れば長くなる。だから 1/3 ケロ",
+      "voice": "Bill",
+      "previous_input": "ぼくはふちがすきだから、ふちのにてんを、らんだむにえらぶ、けろ。いってんは、こていしていい。もういってんが、はんたいがわのひゃくにじゅうどにはいれば、ながくなる。だから、さんぶんのいち、けろ！",
+      "previous_sha256": "7efb9802776ec2ef76096237353798d0e5f7586b545544d2adffb73adf1d3cc3",
+      "sites": [
+        {
+          "position": 34,
+          "context": "ろ。いってんは",
+          "kind": "internal"
+        },
+        {
+          "position": 50,
+          "context": "もういってんが",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "僕は縁が好きだから縁の2点をランダムに選ぶケロ1点は固定していいもう1点が反対側の120度にはいれば長くなるだから3分の1ケロ",
+      "selected_transcription": "僕は縁が好きだから縁の2点をランダムに選ぶケロ1点は固定していいもう1点が反対側の120度にはいれば長くなるだから3分の1ケロ"
+    },
+    "19_01_rabbit": {
+      "display_text": "ちゃんと半径を1本決めて、その上の点をランダムに選びます。中心から半分より近ければ長くなるので、1/2 です",
+      "voice": "River",
+      "previous_input": "ちゃんとはんけいをいっぽんきめて、そのうえのてんを、らんだむにえらびます。ちゅうしんから、はんぶんよりちかければながくなるので、にぶんのいちです。",
+      "previous_sha256": "c3f11ab27b8e93bf350e16d43c97c299143a9b76c804fee5033bae680ee50da5",
+      "sites": [
+        {
+          "position": 11,
+          "context": "いをいっぽんき",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "ちゃんと半径を1本決めて、その上の点をランダムに選びます。中心から半分より近ければ長くなるので、2分の1です。",
+      "selected_transcription": "ちゃんと半径を1本決めて、その上の点をランダムに選びます。中心から半分より近ければ長くなるので、2分の1です。"
+    },
+    "23_01_chick": {
+      "display_text": "計算はみんな合ってるのに、答えがバラバラだよぉ……",
+      "voice": "Jessica",
+      "previous_input": "けいさんは、みんなあってるのに、こたえがばらばらだよぉ……",
+      "previous_sha256": "d3874090ac5c2c54b80dd795502f0c967c5231cd19a46701531012f02d6fd339",
+      "sites": [
+        {
+          "position": 11,
+          "context": "んなあってるの",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "ケイさんはみんなあってるのに答えがバラバラだよ",
+      "selected_transcription": "ケイさんはみんなあってるのに答えがバラバラだよ"
+    },
+    "25_01_penguin": {
+      "display_text": "三人とも正しい。間違っているのは、問題のほうだ",
+      "voice": "Alice",
+      "previous_input": "さんにんともただしい。まちがっているのは、もんだいのほうだ",
+      "previous_sha256": "db23c02a3fa0b0d2ed20be0443666a077d2ab4d0f41ca0d474512263315c9dc1",
+      "sites": [
+        {
+          "position": 15,
+          "context": "まちがっている",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "3人ともただし間違っているのは問題の方だ",
+      "selected_transcription": "3人ともただし間違っているのは問題の方だ"
+    },
+    "26_01_chick": {
+      "display_text": "やっぱり、ぼくの問題が……",
+      "voice": "Jessica",
+      "previous_input": "やっぱり、ぼくのもんだいが……",
+      "previous_sha256": "3281fae6c9411f75c8c79a4d0af2118d714cabdc4eca52bbde0a40bc39ed1841",
+      "sites": [
+        {
+          "position": 2,
+          "context": "やっぱり、",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "やっぱり僕の問題が",
+      "selected_transcription": "やっぱり僕の問題が"
+    },
+    "31_01_rabbit": {
+      "display_text": "じゃあ……結局、どうやって切ればいいんでしょう",
+      "voice": "River",
+      "previous_input": "じゃあ……けっきょく、どうやってきればいいんでしょう",
+      "previous_sha256": "239260f19972beeb8f17d730cf4235667ff2c4e0c700412dd79c163e0fb1f6d0",
+      "sites": [
+        {
+          "position": 7,
+          "context": "……けっきょく",
+          "kind": "internal"
+        },
+        {
+          "position": 15,
+          "context": "どうやってきれ",
+          "kind": "internal"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "じゃあ 結局 どうやってきればいいんでしょう",
+      "selected_transcription": "じゃあ 結局どうやって来ればいいんでしょう",
+      "selected_input": "じゃあ……け、きょく、どうやってきればいいんでしょう。",
+      "selected_sha256": "202f0617697c98258f2a1d79af1affb0336355c84485cc79fbb5c7fc499c9be4"
+    },
+    "34_01_penguin": {
+      "display_text": "的のちょうど真ん中、その一点に当たる確率は？",
+      "voice": "Alice",
+      "previous_input": "まとのちょうどまんなか、そのいってんにあたるかくりつは？",
+      "previous_sha256": "a545b2f916e38c3c3c17edfc37d888600f128223233543e178ff6efecd5262bb",
+      "sites": [
+        {
+          "position": 16,
+          "context": "そのいってんに",
+          "kind": "internal"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "窓の丁度真ん中その1点にあたる確率は",
+      "selected_transcription": "まとの丁度真ん中その一点にあたる確率は",
+      "selected_input": "まとのちょうどまんなか、その「いってん」に、あたるかくりつは？",
+      "selected_sha256": "9c2fa32eb7a903875756c04ef26b488f4bac9e8f96c65f3bf9cfda5c2f3e8d25"
+    },
+    "37_01_chick": {
+      "display_text": "確率0なのに、起きちゃったーー！！",
+      "voice": "Jessica",
+      "previous_input": "かくりつぜろなのに、おきちゃったーー！！",
+      "previous_sha256": "a8e8c5cb55d37d6ac5105f957266891f91b567f8062ae86c4655918250bfefd8",
+      "sites": [
+        {
+          "position": 15,
+          "context": "きちゃったーー",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "確率ゼロなのに起きちゃった",
+      "selected_transcription": "確率ゼロなのに起きちゃった"
+    },
+    "39_01_penguin": {
+      "display_text": "どの一点に当たる確率も0だ。でも、どこかには必ず当たる。どこに当たっても、同じくらいの奇跡なんだ。確率は\"数えられる個数\"までしか足し合わせられない。点は数えきれないほどあるから、矛盾しない",
+      "voice": "Alice",
+      "previous_input": "どのいってんにあたるかくりつも、ぜろだ。でも、どこかにはかならずあたる。どこにあたっても、おなじくらいのきせきなんだ。かくりつは、「かぞえられるこすう」までしか、たしあわせられない。てんはかぞえきれないほどあるから、むじゅんしない。",
+      "previous_sha256": "96b5cfacdccb1962d036419e2f98c20f04634b40314728e8e4f7f5e8d546a8b8",
+      "sites": [
+        {
+          "position": 4,
+          "context": "どのいってんに",
+          "kind": "internal"
+        },
+        {
+          "position": 42,
+          "context": "にあたっても、",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "どの一点にあたる確率もゼロだでもどこかには必ずあたる どこにあたっても同じくらいの奇跡なんだ確率は数えられる個数までしか足し合わせられない 天派数えきれないほどあるから矛盾しない",
+      "selected_transcription": "どの一点にあたる確率もゼロだでもどこかには必ずあたる どこにあたっても同じくらいの奇跡なんだ確率は数えられる個数までしか足し合わせられない 天派数えきれないほどあるから矛盾しない"
+    },
+    "42_01_rabbit": {
+      "display_text": "さっきは、ごめんなさい",
+      "voice": "River",
+      "previous_input": "さっきは、ごめんなさい",
+      "previous_sha256": "fcd870751ca3de29a6495e7db23e346e955f9d4d7c079ec5dbee449e4cf8893b",
+      "sites": [
+        {
+          "position": 2,
+          "context": "さっきは、",
+          "kind": "internal"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "さつきはごめんなさい",
+      "selected_transcription": "さっきはごめんなさい",
+      "selected_input": "「さっき」は、ごめんなさい。",
+      "selected_sha256": "7de9e5926b0341b739992f82893a60508a16944a4f8a2002eb1e79519f0c491b"
+    },
+    "44_01_rabbit": {
+      "display_text": "ルリちゃんの分は、とっておきますね",
+      "voice": "River",
+      "previous_input": "るりちゃんのぶんは、とっておきますね",
+      "previous_sha256": "64871d00637a8b584350282ae03a868eac366f4d0fb088e54c4e653fab6a06e2",
+      "sites": [
+        {
+          "position": 12,
+          "context": "は、とっておき",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "ルリちゃんの文は取っておきますね",
+      "selected_transcription": "ルリちゃんの文は取っておきますね"
+    },
+    "47_01_blue_bird": {
+      "display_text": "みんなー！ 空からだとパンケーキが点に見えるよっ！",
+      "voice": "Sarah",
+      "previous_input": "みんなー！ そらからだとぱんけーきがてんにみえるよっ！",
+      "previous_sha256": "741b58bf21b4cdd4cae6babbf0fc13dcad5e744b24a777d1b33958f285f44e8b",
+      "sites": [
+        {
+          "position": 26,
+          "context": "えるよっ！",
+          "kind": "expressive_final"
+        }
+      ],
+      "decision": "retake",
+      "original_transcription": "みんな!空からだとパンケ気が手に見える様子!",
+      "selected_transcription": "みんな空からだとパンケーキが天に見えるよ",
+      "selected_input": "みんなー！ そらからだと、ぱんけーきが、てんに、みえるよ！",
+      "selected_sha256": "0c639523e17e8711d1d52370ee168c8cccb38bd478755e8b262842760b7aea7c"
+    },
+    "51_01_bear": {
+      "display_text": "必勝法を見つけた！ 次回『クマのはちみつ必勝法』！",
+      "voice": "George",
+      "previous_input": "ひっしょうほうをみつけた！ じかい、くまのはちみつひっしょうほう！",
+      "previous_sha256": "78d1543676ea543e77f419a665286b274161a6465504c5cc591f09238d1eb73d",
+      "sites": [
+        {
+          "position": 2,
+          "context": "ひっしょう",
+          "kind": "internal"
+        },
+        {
+          "position": 27,
+          "context": "みつひっしょう",
+          "kind": "internal"
+        }
+      ],
+      "decision": "reuse",
+      "original_transcription": "必勝法を見つけた次回「クマの蜂」 密必勝法",
+      "selected_transcription": "必勝法を見つけた次回「クマの蜂」 密必勝法"
+    }
+  },
+  "recordings": {
+    "02_01_chick": {
+      "input_sha256": "e5c5906ebb0f8800c88b9aaf7b3c7bbadb63d2e354710ee38ad8cdf11758120e",
+      "audio_sha256": "7364d0127bcf465d03d0d94a701a0998551338d98e0ba70f4b77fcad156e7e85"
+    },
+    "03_01_blue_bird": {
+      "input_sha256": "d710d4479f68552e2afc8b60407bee8569c9856e3312f546d9e5855743c77d38",
+      "audio_sha256": "20ce37be26076c74d9cabab1fece68c6a547626d60449a80df4b031fcd7e082c",
+      "source": "animation/voice/story1_approved/03_01_blue_bird-v4.wav",
+      "model": "Eleven v4",
+      "model_id": "eleven_v4",
+      "provider": "ElevenLabs",
+      "provider_prompt": "[cheerfully] しんいりさんだ！ ようこそだよ！ このしまはね、てんきも、きのみのかずも……ぜーんぶ、さいころできまるんだよ！",
+      "source_audio_sha256": "23d98ecfab1af2323ec56474523a72979e8221cb883e654d38c257feaa30c349",
+      "segment_seconds": [
+        0.0,
+        8.36
+      ],
+      "duration_seconds": 8.36
+    },
+    "04_01_chick": {
+      "input_sha256": "e368b1faf8a83655794010ffe6219bdc3b4b1a48a016708a90e3878c6a1b58e5",
+      "audio_sha256": "3b340e38842aa495de1d1356e48dde210464122cb90dfd1ff993db3f9af3e7a0"
+    },
+    "05_01_chick": {
+      "input_sha256": "c59e7e37d50d1dd41ac6ec09da7cee1fbefa479552cb6dd9fa07c304451d4f6e",
+      "audio_sha256": "5acf7497215ab3aa32b5ad4a2ea08ec7e7d1e76595228a069a7f4410944da5e4"
+    },
+    "06_01_penguin": {
+      "input_sha256": "b17c97626fd80b2b7657eb03870fffa2a8e7b223b0c4d8b29f6f88946755bf62",
+      "audio_sha256": "ab02cefe7d2db3ae05ca2f662f2b71d01fcbb6335e4de52d00231824b4b12b14"
+    },
+    "07_01_chick": {
+      "input_sha256": "a385d4fb25373585824579edaa69272ee4c0af81513147050e006f9a0c452bef",
+      "audio_sha256": "5de62bf2737b8360ce5274e636a19431446fa0c0c2210956e9759b14a07f4dca"
+    },
+    "09_01_rabbit": {
+      "input_sha256": "88165a7d69aba16b6b6995d091912d1c8be9f2241753deb13a145991177f087c",
+      "audio_sha256": "6ccafa303995b7a35beb47ccb85bf8269c4625f9e386fa50befa364b8c11a867"
+    },
+    "09_02_chick": {
+      "input_sha256": "821ec32c9ea7ab81913033496f94723fe7a7e1fc22c7ba561c0082679d04b4e7",
+      "audio_sha256": "1b1e923f516f9c7f11ca317062a82e00a14d92215b4b54a72d3182a336315ea3"
+    },
+    "10_01_frog": {
+      "input_sha256": "05ea8e61eb2f4bb68eaa906eec519ad02e590c916cea7b77aa64613c9b39754b",
+      "audio_sha256": "9e3d97395a6beb9f1d24914a28143ce2428aa75f76231039568a9314e7429b7b"
+    },
+    "11_01_rabbit": {
+      "input_sha256": "7b2da59ffcd67e4b2a9bff10bafcd17af78a4719a8234bb026967d20cb0e50f4",
+      "audio_sha256": "e248cb61fcebf9d1581f62f38eb4111e9a7c02609a2d244248397c773fc46dcf"
+    },
+    "12_01_bear": {
+      "input_sha256": "2f0a24fba7caef91f924bdbbbc66251baaf0b5a8edc7c05e2cfd2e280073012f",
+      "audio_sha256": "dee7f977fb112be7dba8551a8847825306d8696a3f7151da144ead24599bd597"
+    },
+    "12_02_chick": {
+      "input_sha256": "a32409f30536bff70eddac87b949dc1f822dfab278812c4ed3749e7f556667b7",
+      "audio_sha256": "1a1eaeb337c041b06b6b1606d34a87a6d64f9eb6967c2f33a171af2b7ac752ff"
+    },
+    "13_01_blue_bird": {
+      "input_sha256": "3ccec6c4bc7a457cbd7252d961c8d1e65a7ad79f219777822dcbd95439469b71",
+      "audio_sha256": "e93bd6f5c5ade2e16b4ea8d75b163238420b7c769c1606bbbe6856c923190144"
+    },
+    "13_02_rabbit": {
+      "input_sha256": "6ef4d6edf53d8fa058689dba8027a8067eb254fac4d2b21a4a1c3e4efd2ff15f",
+      "audio_sha256": "3b761bf4b5fffa58a3c9415c669bcefb8ec4118ab5edbe3c344f46e78e7dd4c0"
+    },
+    "14_01_chick": {
+      "input_sha256": "1a9a511a484e532de692ac00426d67dfad2476fca931f431b07e52bddd694ffe",
+      "audio_sha256": "31f73c67fbb6a57a69c0d809a60cab0a66ee3c7c03adcfe1a4223b59894dfbdd"
+    },
+    "14_02_rabbit": {
+      "input_sha256": "66aff6289e7dd206dcedf7537fbaa074d43de1328118ccfccd5ec59c3b520bad",
+      "audio_sha256": "cf1652a3041155610fd7d86ff151595d3812ea68c57de0cfcdc2b4c28df35fb6"
+    },
+    "15_01_chick": {
+      "input_sha256": "3b004e0b7b444559b31b8f448830aa843434ce4e6e2e4188b824b32f312ef897",
+      "audio_sha256": "14d10b001b5870244fa4b73bfa1b7de306a38b48f85ce4970855c177aa5d2cad"
+    },
+    "16_01_chick": {
+      "input_sha256": "607c4ed129f964f7863fd75eb1a55d8cbcea5a066c8943e3f91543ff58ab6368",
+      "audio_sha256": "053cb4edce833e35129cde4904fea09bee4098ac73173d19f2e7a71a5e69ce9c"
+    },
+    "16_02_bear": {
+      "input_sha256": "a2221a376a6b4bc7bcef91e30df40c243f95ff3c0a5a1e8611186ebf39f57073",
+      "audio_sha256": "57e204510580db40ece9142a5c7407cb854208b23392d5743dc09247b5dc5b41"
+    },
+    "17_01_penguin": {
+      "input_sha256": "0655cc8b437e1106623c16c60ba8b4bc0fba293f7c8ef63b0b0c6b0c387bf06c",
+      "audio_sha256": "351882ea07056784998e6f6d2ac4cf2f1664e91416eebf7d008c79f5cc933838"
+    },
+    "17_02_chick": {
+      "input_sha256": "7bd2d05931f781e40e5852ecf66f16fc60edd15740c40c517d847b404c718b48",
+      "audio_sha256": "2b737849600cb350e9544bea2aeef831834c5a64ec4e721d2ec2f3fb3f43d401"
+    },
+    "18_01_frog": {
+      "input_sha256": "ff7498762117b1b020429040323890d9f74d3b39f5b0d3fadff2784711e45ba1",
+      "audio_sha256": "7efb9802776ec2ef76096237353798d0e5f7586b545544d2adffb73adf1d3cc3"
+    },
+    "19_01_rabbit": {
+      "input_sha256": "f9e74e4b7bdab21277796a8f33dbcd64ceb7bf3b9c2c06e28109c0b16c7fbf12",
+      "audio_sha256": "c3f11ab27b8e93bf350e16d43c97c299143a9b76c804fee5033bae680ee50da5"
+    },
+    "20_01_bear": {
+      "input_sha256": "8e0b761ae79401df307c2104a90ac56732d3710b991dd906d19432bb0551ad4e",
+      "audio_sha256": "9cb1875a1dd93b66e91572f90079d0640c934b785d5b39bbac35797bf29aa204"
+    },
+    "21_01_frog": {
+      "input_sha256": "531cfb26c03c1e46cc216d82233647d509816909d9becee1a4bd3cc8ce352342",
+      "audio_sha256": "74e4fb1c08e7ad86c7d26edaf80e7a8cbeb640c4c54425ca86ee4006207464db"
+    },
+    "21_02_rabbit": {
+      "input_sha256": "82740f3bb6e5b8c54f753fb8d78fba0ca445349edf550aa49625a2e2c22fde87",
+      "audio_sha256": "696e6dfde0493b06ae7620c0933c833cd5a261c718ea3f7b31ced2969818de36"
+    },
+    "21_03_bear": {
+      "input_sha256": "6f4bc9cf3cd0af27646adc9d2219c77f577a62cab01000fce19567f7aa9992d3",
+      "audio_sha256": "93a57e349212d5136a5ef0b83297b2f9daac514c6a16c5f2572ac14d37aa51ad"
+    },
+    "22_01_bear": {
+      "input_sha256": "c79a6cb4d5a7f3a72d90d64fc6bfd46ee684aeeece13d0a344eb475124724a23",
+      "audio_sha256": "f077b6fde9afe547549e751f64030edf08eff6d13db60fd1a7380d996705fdd4"
+    },
+    "22_02_rabbit": {
+      "input_sha256": "dba15f2ccf734afc38c0529a1fc5588ee32273e5e1962a77cd3cc14bf17afb44",
+      "audio_sha256": "bc2b6bd715fa398bf9ad32ddc9136ed422b6663bc81f435615596ccbccada378"
+    },
+    "22_03_frog": {
+      "input_sha256": "4f24bb66a0eacadc4e91df745410914061f10a374a2dda0703a3508855fbbd02",
+      "audio_sha256": "04f601391727ebbcbb9a551e9f8f81ac5dd1a7afead5dd411e9f9a6c347d825d"
+    },
+    "23_01_chick": {
+      "input_sha256": "74e177ff4a238d17c033dcd0d1d945590ae08e46d66ee97aaadc2f0364499ace",
+      "audio_sha256": "d3874090ac5c2c54b80dd795502f0c967c5231cd19a46701531012f02d6fd339"
+    },
+    "24_01_chick": {
+      "input_sha256": "66b5d7977bad8593e49002f5f035a2478cdf6a90453a20bf4bf311479ca329ae",
+      "audio_sha256": "bf355c2ab1adb7e78d37bae2bddff89055e6d93ed47b31127db945682a7fcc63"
+    },
+    "25_01_penguin": {
+      "input_sha256": "f77f1b4e3be1b59da22405c39c9d097e5f43c9f8f06b89e9a072fc1100bbc762",
+      "audio_sha256": "db23c02a3fa0b0d2ed20be0443666a077d2ab4d0f41ca0d474512263315c9dc1"
+    },
+    "26_01_chick": {
+      "input_sha256": "894ac98b276048aab5bd84ed1a3846e011432bebd51de54a085f36cc56c6a0ed",
+      "audio_sha256": "3281fae6c9411f75c8c79a4d0af2118d714cabdc4eca52bbde0a40bc39ed1841"
+    },
+    "26_02_penguin": {
+      "input_sha256": "a4118e46c0120f6af3b443406593233cae3ea635137a6ad4746bed6afc72a4ae",
+      "audio_sha256": "da13d56e61977a8f75ce7b3f4034bd0c1d8ac99e87dc5e995eac62a1febef27d"
+    },
+    "27_01_penguin": {
+      "input_sha256": "43d135068683d633f7956a07ec524774d82855f5c11faf8ccff56e48f1fab9a8",
+      "audio_sha256": "6e17e4a27ad1631faccf9bfd05bcb4c541c75c169d21a8da6277e885f22fd55f"
+    },
+    "28_01_penguin": {
+      "input_sha256": "d56b53b9a94516fbdc3b3619c5abd07e3289c81f9ece8270128203d800f6c0c1",
+      "audio_sha256": "d83954333cb5a1596ecdf28851b317f1e28f1838e8e05d17e1a7d0fcb865b091"
+    },
+    "29_01_chick": {
+      "input_sha256": "6335fa4bd5ac090c7af4a7e4ff76df6de0317bfac8aa792aabca0deb1908767b",
+      "audio_sha256": "64f26050bb645075521b33930658db230961708cb874a24e0ea9dae1862924aa"
+    },
+    "30_01_penguin": {
+      "input_sha256": "ca49696f81b77097651036e092a3cecfe13fb6b0e786156d0e8aad73ed342c8c",
+      "audio_sha256": "1da42aee6526191a152efd40af4e8a86898645cbf18646e3492316f445e1a109"
+    },
+    "31_01_rabbit": {
+      "input_sha256": "bcd7c6859728fdf6a83e3207a1e92f41d132f2cc671f341593cb3456e4c38957",
+      "audio_sha256": "202f0617697c98258f2a1d79af1affb0336355c84485cc79fbb5c7fc499c9be4"
+    },
+    "31_02_penguin": {
+      "input_sha256": "df2a7a91a465b7bccfbca5b32e006401f8152e64677316d26a7b5065a0788b75",
+      "audio_sha256": "6b7a8a1732c5e26c34221d697dfee9c097842d6ad3f97b1accc3432496d6d63d"
+    },
+    "32_01_bear": {
+      "input_sha256": "5fba6feeec7a01a950b05fb0cd8bf1528223fedeb3d1530faaa8de523d888baa",
+      "audio_sha256": "936335ef434d390709d64b6033226d5e549f768ab42cfb7ff94724f0310fa8b0"
+    },
+    "32_02_frog": {
+      "input_sha256": "7ebf47f683bbe9e09144c4e2afb90b270c3b15675aca919d252ac864e9db6328",
+      "audio_sha256": "3139a2d7eae7f351cf23a25886c038459ba88afebff329885f946d55769b424f"
+    },
+    "34_01_penguin": {
+      "input_sha256": "6c39f00fe0c6fe34e368b2c7984b3bbcbd7f1d200565f2e24f4e1419b9c78c0d",
+      "audio_sha256": "9c2fa32eb7a903875756c04ef26b488f4bac9e8f96c65f3bf9cfda5c2f3e8d25"
+    },
+    "34_02_chick": {
+      "input_sha256": "475f46b33fa613f2b39a6d509637d75d31830f56396c60d7668b38b7def7277d",
+      "audio_sha256": "4c2381dcbfaac383411030bd5baf63154c101c5732b79c804bfe1a83f786f7b3"
+    },
+    "34_03_penguin": {
+      "input_sha256": "fa75e82fedaf0fb395da88893c8c3ab34315bf58d6b4551ced7438cc5fc5a26b",
+      "audio_sha256": "089062cc18fe4f31958280aabea17a6a1f8cd0c2d08e44cfed5a8f2ba23865f1"
+    },
+    "37_01_chick": {
+      "input_sha256": "6f6867e3e42ab7704f722883af7da3ff88a2ca5a1136830f408e62fa27934dbd",
+      "audio_sha256": "a8e8c5cb55d37d6ac5105f957266891f91b567f8062ae86c4655918250bfefd8"
+    },
+    "38_01_bear": {
+      "input_sha256": "d69faaa643ce24d71062158b2a870ab3dc1da23b6e2ed06fc88e599a38202d13",
+      "audio_sha256": "fca7377cfa298cc04c36fb9ccf3a522f64fdb27b1faf0a9d8718a2112b305f38"
+    },
+    "39_01_penguin": {
+      "input_sha256": "8b07ec1630c7fb1554e00cf544344b364d0391e7e62d026f0e0158307f2a0c70",
+      "audio_sha256": "96b5cfacdccb1962d036419e2f98c20f04634b40314728e8e4f7f5e8d546a8b8"
+    },
+    "40_01_rabbit": {
+      "input_sha256": "6d64c05259ca526ca28c80c5b31f457d500476adc2eb4b1a8a7870c19794cb8e",
+      "audio_sha256": "902f2041da0ad91b3449da448fa130d3c859801cbb2b8f80ba1e613599148be7"
+    },
+    "41_01_frog": {
+      "input_sha256": "994c67a1f78a5228780cb86bf8862736a44035a2dd2747014270299cd8fdbab3",
+      "audio_sha256": "072cdcf7623844faa439f6b509bc336a398e57b91ee12b487eb96bce4216d014"
+    },
+    "41_02_bear": {
+      "input_sha256": "0ad5f4addd31eb6e0aa893577c6b2ee2e1e7f0ceb19322133d8095a91b04021e",
+      "audio_sha256": "ef7b09ee9a3bd2b4e1366f097f801bca4fe56c8720f7512d1c63214458b59510"
+    },
+    "42_01_rabbit": {
+      "input_sha256": "3ba99ffec639c15455579af8b265025d8f3dc5689de85fa9d6dafc0b8f13573b",
+      "audio_sha256": "7de9e5926b0341b739992f82893a60508a16944a4f8a2002eb1e79519f0c491b"
+    },
+    "42_02_bear": {
+      "input_sha256": "5db23b59dc2ead73917667837625420639ca4e94827ef2afcd9a79fb39c5a21c",
+      "audio_sha256": "4e5ce25b67e84b6b922dbf400c0b44e7b178c1d5736b63bd4b35d93b33f94b88"
+    },
+    "42_03_frog": {
+      "input_sha256": "6e2071816b56ca193a7acac022351b464861b3596e72de263f090310625f9f2c",
+      "audio_sha256": "f4e21f7c767fdd5f12b37d60f7e95f711ab7d27278829e8d4d2c7b720ed3660c"
+    },
+    "43_01_chick": {
+      "input_sha256": "20ce018bfd497b934c6b54059b6b41af2abd921380d149e3d0a8a8f29a55f585",
+      "audio_sha256": "d6c3ad5eedc169978f877f03c59567eb08d93d28fc298da1e2fa827bf6c4bdd5"
+    },
+    "44_01_rabbit": {
+      "input_sha256": "5cd1d64be710bb8f4f1f688485149c3abc16cf5fbae19d75c249d8ea61d56c48",
+      "audio_sha256": "64871d00637a8b584350282ae03a868eac366f4d0fb088e54c4e653fab6a06e2"
+    },
+    "45_01_penguin": {
+      "input_sha256": "726bd97c115c6db765311342145b2a78f4ec30340f9dc5f1325723d694babebb",
+      "audio_sha256": "02652aa072383635e016ea78d53e5648557daec75ba92d86203af5c065efc7a9"
+    },
+    "46_01_penguin": {
+      "input_sha256": "d851bd628f4be8531410ebaf9995de8b5a405af8c226d81a7f3bfa82c5bc073f",
+      "audio_sha256": "768f64abe79e77a5720f35e822b5bacdb953727da5fef35feaad06a28400029a"
+    },
+    "46_02_chick": {
+      "input_sha256": "b2ddb58dfd0ba51a9158e8ad038935a475304c902b33a5f31abf17b6e050c56a",
+      "audio_sha256": "1394560526ed54a94f9d465e21a86e3ed3bfa40ff380813ece669d7b6cdc873a"
+    },
+    "47_01_blue_bird": {
+      "input_sha256": "8e58a2f31282d665f0b0af43741de2e5f80321f42926df5df026e67c25ef7178",
+      "audio_sha256": "0c639523e17e8711d1d52370ee168c8cccb38bd478755e8b262842760b7aea7c"
+    },
+    "49_01_chick": {
+      "input_sha256": "eae76b13b32b14159bf4ed82611a273550b6178ca63a247dd9d7cdaba6b17275",
+      "audio_sha256": "8d23f99a1a52af54bb5fc6d39ff21e99c88fefb87dda28faaf20283f504c9001"
+    },
+    "49_02_penguin": {
+      "input_sha256": "7f71c0098893ba963cbec70524d6fb390a67340eeee02f12e7367cf5ff27e6ab",
+      "audio_sha256": "8b254beb106bbb001e32146a290a3243145c5e25397974d2463e27a960dddafc"
+    },
+    "50_01_penguin": {
+      "input_sha256": "3d916520bdcf13b10cd4f42d4cedd739bfa3ad8da20c1f957fcfe52591df15d1",
+      "audio_sha256": "e3c4d7c715cf46569a90ee5aed4fae826349b526cf978e9e77f17b8b3a8cc728"
+    },
+    "51_01_bear": {
+      "input_sha256": "e312f1361fb270aad4fc344cf1877f9f7a4d5e4bbc9304f4cb57e7972cd5ffb2",
+      "audio_sha256": "78d1543676ea543e77f419a665286b274161a6465504c5cc591f09238d1eb73d"
+    },
+    "51_02_chick": {
+      "input_sha256": "83910b135be7d26eb7542e1524277b4dcc9e71bdb24e140e9040b573030dd5b4",
+      "audio_sha256": "a185c4a61a26b5fd9e7d5c83e3e1f2c3d9f8e7a6d277e4b8b2fe15f26a9888b2"
+    }
+  }
+}

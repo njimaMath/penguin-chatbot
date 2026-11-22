@@ -1,0 +1,29 @@
+{
+  "27_01_blue_bird": {
+    "file": "voice/story2/pickups/27_01_blue_bird.mp3",
+    "sha256": "cd11a2b6989a7a0ddcaf440838abb040fac8bcf39dd4c7664f98d94ed45f2a6b",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "prompt": "[bright, confident, clear Japanese] つぎのこいん、なげるよ。 [long pause] いっくよーっ！",
+    "lead": "つぎのこいん、なげるよ。",
+    "speech_text": "いっくよーっ！"
+  },
+  "29_01_chick": {
+    "file": "voice/story2/pickups/29_01_chick.mp3",
+    "sha256": "fbe2e24f447621ee61e68b39071dc1695d27df63fa5de07e46ee034c55accdb7",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "prompt": "[high, chirpy, amazed, with clear Japanese diction] こいんが、ふちでとまったよ。 [long pause] た、たったーっ！？",
+    "lead": "こいんが、ふちでとまったよ。",
+    "speech_text": "た、たったーっ！？"
+  },
+  "50_01_frog": {
+    "file": "voice/story2/pickups/50_01_frog.mp3",
+    "sha256": "bb9f74cf77cb7f162ba0a673727ad8785c893b59bc050c3ddbb55b9f4c0fec12",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "prompt": "ひゃくつぼの、もとをとるには、さいしょに、ろっかいつづけて、うらがいる。ろくじゅうよんかいに、いっかいけろ。",
+    "lead": "",
+    "speech_text": "ひゃくつぼの、もとをとるには、さいしょに、ろっかいつづけて、うらがいる。ろくじゅうよんかいに、いっかいけろ。"
+  }
+}

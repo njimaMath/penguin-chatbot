@@ -1,0 +1,55 @@
+{
+  "model": "ElevenLabs-v2.5-Turbo",
+  "source": "animation/story/",
+  "source_files": ["animation/story/story_setting.txt", "animation/story/story2--6.txt"],
+  "characters": [
+    {
+      "folder": "penguin",
+      "name": "ピー",
+      "animal": "ペンギン",
+      "direction": "落ち着いた少年声。短く言い切る。口癖は「それ、可測？」。",
+      "text": "運じゃない。定理だ。まずは1次元から考えよう。……それ、可測？",
+      "voices": ["Liam", "River", "Will"]
+    },
+    {
+      "folder": "chick",
+      "name": "ピヨ",
+      "animal": "ひよこ",
+      "direction": "高く元気。疑問形が多い。",
+      "text": "小さくなるなら、そのうち帰れなくなるんじゃない？",
+      "voices": ["River", "Jessica"]
+    },
+    {
+      "folder": "rabbit",
+      "name": "ミミ",
+      "animal": "うさぎ",
+      "direction": "やわらかい少女声。ていねい語まじり。",
+      "text": "でも……半分の確率で、もらえるのは2壺ですよね？",
+      "voices": ["Alice", "Matilda"]
+    },
+    {
+      "folder": "frog",
+      "name": "ケロ",
+      "animal": "カエル",
+      "direction": "のんびり。語尾は「〜ケロ」。",
+      "text": "調和級数が、ぼくをおうちに帰してくれるケロ。",
+      "voices": ["Chris", "Bill"]
+    },
+    {
+      "folder": "blue_bird",
+      "name": "ルリ",
+      "animal": "青い鳥",
+      "direction": "明るく弾む。語尾は「〜だよっ」。",
+      "text": "話は聞いたよっ！ わたしも空でやってみる！ 絶対帰ってこられるんでしょ？",
+      "voices": ["Sarah", "Jessica"]
+    },
+    {
+      "folder": "bear",
+      "name": "ゴロー",
+      "animal": "クマ",
+      "direction": "太い声で大げさ。口癖は「期待値は無限大だ！」。",
+      "text": "見つけたぞ……絶対に負けない必勝法！ 期待値は無限大だ！",
+      "voices": ["Brian", "George"]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "reference": "output/.story5-build",
+  "reference_sha256": "b2c0c952667983e138bbfa33b78a844a7404e92e0778bb58e25190967bb566a3",
+  "replace": [9, 20],
+  "scenes": [
+    {
+      "shot": 9, "effect": "pondJump", "theme": "coast", "minimum": 6.3,
+      "direction": "ケロが赤い旗の葉から右の葉へ跳び、左へ跳ね返る。ピヨの足先まで水しぶきが届く。",
+      "lines": [
+        ["frog", "見てて。右にぴょん、左にぴょん！", "みてて。みぎにぴょん、ひだりにぴょん！"],
+        ["chick", "同じ葉っぱに戻った！", "おなじはっぱにもどった！"]
+      ]
+    },
+    {
+      "shot": 10, "effect": "cloudTurns", "theme": "sky", "minimum": 7.0,
+      "direction": "ピヨが思い浮かべる空の旅。同じ旗を出発点に、ルリが右、上、左と飛ぶ。上へ飛ぶところで一呼吸置く。",
+      "lines": [
+        ["chick", "ルリちゃんが飛んだら、どうなるの？", "るりちゃんがとんだら、どうなるの？"],
+        ["blue_bird", "右、上、それから……左っ！", "みぎ、うえ、それから……ひだりっ！"]
+      ]
+    },
+    {
+      "shot": 11, "effect": "aboveHome", "theme": "sky", "minimum": 4.7,
+      "direction": "旗とルリは左右も奥行きも一致している。横から寄り、高さだけ一段ずれているのが見える。",
+      "lines": [
+        ["chick", "あっ、旗の真上！　高さも合わなきゃ！", "あっ、はたのまうえ！　たかさもあわなきゃ！"]
+      ]
+    },
+    {
+      "shot": 13, "effect": "returnStamps", "theme": "coast", "minimum": 6.6,
+      "direction": "ピーが浜辺で手帳を開く。100個の印のうち34個に色がつき、何度でも飛び続けたときの帰還確率を示す。",
+      "lines": [
+        ["penguin", "一度でも元の場所に帰れる確率は、およそ0.34だ。", "いちどでももとのばしょにかえれるかくりつは、およそれいてんさんよんだ。"]
+      ]
+    },
+    {
+      "shot": 15, "effect": "waiting", "theme": "village", "minimum": 3.1,
+      "direction": "ピヨは空の止まり木を見上げ、ゴローが手元で紙を折る。紙の先が飛行機の形になる。",
+      "lines": [
+        ["chick", "待ってるだけじゃ……。", "まってるだけじゃ……。"]
+      ]
+    },
+    {
+      "shot": 19, "effect": "launchGlider", "theme": "coast", "minimum": 4.4,
+      "direction": "ゴローが浜を駆けて紙飛行機を放つ。ピヨが走って目で追う。",
+      "lines": [
+        ["bear", "なら、みんなで空を探せばいい！", "なら、みんなでそらをさがせばいい！"]
+      ]
+    },
+    {
+      "shot": 20, "effect": "missInClouds", "theme": "sky", "minimum": 7.1,
+      "direction": "想像の中で、紙飛行機とルリが高さの違う雲を逆方向に通過する。飛行機が折り返し、浜辺にすとんと着地する。",
+      "lines": [
+        ["chick", "あっ、すれ違っちゃった！", "あっ、すれちがっちゃった！"],
+        ["penguin", "空で探せば、探すほうも迷子になるかもしれない。", "そらでさがせば、さがすほうもまいごになるかもしれない。"]
+      ]
+    }
+  ],
+  "addresses": {
+    "21": ["chick", "ピーさん……どうして、そんなことまで知ってるの……？", "ぴーさん……どうして、そんなことまでしってるの……？"],
+    "43": ["blue_bird", "いたっ……ピーさん……？", "いたっ……ぴーさん……？"],
+    "49": ["blue_bird", "ピーさんも、昔は飛んでたんだね。……わたし、また空を飛んでもいい？", "ぴーさんも、むかしはとんでたんだね。……わたし、またそらをとんでもいい？"]
+  },
+  "preview": [
+    ["bear", "橋が足りないなら……俺がなるっ！", "はしがたりないなら……おれがなるっ！"],
+    ["penguin", "「ほとんど確実に、ともだち」", "ほとんどかくじつに、ともだち。"],
+    ["chick", "最終回も、ほとんど確実に見てね！", "さいしゅうかいも、ほとんどかくじつにみてね！"]
+  ],
+  "preview_voice": {
+    "voice": "Sarah", "voice_id": "EXAVITQu4vr4xnSDxMaL", "model_id": "eleven_v4",
+    "prefix": {"file": "voice/story5_eleven/39_01_penguin.wav", "reading": "ほとんどかくじつに、", "trim_seconds": [4.51, 6.0], "sha256": "10599a3ea616a42770d46d6bfa0fd157df84b9192daf5eb7a0e79c173df5ee26"},
+    "ending": {"file": "voice/story5_eleven/preview-tomodachi.wav", "speech_text": "ともだち。", "prompt": "ともだち。", "provider": "ElevenCreative", "generation_id": "I5PRezyO0pyeoNnNmCBB", "sha256": "1d235de3576edca9e195fa4e8be0b961e319dd4a4a45af56c8e277f1ef404496"}
+  }
+}

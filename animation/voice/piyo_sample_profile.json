@@ -1,0 +1,14 @@
+{
+  "character": "ピヨ",
+  "model": "ElevenLabs-v2.5-Turbo",
+  "voice": "Jessica",
+  "direction": "明るく、きゃぴきゃぴと弾む、かわいらしいピヨの声",
+  "display_text": "ピヨっ！ ねえねえっ、小さくなるなら、そのうち、帰れなくなるんじゃないっ？",
+  "speech_text": "ぴよっ！ ねえねえっ、ちいさくなるなら、そのうち、かえれなくなるんじゃないっ？",
+  "pitch_semitones": 0.0,
+  "tempo": 1.0,
+  "formant": "preserved",
+  "processing": "none",
+  "target": "animation/voice/output/chick/01_River.mp3",
+  "scope": "character audition sample only"
+}

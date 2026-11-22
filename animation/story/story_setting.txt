@@ -1,0 +1,60 @@
+
+
+# 『ほとんど確実にともだち』〜Almost Surely Friends〜
+## 完全制作台本（全6話・コンテ／セリフ／AI生成用プロンプト付き）
+
+
+# 0. 制作ガイド（AIに渡す前に読む）
+
+## 0-1. 想定フォーマット
+- 1話あたり**約4〜5分**のショートアニメです。1カットは3〜8秒あります。動画生成AIは1回で5〜10秒程度しか作れないことが多いので、**1カット＝1回の生成**を想定しています。
+- 構成は毎回 **アバン → タイトル → Aパート → Bパート → 「きょうの定理」 → 次回予告** の順です。
+
+## 0-2. おすすめの手順
+1. **キャラ参照画像の切り出し**：添付のシートを1行ずつ切り出し、キャラごとの参照画像にします（下の対応表を参照）。
+2. **映像の生成**：「共通スタイルプロンプト」＋「キャラプロンプト」＋各カットの「画面」欄を、画像から動画を作るAI（image-to-video）に入力します。精度を上げたい場合は「画面」欄を英訳して入れてください。
+3. **音声**：セリフ欄を音声合成（TTS）にかけます。キャラごとの声質は0-5に書きました。
+4. **数式・テロップは編集ソフトで後から乗せる**：AIが描く文字や数式はほぼ確実に崩れます。【テロップ】の部分は手で入れてください。
+5. **仕上げ**：BGMと効果音（SE）を付けます。
+
+## 0-3. 参照シートの列の意味（全キャラ共通）
+| 列 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| 向き | 正面 | 斜め前(左) | 横(右向き) | 後ろ | 横(左向き) | 斜め後ろ | 斜め前(右) | 喜び・感情 |
+
+- 最下段の丸いペンギンは**ピーの「すべり／おひるねモード」**として使います。左から、寝顔・腹ばい滑り・後ろ姿・左へ滑走（効果線あり）・はばたき・大喜び です。
+
+## 0-4. 共通スタイルプロンプト（全カットの先頭に付ける）
+```
+Cute chibi mascot anime style, thick black outlines, flat pastel colors,
+simple round shapes, soft cel shading, white or light pastel background,
+kawaii Japanese children's anime, gentle bouncy animation, 2D,
+consistent character design matching the reference sheet.
+Setting: "Random Island", a small pastel island with an ice field, a pond
+with grid-like lily pads, a meadow, a forest, a lighthouse, and a big sky.
+Floating dice occasionally appear in the sky as decoration.
+```
+
+## 0-5. キャラクタープロンプトと声
+| キャラ | プロンプト | 声・話し方 |
+|---|---|---|
+| ピー(ペンギン) | `tall black-and-white penguin with a small antenna on head, yellow beak and feet, gentle relaxed expression, soft friendly eyes, easygoing demeanor` | おっとりしたマイペースな性格。かわいく中性的な声で、性別を強く感じさせない、やわらかく丸い響き。語尾は「〜なの〜」「〜かなぁ」。ゆっくり間を取り、ふんわり伸ばす。口癖「それ、可測なの〜？」も、首をかしげて穏やかに尋ねる。 |
+| ピヨ(ひよこ) | `round yellow chick with a smooth crown, orange beak, white belly, curious` | 高く元気。疑問形が多い。語尾は「〜ピヨ！」「〜ピヨ？」。好奇心いっぱいに、短くはずませる。例「ほんとピヨ？ もう一回やるピヨ！」 |
+| ミミ(うさぎ) | `pink bunny with long ears, white belly, pink cheeks, gentle` | やわらかい少女声。ていねい語まじり。語尾は「〜ですぴょん」「〜ますぴょん」。控えめに、やさしく添える。例「お手伝いしますぴょん」 |
+| ケロ(カエル) | `green frog with big round eyes, white belly, relaxed smile` | のんびり。語尾は「〜ケロ」「〜ケロね」。少し間を置いて、ぽつんと付ける。例「ぼくはここで待つケロ」 |
+| ルリ(青い鳥) | `small cobalt-blue songbird with swept-back crown feathers, layered blue wings, long tail feathers, a pointed golden beak and a pale blue breast` | 明るく弾む。語尾は「〜だっぴ！」「〜っぴ？」。テンポよく、語尾をきゅっと上げる。例「みんな、こっちだっぴ！」 |
+| ゴロー(クマ) | `brown teddy bear with cream muzzle and belly, bold expression` | 太い声で大げさ。語尾は「〜だクマ！」「〜クマ？」。胸を張って、力強く響かせる。口癖「期待値は無限大だクマ！」 |
+| 長老(4話) | `old pink bunny with tiny white beard and walking stick` | おじいさん口調。語尾は「〜じゃのう」「〜かのう」。しみじみと、息を長めに抜く。例「よく気づいたのう。これも確率のふしぎじゃのう」 |
+
+長い説明では、ひとまとまりの最後に特徴的な語尾を付けます。疑問・驚き・心配などの感情は、語尾の抑揚と間で表現します。
+
+## 0-6. 毎話共通パーツ
+**タイトルカード（3秒）**：白い背景にサイコロが転がって止まり、出た目の数字がそのまま話数になります。手書き風の文字で話タイトルを出します。SEは「コロコロ…カッ」。
+
+**「きょうの定理」エンドカード（10秒）**：黒板風の背景にチョークで定理を書きます。右下にピーのミニキャラ（シート1行目の列8）。ピーのナレーションで定理を読み上げます。
+
+**次回予告（10秒）**：次回の主役のシルエットとセリフ一言。最後にピヨが「次回も、ほとんど確実に見てほしいピヨ！」と言います。
+
+---
+
+

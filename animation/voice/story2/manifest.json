@@ -1,0 +1,1011 @@
+{
+  "02_01_bear": {
+    "file": "voice/story2/bear-001b3fa41f42.mp3",
+    "sha256": "654556afe4dd8b296ac36507946a5bf50316d95088ff16f4e9c4f727ebd97f8b",
+    "text": "頼む……頼む……！",
+    "reading": "たのむ……たのむ……！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, pleading under his breath] たのむ……たのむ……！"
+  },
+  "03_01_chick": {
+    "file": "voice/story2/chick-e74a5cc211b6.mp3",
+    "sha256": "18be88ca7c8721ff04eb6ad2e6dd46c93c3fca5eb514172b3766fc761ca38986",
+    "text": "運命の、10投目ぇーーっ！！",
+    "reading": "うんめいの、じゅっとうめぇーっ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, calling the toss like an excited sports announcer] うんめいの、じゅっとうめぇーっ！"
+  },
+  "06_01_bear": {
+    "file": "voice/story2/bear-2972a38ea081.mp3",
+    "sha256": "edac757c40c7d1d469a29129477efaa2ea96081fd77145ef4b92d14607a7c0f4",
+    "text": "みんな起きろ！ 絶対に負けない必勝法を見つけたぞ！",
+    "reading": "みんなおきろ！ ぜったいにまけないひっしょうほうをみつけたぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, bursting with pride after an all-nighter] みんなおきろ！ ぜったいにまけないひっしょうほうをみつけたぞ！"
+  },
+  "07_01_frog": {
+    "file": "voice/story2/07_01_frog-bbd44d620145.wav",
+    "sha256": "506031e39bd6f4feb860af8ec5baeec020ae380aea572ca2ec05760d8750be0d",
+    "text": "朝からうるさいケロ……",
+    "reading": "あさからうるさいけろ……",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "あさからうるさいけろ……",
+    "edit": {
+      "source": "voice/story2/frog-165b1f4708fd.mp3",
+      "source_sha256": "fa7933a4a500f65d46574f66b547dd18d0b551332c0bbe67e38b17fc1549bfd9",
+      "start": 0,
+      "end": 1.355,
+      "note": "朝の返事を終えた直後の低い谷で切り、続く余分な声を外した。"
+    }
+  },
+  "07_02_chick": {
+    "file": "voice/story2/chick-b9f69106a295.mp3",
+    "sha256": "2a09c7bf072bed583fe3b2d6a703ef05b9b9c9f6e7b6eacb557d78a2e1ca3ea8",
+    "text": "ひっしょうほう！？ なになに！？",
+    "reading": "ひっしょうほう！？ なになに！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, bright and intensely curious] ひっしょうほう！？ なになに！？"
+  },
+  "08_01_blue_bird": {
+    "file": "voice/story2/blue_bird-48486572e9d8.mp3",
+    "sha256": "4dce8c9e13ec4e70cdfc34ca4e4d73d4d34f49c715b0be5b1cf7ae62761d6ccd",
+    "text": "勝負なら、わたしが相手するよっ！ 崖のはちみつ、いーっぱい集めたんだからっ！ 表なら倍返し、裏なら没収！",
+    "reading": "しょうぶなら、わたしがあいてするよっ！ がけのはちみつ、いーっぱいあつめたんだからっ！ おもてならばいがえし、うらならぼっしゅう！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, confident, calling out the rules clearly] しょうぶなら、わたしがあいてするよっ！ がけのはちみつ、いーっぱいあつめたんだからっ！ おもてならばいがえし、うらならぼっしゅう！"
+  },
+  "09_01_bear": {
+    "file": "voice/story2/bear-dd085ff7fba4.mp3",
+    "sha256": "1767f53e43574a58930bdc12d7a63e9203b928596c44ac35aa604d9176424390",
+    "text": "負けたら、次は賭け金を倍にする。どこかで1回でも勝てば、それまでの負けを全部取り返して、1壺得する！",
+    "reading": "まけたら、つぎはかけきんをばいにする。どこかでいっかいでもかてば、それまでのまけをぜんぶとりかえして、ひとつぼとくする！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, explaining his discovery with growing excitement] まけたら、つぎはかけきんをばいにする。どこかでいっかいでもかてば、それまでのまけをぜんぶとりかえして、ひとつぼとくする！"
+  },
+  "10_02_bear": {
+    "file": "voice/story2/bear-66de5fff02d9.mp3",
+    "sha256": "46cf057ffefa19c85227e532237d68b9f6ecdc4be2a11578a0f31055771a8f9b",
+    "text": "勝ったら止まる！",
+    "reading": "かったらとまる！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, quick and sure of himself] かったらとまる！"
+  },
+  "11_01_blue_bird": {
+    "file": "voice/story2/blue_bird-5f9ef06974ee.mp3",
+    "sha256": "c450bee91820c886b8e4c72c3f59aa17a364fc96c7f6578db465345d89d0583d",
+    "text": "裏だよっ！",
+    "reading": "うらだよっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, announcing a result brightly] うらだよっ！"
+  },
+  "12_01_bear": {
+    "file": "voice/story2/bear-f0badd98beeb.mp3",
+    "sha256": "8cdf263f8e68b1c35ee0fabd744832c7918c1c6c12f3fa73e923510a4ee9a900",
+    "text": "ほらな！ +1だ！",
+    "reading": "ほらな！ ぷらすいちだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, triumphant] ほらな！ ぷらすいちだ！"
+  },
+  "12_02_chick": {
+    "file": "voice/story2/chick-914adaeb76cd.mp3",
+    "sha256": "5ac34f892a9c168b07667e7b273059d58367adc1551a6661ffee395d38c825b4",
+    "text": "ほんとに増えたー！",
+    "reading": "ほんとにふえたー！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, delighted surprise] ほんとにふえたー！"
+  },
+  "13_01_chick": {
+    "file": "voice/story2/chick-9bb36f70427b.mp3",
+    "sha256": "6af6cbdd95ad4551c4a1db50272b7425f6e621e42492b3fe9289d77375e4f5c2",
+    "text": "また+1！ また+1ーっ！",
+    "reading": "またぷらすいち！ またぷらすいちーっ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, an excited play-by-play call] またぷらすいち！ またぷらすいちーっ！"
+  },
+  "13_02_bear": {
+    "file": "voice/story2/bear-be4b35675fed.mp3",
+    "sha256": "2c22869861f1f53029df8102904db53dd5d12efbd259a2ea481578d2bd3dd37a",
+    "text": "この調子なら、はちみつがどんどん増えるぞ！",
+    "reading": "このちょうしなら、はちみつがどんどんふえるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, boastful and delighted] このちょうしなら、はちみつがどんどんふえるぞ！"
+  },
+  "13_03_frog": {
+    "file": "voice/story2/frog-e0a3e00f9049.mp3",
+    "sha256": "fc7208c1519a644bbc951b58dff50ea2d895ade1c97927a902e2c64d4193119c",
+    "text": "この山、ちょうどいいベッドケロ",
+    "reading": "このやま、ちょうどいいべっどけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "このやま、ちょうどいいべっどけろ。"
+  },
+  "14_01_rabbit": {
+    "file": "voice/story2/rabbit-e6eb7b59a9aa.mp3",
+    "sha256": "9b212e71a917e77b1af4cca0c2a7efaafa7b524b29593f539e7106b1a6648a0a",
+    "text": "このまま毎日続けたら……パンケーキ、焼き放題です……！",
+    "reading": "このまままいにちつづけたら……ぱんけーき、やきほうだいです……！",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "このまままいにちつづけたら……ぱんけーき、やきほうだいです……！"
+  },
+  "15_02_frog": {
+    "file": "voice/story2/frog-58d5ae7b68b9.mp3",
+    "sha256": "ece04fb74da634df695300b02364933215f336c62a60bc7a35445a5d60118dcc",
+    "text": "表と裏が半々だから、0ケロ",
+    "reading": "おもてとうらがはんはんだから、ぜろけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "おもてとうらがはんはんだから、ぜろけろ。"
+  },
+  "16_02_bear": {
+    "file": "voice/story2/bear-a4ccd222e1fa.mp3",
+    "sha256": "81c766d1148ab9398e4e0f201719fb714184157286cf0da6df7b6f1c48141e07",
+    "text": "でも俺は勝ってるぞ！",
+    "reading": "でもおれはかってるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, incredulous and proud] でもおれはかってるぞ！"
+  },
+  "18_01_bear": {
+    "file": "voice/story2/bear-5bf630562563.mp3",
+    "sha256": "85c1359dd170001e981c33ca99ae70d4396931936a88d7409bdff92b8def9840",
+    "text": "よし、ここから本番だ！ みんな、はちみつを貸してくれ！",
+    "reading": "よし、ここからほんばんだ！ みんな、はちみつをかしてくれ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, eager to start the real game, asking his friends for a loan] よし、ここからほんばんだ！ みんな、はちみつをかしてくれ！"
+  },
+  "18_02_rabbit": {
+    "file": "voice/story2/rabbit-374a04fb2980.mp3",
+    "sha256": "13f5c7ff5717aaf50cf95ee3523d38da054e6b8e5c4a18e51166c2980088f3f3",
+    "text": "……全部、書いておきますからね",
+    "reading": "……ぜんぶ、かいておきますからね。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "……ぜんぶ、かいておきますからね。"
+  },
+  "19_01_bear": {
+    "file": "voice/story2/bear-bcdffea752b2.mp3",
+    "sha256": "952dd201eb695a711c4eb50e01f40592cf4c717e43240d6708df726c81b3a570",
+    "text": "ピー、お前も貸してくれ！",
+    "reading": "ぴー、おまえもかしてくれ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, asking a friend for a favor] ぴー、おまえもかしてくれ！"
+  },
+  "20_01_rabbit": {
+    "file": "voice/story2/rabbit-9d01c9b30434.mp3",
+    "sha256": "bf3e6419b0821cf83b14161733b428bc43dbfb368e5020b7f87dfd3497ee4948",
+    "text": "借りた壺は、合わせて1023壺です。負け続けたら、賭けられるのは10投目までですよ。",
+    "reading": "かりたつぼは、あわせてせんにじゅうさんつぼです。まけつづけたら、かけられるのはじゅっとうめまでですよ。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "かりたつぼは、あわせてせんにじゅうさんつぼです。まけつづけたら、かけられるのはじゅっとうめまでですよ。"
+  },
+  "20_02_bear": {
+    "file": "voice/story2/bear-4ee1552a4eb5.mp3",
+    "sha256": "c258d166dda749bb7d288b7a18565966452b0aa0e059e11279699f02f8871117",
+    "text": "10連敗なんて、あるわけない！",
+    "reading": "じゅうれんぱいなんて、あるわけない！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, cheerfully dismissive] じゅうれんぱいなんて、あるわけない！"
+  },
+  "21_01_blue_bird": {
+    "file": "voice/story2/blue_bird-41e81174cd5b.mp3",
+    "sha256": "1cb7590540611ff3fecd39ddbd1aa6c3eac296373a541b1d23faad3c345caa0c",
+    "text": "裏だよっ",
+    "reading": "うらだよっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, a casual call] うらだよっ。"
+  },
+  "21_02_bear": {
+    "file": "voice/story2/bear-f3e2f1d6677f.mp3",
+    "sha256": "3fe224a952bd5b850598a093dc79b5d486d4c2ce145627dde1a4bee7e1e051d8",
+    "text": "想定内！",
+    "reading": "そうていない！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, brisk and untroubled] そうていない！"
+  },
+  "22_01_chick": {
+    "file": "voice/story2/chick-1839f1e0e874.mp3",
+    "sha256": "74549b7153109971baa99be3c6e257a51838f0e876413ad0188fbf4a6d0be794",
+    "text": "さ、3連敗！ でも、まだまだぁ！",
+    "reading": "さ、さんれんぱい！ でも、まだまだぁ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, recovering her announcer's energy] さ、さんれんぱい！ でも、まだまだぁ！"
+  },
+  "23_01_frog": {
+    "file": "voice/story2/frog-132272767bc5.mp3",
+    "sha256": "8be093e909eab1a50740a45d5b7b6aef3e7b2eb70aadfbdde4bf8144bc897754",
+    "text": "ベッドが……なくなっていくケロ……",
+    "reading": "べっどが……なくなっていくけろ……",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "べっどが……なくなっていくけろ……"
+  },
+  "23_02_rabbit": {
+    "file": "voice/story2/rabbit-59e2c2aac8fb.mp3",
+    "sha256": "c453b6f48b28f5b40279023d9e37dbdbfc95b988e72eaa5a26df89d0bebad41a",
+    "text": "わ、わたしのパンケーキの壺が……",
+    "reading": "わ、わたしのぱんけーきのつぼが……",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "わ、わたしのぱんけーきのつぼが……"
+  },
+  "24_01_blue_bird": {
+    "file": "voice/story2/blue_bird-9b422f2d1cdd.mp3",
+    "sha256": "7859d2c23382f858725a9ccaa59e64f0a5d8a57b3b58b2ea65ec6822ea13580e",
+    "text": "……う、裏、だよ……",
+    "reading": "……う、うら、だよ……",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, reluctant to announce the bad news] ……う、うら、だよ……"
+  },
+  "24_02_chick": {
+    "file": "voice/story2/chick-62c29509deb7.mp3",
+    "sha256": "14a0d308316481f6a8fae303c485527b74f50d31ca39d5c560c24bbc67de3629",
+    "text": "きゅ、9連敗ーーっ！！",
+    "reading": "きゅ、きゅうれんぱいーっ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, a much more worried call] きゅ、きゅうれんぱいーっ！"
+  },
+  "25_01_bear": {
+    "file": "voice/story2/bear-00f74be58aac.mp3",
+    "sha256": "a392ab9293553a6eb3a139a21379ad02e7fd672ad697de8a47d56fffcd87f964",
+    "text": "全部だ……512壺、全部賭ける！",
+    "reading": "ぜんぶだ……ごひゃくじゅうにつぼ、ぜんぶかける！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, tense, trying to sound decisive] ぜんぶだ……ごひゃくじゅうにつぼ、ぜんぶかける！"
+  },
+  "26_01_rabbit": {
+    "file": "voice/story2/rabbit-965ace323deb.mp3",
+    "sha256": "3b14ae165e3ed97995283ee69043b56677d9c4c2e93a1ee414a89cb0797f63ee",
+    "text": "ゴローさん……これに勝っても、もうけは……1壺です",
+    "reading": "ごろーさん……これにかっても、もうけは……ひとつぼです。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ごろーさん……これにかっても、もうけは……ひとつぼです。"
+  },
+  "27_01_blue_bird": {
+    "file": "voice/story2/27_01_blue_bird-4942d879659b.wav",
+    "sha256": "35085d04e20c60e0be0d57621ffcb45c2b49daa93fa2116b0482006336500c21",
+    "text": "いっくよーーっ！",
+    "reading": "いっくよーっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, confident, clear Japanese] つぎのこいん、なげるよ。 [long pause] いっくよーっ！",
+    "edit": {
+      "source": "voice/story2/pickups/27_01_blue_bird.mp3",
+      "source_sha256": "cd11a2b6989a7a0ddcaf440838abb040fac8bcf39dd4c7664f98d94ed45f2a6b",
+      "start": 3.39,
+      "end": null,
+      "note": "前置きの後の無音から、台本にある発話だけを採用した。"
+    },
+    "previous_take": {
+      "file": "voice/story2/blue_bird-03f1eb5ca42d.mp3",
+      "sha256": "347166fec077af10cf9629a62c2ecd3814eeba2c2469d087cca95ab6e9e31fa4"
+    }
+  },
+  "28_01_chick": {
+    "file": "voice/story2/chick-e74a5cc211b6.mp3",
+    "sha256": "18be88ca7c8721ff04eb6ad2e6dd46c93c3fca5eb514172b3766fc761ca38986",
+    "text": "運命の、10投目ぇーーっ！！",
+    "reading": "うんめいの、じゅっとうめぇーっ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, calling the toss like an excited sports announcer] うんめいの、じゅっとうめぇーっ！"
+  },
+  "29_01_chick": {
+    "file": "voice/story2/29_01_chick-baaeaa4325fd.wav",
+    "sha256": "cc21a9601affda5e2353d01438e84f8798811e41b4786bf4b9ec400978887868",
+    "text": "た、立ったーー！？",
+    "reading": "た、たったー！？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[high, chirpy, amazed, with clear Japanese diction] こいんが、ふちでとまったよ。 [long pause] た、たったーっ！？",
+    "edit": {
+      "source": "voice/story2/pickups/29_01_chick.mp3",
+      "source_sha256": "fbe2e24f447621ee61e68b39071dc1695d27df63fa5de07e46ee034c55accdb7",
+      "start": 5.1,
+      "end": null,
+      "note": "前置きの後の無音から、台本にある発話だけを採用した。"
+    },
+    "previous_take": {
+      "file": "voice/story2/chick-8d9fc4665503.mp3",
+      "sha256": "29ea18a2b7aed74294dde6d4a14dc5e2ddaeb33fb8a6e4f839fad95883d85fee"
+    }
+  },
+  "30_01_frog": {
+    "file": "voice/story2/30_01_frog-b8b42ce2b3a8.wav",
+    "sha256": "ac257ae1ecf09e32a754acb2ac49904ecb48ece108c6081e902922c0b9d6da4b",
+    "text": "ふちっこで、がんばってるケロ……",
+    "reading": "ふちっこで、がんばってるけろ……",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ふちっこで、がんばってるけろ……",
+    "edit": {
+      "source": "voice/story2/frog-e7564830000b.mp3",
+      "source_sha256": "6974be87d9cfd95b3ac1af9d417326312c6daacefe55e92c56a22acaa88593ac",
+      "start": 0,
+      "end": 2.31,
+      "note": "ケロの語尾の直後で切り、後ろの短い声を外した。"
+    }
+  },
+  "31_01_bear": {
+    "file": "voice/story2/bear-41c85f4004df.mp3",
+    "sha256": "1036f2ff1e93e4ae4ea982f50deaa9e65125fa13b3317ce30c2222958cafe485",
+    "text": "ふうぅ〜……セーフ……",
+    "reading": "ふうぅ〜……せーふ……",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, a long sigh of relief] ふうぅ〜……せーふ……"
+  },
+  "32_01_chick": {
+    "file": "voice/story2/chick-159633e5b28d.mp3",
+    "sha256": "dfc90689250a9eee24f5e4b68ed5ed2def280a0d3135991676013d7ea406c999",
+    "text": "……裏",
+    "reading": "……うら。",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, a single quiet word, dismayed] ……うら。"
+  },
+  "33_01_bear": {
+    "file": "voice/story2/bear-cb9ee96ba1f7.mp3",
+    "sha256": "c373712dd359b59af25d4776eee2ab8241eae089dcfd9f80c40e1a995419a6f4",
+    "text": "次は1024壺……俺の手元には、もう1壺もない……",
+    "reading": "つぎはせんにじゅうよんつぼ……おれのてもとには、もうひとつぼもない……",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, shaken and defeated] つぎはせんにじゅうよんつぼ……おれのてもとには、もうひとつぼもない……"
+  },
+  "35_01_chick": {
+    "file": "voice/story2/chick-3a551ff5141e.mp3",
+    "sha256": "1f258e4f72d63dadef18e55edad83d13e92333c6a2173acbb244ef3acf86b1c7",
+    "text": "その0.1%が、たまたま今日来ちゃったの……？",
+    "reading": "そのれいてんいちぱーせんとが、たまたまきょうきちゃったの……？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, softly, struggling to believe it] そのれいてんいちぱーせんとが、たまたまきょうきちゃったの……？"
+  },
+  "36_01_bear": {
+    "file": "voice/story2/bear-5fc529c08ed7.mp3",
+    "sha256": "93ab8a0e497ab7a0d3a2bc9f487abad9830134df5849b7a5a743e1427e615d04",
+    "text": "じゃあ、はちみつが無限にあったら……？",
+    "reading": "じゃあ、はちみつがむげんにあったら……？",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, cautiously hopeful] じゃあ、はちみつがむげんにあったら……？"
+  },
+  "41_01_bear": {
+    "file": "voice/story2/bear-107ee10ef6b7.mp3",
+    "sha256": "529b49ec811b4fcd53a3977f8d830ac44a314190e9bc0ef71a390381493b6bff",
+    "text": "みんなに借りたはちみつ、返さなきゃ。……そうだ。今度は俺が、ゲームを開こう！",
+    "reading": "みんなにかりたはちみつ、かえさなきゃ。……そうだ。こんどはおれが、げーむをひらこう！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, regretful, a beat of thought, then a spark of determination] みんなにかりたはちみつ、かえさなきゃ。……そうだ。こんどはおれが、げーむをひらこう！"
+  },
+  "42_01_bear": {
+    "file": "voice/story2/bear-66ead14ae54c.mp3",
+    "sha256": "0d1181740223bc3ba6b4b8925c29cfb8224e562321fdce1906de440f745dcf66",
+    "text": "さあさあ！ 期待値無限大のゲームだよ！",
+    "reading": "さあさあ！ きたいちむげんだいのげーむだよ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, a genial market seller] さあさあ！ きたいちむげんだいのげーむだよ！"
+  },
+  "43_01_bear": {
+    "file": "voice/story2/bear-62a255eaceb6.mp3",
+    "sha256": "d74565b8429ef0f07e5e6bf1e38414a44ba79cc6a957fa9dd0097aa399d1122e",
+    "text": "表が出るまでコインを投げる。1回目に表なら2壺、2回目なら4壺。裏が出るたび、次の賞金が倍になるぞ！",
+    "reading": "おもてがでるまでこいんをなげる。いっかいめにおもてならふたつぼ、にかいめならよんつぼ。うらがでるたび、つぎのしょうきんがばいになるぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, an inviting sales pitch, name the amounts clearly] おもてがでるまでこいんをなげる。いっかいめにおもてならふたつぼ、にかいめならよんつぼ。うらがでるたび、つぎのしょうきんがばいになるぞ！"
+  },
+  "44_01_rabbit": {
+    "file": "voice/story2/rabbit-e8c645507f3d.mp3",
+    "sha256": "9647076c4fc89ae064925ff2c0452f10c87b8fbd9de5d7111fef64cb5d1b6e6b",
+    "text": "でも……半分の確率で、もらえるのは2壺ですよね？",
+    "reading": "でも……はんぶんのかくりつで、もらえるのはふたつぼですよね？",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "でも……はんぶんのかくりつで、もらえるのはふたつぼですよね？"
+  },
+  "44_02_frog": {
+    "file": "voice/story2/frog-0e2016de7a04.mp3",
+    "sha256": "bea0db2371de0f6d237325cb81691abbc9339910af256394a302a8e842dfac83",
+    "text": "それに、ゴローは負けても払えるケロ？",
+    "reading": "それに、ごろーはまけてもはらえるけろ？",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "それに、ごろーはまけてもはらえるけろ？"
+  },
+  "44_03_bear": {
+    "file": "voice/story2/bear-2efa7bef3955.mp3",
+    "sha256": "332c16aeb50d1cdecabb886b83f51d01c83947f91842085f185b40aea282af05",
+    "text": "……参加料で払う！",
+    "reading": "……さんかりょうではらう！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, a moment of hesitation, then bluster] ……さんかりょうではらう！"
+  },
+  "45_01_blue_bird": {
+    "file": "voice/story2/blue_bird-52822eeae817.mp3",
+    "sha256": "cfaacebdb624bc8dc9c49e1cf49221a80fda9241d978b84f2d03e7596d12e760",
+    "text": "おもしろそうっ！ やるやるっ！",
+    "reading": "おもしろそうっ！ やるやるっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, eager to play] おもしろそうっ！ やるやるっ！"
+  },
+  "45_02_bear": {
+    "file": "voice/story2/bear-178f4be55d8e.mp3",
+    "sha256": "f78237ff81366a3dbbaecf82993e2effb20cd90caf6df66cbabce982d45140b2",
+    "text": "ま、まいどあり！",
+    "reading": "ま、まいどあり！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, surprised to have a customer] ま、まいどあり！"
+  },
+  "46_01_chick": {
+    "file": "voice/story2/chick-bc99b8c4322a.mp3",
+    "sha256": "765f85fa09471ba83b054b65bab8784c51d3f4b725404ce3fc08971d489a9a2c",
+    "text": "裏！ 裏！ また裏ーっ！",
+    "reading": "うら！ うら！ またうらーっ！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, three distinct calls] うら！ うら！ またうらーっ！"
+  },
+  "46_02_blue_bird": {
+    "file": "voice/story2/blue_bird-48ab3953dd83.mp3",
+    "sha256": "c6466112e2e0a613cf353cffc8c5ddb865fdb1d858962a0b6b5ee502108d01af",
+    "text": "いけいけーっ！",
+    "reading": "いけいけーっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, cheering from the counter] いけいけーっ！"
+  },
+  "47_01_bear": {
+    "file": "voice/story2/bear-a262ebff0400.mp3",
+    "sha256": "88a7474bb736418a024bb3784013c6fab76013cb283c3ab2d73d7bbb9f94752f",
+    "text": "待てよ。裏が続けば、賞金は32壺、64壺、その次は128壺だ！ 俺には100壺しかないぞ！",
+    "reading": "まてよ。うらがつづけば、しょうきんはさんじゅうにつぼ、ろくじゅうよんつぼ、そのつぎはひゃくにじゅうはちつぼだ！ おれにはひゃくつぼしかないぞ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, counting the rising prizes, suddenly frightened at the last amount] まてよ。うらがつづけば、しょうきんはさんじゅうにつぼ、ろくじゅうよんつぼ、そのつぎはひゃくにじゅうはちつぼだ！ おれにはひゃくつぼしかないぞ！"
+  },
+  "48_01_bear": {
+    "file": "voice/story2/bear-724c04fa8500.mp3",
+    "sha256": "d0562b875da56aaa7e8370a2845d2110e0f97083167291593201fee336015818",
+    "text": "表……表、出てくれぇ！",
+    "reading": "おもて……おもて、でてくれぇ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, pleading just as he did yesterday] おもて……おもて、でてくれぇ！"
+  },
+  "48_02_frog": {
+    "file": "voice/story2/frog-378e4694b970.mp3",
+    "sha256": "badb4a1bc152c4d4c3163957a5466186d4f3b6235c9d039553f0790874b4bcea",
+    "text": "きのうと同じ顔ケロ",
+    "reading": "きのうとおなじかおけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "きのうとおなじかおけろ。"
+  },
+  "49_01_bear": {
+    "file": "voice/story2/bear-f437f814c883.mp3",
+    "sha256": "22e8342b1058ef37367d42e448db01331d8c110a777f4aeead18422953bf8c6e",
+    "text": "表だ、助かった……。4投目だから、ルリに16壺だ。",
+    "reading": "おもてだ、たすかった……。よんとうめだから、るりにじゅうろくつぼだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, exhaling with relief, then counting out the prize] おもてだ、たすかった……。よんとうめだから、るりにじゅうろくつぼだ。"
+  },
+  "49_02_blue_bird": {
+    "file": "voice/story2/blue_bird-5d18f3603d86.mp3",
+    "sha256": "25d91f690d7068db934cc2da38ca6a1a51db47da9cb2aa1a13b6269f22cf9c0d",
+    "text": "あれっ？ 100払って、16……？",
+    "reading": "あれっ？ ひゃくはらって、じゅうろく……？",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, puzzled, counting up the winnings] あれっ？ ひゃくはらって、じゅうろく……？"
+  },
+  "50_01_frog": {
+    "file": "voice/story2/frog-63ac74af019b.mp3",
+    "sha256": "234396dbf88d3b1a6a636dc08dc8d244c5ecce8525b30c6cd1517fe7f4e7a1f5",
+    "text": "約束どおりなら、最初の6回が全部裏のとき、賞金は128壺以上。確率は64分の1ケロ。",
+    "reading": "やくそくどおりなら、さいしょのろっかいがぜんぶうらのとき、しょうきんはひゃくにじゅうはちつぼいじょう。かくりつはろくじゅうよんぶんのいちけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "やくそくどおりなら、さいしょのろっかいがぜんぶうらのとき、しょうきんはひゃくにじゅうはちつぼいじょう。かくりつはろくじゅうよんぶんのいちけろ。"
+  },
+  "52_01_chick": {
+    "file": "voice/story2/chick-91a792e22c6e.mp3",
+    "sha256": "48f1dd02701c3a68e85c44fefc421611d4238db90558b6e477cc5f7f52598de1",
+    "text": "じゃあ、ゴローは84壺もうけたの？",
+    "reading": "じゃあ、ごろーははちじゅうよんつぼもうけたの？",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, curious, checking that he understood] じゃあ、ごろーははちじゅうよんつぼもうけたの？"
+  },
+  "53_01_blue_bird": {
+    "file": "voice/story2/blue_bird-e51cd31828de.mp3",
+    "sha256": "71a747926d1f0a4765807b50fa7b5c9458c9ebad9165ddf0afab694835761a1a",
+    "text": "はい、ミミちゃんのパンケーキの壺！ ケロくんの！ ピヨちゃんの！ わたし、はちみつより空を飛ぶほうが好きだもんっ",
+    "reading": "はい、みみちゃんのぱんけーきのつぼ！ けろくんの！ ぴよちゃんの！ わたし、はちみつよりそらをとぶほうがすきだもんっ。",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, warmly handing each friend a gift] はい、みみちゃんのぱんけーきのつぼ！ けろくんの！ ぴよちゃんの！ わたし、はちみつよりそらをとぶほうがすきだもんっ。"
+  },
+  "53_02_bear": {
+    "file": "voice/story2/bear-f3b04abeb018.mp3",
+    "sha256": "f7dfb5a9b67bf74aa52202ab61cf1e36d4bee899cee7a36a63b1e06833be878b",
+    "text": "……これも返す。勝負は、もうこりごりだ",
+    "reading": "……これもかえす。しょうぶは、もうこりごりだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, sheepish and sincere] ……これもかえす。しょうぶは、もうこりごりだ。"
+  },
+  "54_01_frog": {
+    "file": "voice/story2/frog-85485842726b.mp3",
+    "sha256": "a53f5fa02ebca1f2236ff31063b7126e2038278f7364e16056a02aec64380733",
+    "text": "ぼくの2壺が戻ってきたケロ。1壺はゴローにあげるケロ。",
+    "reading": "ぼくのふたつぼがもどってきたけろ。ひとつぼはごろーにあげるけろ。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ぼくのふたつぼがもどってきたけろ。ひとつぼはごろーにあげるけろ。"
+  },
+  "55_01_bear": {
+    "file": "voice/story2/bear-439d7bf3ccf5.mp3",
+    "sha256": "f2b2d6f9a9ef369ee14975336f2efc056b8e55952658bf0e25e81ce61479d8e8",
+    "text": "俺の必勝法じゃ、1壺も残せなかったな。ケロ、この1壺をありがとう。……うん、甘いなあ。",
+    "reading": "おれのひっしょうほうじゃ、ひとつぼものこせなかったな。けろ、このひとつぼをありがとう。……うん、あまいなあ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, gently rueful, thanking his friend, then tasting the honey] おれのひっしょうほうじゃ、ひとつぼものこせなかったな。けろ、このひとつぼをありがとう。……うん、あまいなあ。"
+  },
+  "55_02_rabbit": {
+    "file": "voice/story2/rabbit-b6e53da00d7b.mp3",
+    "sha256": "2d79e0ebbfc62608ededff05134dee375ac3781bff905165dc84506e58293391",
+    "text": "パンケーキ、焼きましょうか",
+    "reading": "ぱんけーき、やきましょうか。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "ぱんけーき、やきましょうか。"
+  },
+  "56_01_blue_bird": {
+    "file": "voice/story2/blue_bird-3e3b7d3b9545.mp3",
+    "sha256": "fe54a845d79e599e6d105987706c49f5175bc19d5888d21d889f2a9357d8be96",
+    "text": "空のもっと上にも、はちみつの崖があるかもっ！ 見てくるねーっ！",
+    "reading": "そらのもっとうえにも、はちみつのがけがあるかもっ！ みてくるねーっ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, calling back while flying away] そらのもっとうえにも、はちみつのがけがあるかもっ！ みてくるねーっ！"
+  },
+  "58_01_frog": {
+    "file": "voice/story2/frog-2ed45696423a.mp3",
+    "sha256": "410c3942cdcaba4d55056a874063b7cf240c2715572e478786bd9dc6edaab850",
+    "text": "迷子は得意ケロ。次回『カエルは、おうちにかえる』",
+    "reading": "まいごはとくいけろ。じかい、かえるは、おうちにかえる。",
+    "voice": "Bill",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "まいごはとくいけろ。じかい、かえるは、おうちにかえる。"
+  },
+  "58_02_chick": {
+    "file": "voice/story1_poe_v3/51_02_chick.mp3",
+    "sha256": "14a3aee5777e9fa3457205f34e9b78509d3ab997e0574161007db4377edfa27d",
+    "text": "次回も、ほとんど確実に見てね！",
+    "reading": "じかいも、ほとんどかくじつに、みてね！",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, happily] じかいも、ほとんどかくじつに……みてね！"
+  },
+  "10_01_penguin": {
+    "file": "voice/story2/penguin-8ddb60ccadc6.wav",
+    "sha256": "62c784a20fc43dd925dd91c6dd188224c7b12f5ec5f9fa39535147bed1b26b46",
+    "text": "……それ、いつ止まる？",
+    "reading": "……それ、いつとまる？",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, a quiet, curious aside] ……それ、いつとまる？",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "15_01_penguin": {
+    "file": "voice/story2/penguin-457ffa8230c6.wav",
+    "sha256": "fcfd46d76346387ab9356b9a7bdb93a03105948ac1f47e07279b70d33fb2fdc8",
+    "text": "1回ごとのゲームの期待値は？",
+    "reading": "いっかいごとのげーむのきたいちは？",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, asking an unhurried question] いっかいごとのげーむのきたいちは？",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "16_01_penguin": {
+    "file": "voice/story2/penguin-4e236c53d0ea.wav",
+    "sha256": "6af64ddf28d17dd5cfb5ff483b442ab0214703178b06614eeb1a78f34323df0b",
+    "text": "勝負を終えるまでの回数に上限を決めておけば、平均のもうけは0のままだ。",
+    "reading": "しょうぶをおえるまでのかいすうにじょうげんをきめておけば、へいきんのもうけはぜろのままだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, patient and even] しょうぶをおえるまでのかいすうにじょうげんをきめておけば、へいきんのもうけはぜろのままだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "1km6umcKXpxbc1ysK8hQ",
+    "source_take_sha256": "ea4b3c9598f06093f5f64252de3f7fb24ad46d26bf98339b402124bb81d209e5"
+  },
+  "17_01_penguin": {
+    "file": "voice/story2/17_01_penguin-0a7b6cf2b56f.wav",
+    "sha256": "ec32fd1ccee5888659a2c9be432b21f779652b1c7e35c7cd2685eabbc943386a",
+    "text": "ああ。はちみつが尽きなければ、いつか勝つ確率は1だ。……尽きなければ、な",
+    "reading": "ああ。はちみつがつきなければ、いつかかつかくりつはいちだ。……つきなければ、な。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, gentle warning, let the last phrase land] ああ。はちみつがつきなければ、いつかかつかくりつはいちだ。……つきなければ、な。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "edit": {
+      "source": "voice/story2/penguin-bb47a38ce4c1.wav",
+      "source_sha256": "24072d93e124d51b69a1ea1791fe117b11363ef2d49095400676dee2583a0fee",
+      "start": 1.14,
+      "end": null,
+      "note": "冒頭で重なった返事を一度にして、続く説明の前の間を残した。"
+    }
+  },
+  "19_02_penguin": {
+    "file": "voice/story2/penguin-c2729496cc9e.wav",
+    "sha256": "06aaf719697729e26cc2f217b7ce47852f03392273616c2c2d4d807b101bbb04",
+    "text": "貸さない。返ってこないから",
+    "reading": "かさない。かえってこないから。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, dry and firm] かさない。かえってこないから。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "30_02_penguin": {
+    "file": "voice/story2/penguin-cbf42db43ac4.wav",
+    "sha256": "39e33c55141ac28df6acb0b9f518aefc11657f9910dbee3d0d84d61a892b6b53",
+    "text": "まだ立ってる。表か裏に倒れたところで決まりだ。",
+    "reading": "まだたってる。おもてかうらにたおれたところできまりだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, a quiet observation, watching the coin] まだたってる。おもてかうらにたおれたところできまりだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "nhyNPpt2J7JNDEL6fnTY",
+    "source_take_sha256": "8efd9ba27a9c7e3a5e03e340f765a7eac05ec94885bdb1b4bda0680dfe11f29f"
+  },
+  "34_01_penguin": {
+    "file": "voice/story2/penguin-21ef6ee5fb9a.wav",
+    "sha256": "db983d7785bcb3da6c1d28497989f7eb0ddc844aa4fe7635e106dacf32242818",
+    "text": "99.9%の確率で1壺得をする。0.1%の確率で1023壺を失う。期待値は、ぴったり0だ",
+    "reading": "きゅうじゅうきゅうてんきゅうぱーせんとのかくりつでひとつぼとくをする。れいてんいちぱーせんとのかくりつでせんにじゅうさんつぼをうしなう。きたいちは、ぴったりぜろだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, explain the two numbers clearly] きゅうじゅうきゅうてんきゅうぱーせんとのかくりつでひとつぼとくをする。れいてんいちぱーせんとのかくりつでせんにじゅうさんつぼをうしなう。きたいちは、ぴったりぜろだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "35_02_penguin": {
+    "file": "voice/story2/penguin-f044d3e2ef20.wav",
+    "sha256": "5d745818178099460d2fc53860f6ce41a8beadc308e3590075fa862eea863b55",
+    "text": "毎回10投までで、同じ勝負を独立に繰り返すなら、いつか10連敗にぶつかる確率は1だ。",
+    "reading": "まいかいじゅっとうまでで、おなじしょうぶをどくりつにくりかえすなら、いつかじゅうれんぱいにぶつかるかくりつはいちだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, quiet certainty, pronounce both numbers distinctly] まいかいじゅっとうまでで、おなじしょうぶをどくりつにくりかえすなら、いつかじゅうれんぱいにぶつかるかくりつはいちだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "Oax2rF5zvXnZ979A5Uql",
+    "source_take_sha256": "e2d8997074cc14669f0525029e1c176bdecbeb8b9b36dbe9d9163b7d2b69e5d0"
+  },
+  "37_01_penguin": {
+    "file": "voice/story2/penguin-a573c01f7da0.wav",
+    "sha256": "13f65d0d0cb148b9927df369650f48aee8d85a3a87cf5ed30f2700d4399169c2",
+    "text": "たしかに、いつかは勝てる。でも、勝つまでに要る元手の期待値は無限大だ。そんな財布は、どこにもない",
+    "reading": "たしかに、いつかはかてる。でも、かつまでにいるもとでのきたいちはむげんだいだ。そんなさいふは、どこにもない。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, patiently explaining, soft falling cadence] たしかに、いつかはかてる。でも、かつまでにいるもとでのきたいちはむげんだいだ。そんなさいふは、どこにもない。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "38_01_penguin": {
+    "file": "voice/story2/penguin-6b84d3a46c83.wav",
+    "sha256": "5a8414549efa703f9950a8f8ffd010b37be7ae1cb33317449206a6928b903a37",
+    "text": "これまでの結果を全部知っていても、次の持ち金の期待値は\"今の持ち金\"と同じ。それが公平なゲーム、マルチンゲールだ",
+    "reading": "これまでのけっかをぜんぶしっていても、つぎのもちがねのきたいちは、いまのもちがねとおなじ。それがこうへいなげーむ、まるちんげーるだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, measured, clear diction on the name] これまでのけっかをぜんぶしっていても、つぎのもちがねのきたいちは、いまのもちがねとおなじ。それがこうへいなげーむ、まるちんげーるだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "39_01_penguin": {
+    "file": "voice/story2/penguin-a14cdb38030d.wav",
+    "sha256": "7e7e6d05c51cb5895522e0ee11581151e456ebbf266913f06f09f9c3e891a026",
+    "text": "どんなルールで止めても、止める時刻があらかじめ決めた回数以内なら、期待値は増えない",
+    "reading": "どんなるーるでとめても、とめるじこくがあらかじめきめたかいすういないなら、きたいちはふえない。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, thoughtful explanation] どんなるーるでとめても、とめるじこくがあらかじめきめたかいすういないなら、きたいちはふえない。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "40_01_penguin": {
+    "file": "voice/story2/penguin-4a05e55d838d.wav",
+    "sha256": "813a7f0418b309ab1282684f8e8a321664de3cafb6e7e15c0455fb3c93cd3cd2",
+    "text": "勝つまで続けるには、何投かかるかに上限を置けない。だから、この定理の条件から外れるんだ。",
+    "reading": "かつまでつづけるには、なんとうかかるかにじょうげんをおけない。だから、このていりのじょうけんからはずれるんだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, gently explaining, leave a short pause between sentences] かつまでつづけるには、なんとうかかるかにじょうげんをおけない。だから、このていりのじょうけんからはずれるんだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "3ePmjqARi5G2XFlxBOnr",
+    "source_take_sha256": "0959fa11d1a929a722e7f0e061e4bffd0eba00216ba696f60b1b82ca29503921"
+  },
+  "51_01_penguin": {
+    "file": "voice/story2/51_01_penguin-dcb77d9864c1.wav",
+    "caption_page_offsets": [4.43],
+    "sha256": "d88831496be7f95d6161203eda3c8cce782b16ea8e66e8b44fceaf3bce5c4fdc",
+    "text": "賞金が100壺を超えたら、100壺だけ払うとしよう。それで計算すると、賞金の平均は約7.6壺だ。",
+    "reading": "しょうきんがひゃくつぼをこえたら、ひゃくつぼだけはらうとしよう。それでけいさんすると、しょうきんのへいきんはやくななてんろくつぼだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, calmly explaining, separate the rule and the result] しょうきんがひゃくつぼをこえたら、ひゃくつぼだけはらうとしよう。それでけいさんすると、しょうきんのへいきんはやくななてんろくつぼだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "MuCurVNPANH5G9uTfudX",
+    "source_take_sha256": "e355476903466d1438ac5ce10db75f4c9dd9f8e8772e4ffa3bd74bedfd6e861e",
+    "edit": {
+      "source": "voice/story2/penguin-d6960673ff8e.wav",
+      "source_sha256": "3555bdf158843a573aecb49fc7dcf329373d1114181f6061a6f93a0a8ff8f6aa",
+      "start": 2.54,
+      "end": null,
+      "note": "冒頭の「賞金が100壺を超えたら」の繰り返しを外し、次の文へつながる読みを採用。"
+    }
+  },
+  "52_02_penguin": {
+    "file": "voice/story2/penguin-de0a7d7ae2f1.wav",
+    "sha256": "110dbce86f91d5279ebba39d5a2e68d20dc83fb86275c4b5a8a6e0eefa7c5548",
+    "text": "屋台のもうけは84壺。きのうの勝負で1023壺を失って、借りたはちみつはまだ返せていない。",
+    "reading": "やたいのもうけははちじゅうよんつぼ。きのうのしょうぶでせんにじゅうさんつぼをうしなって、かりたはちみつはまだかえせていない。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, gently connecting yesterday's loss to today's stall, with a clear pause] やたいのもうけははちじゅうよんつぼ。きのうのしょうぶでせんにじゅうさんつぼをうしなって、かりたはちみつはまだかえせていない。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "bC0C914GgJKVuM8Eued4",
+    "source_take_sha256": "eb3791edf6e07c5164f7bd3b3a60cbb771617aa6ea713eb33d50bbc788d10f82",
+    "source_start_seconds": 3.12
+  },
+  "56_02_penguin": {
+    "file": "voice/story2/penguin-f8b36c5ea6de.wav",
+    "sha256": "db5a2024f651982e185c3cb692d38d4eab44b13c3731009184c458d7ff126b05",
+    "text": "……あまり、高く行くな",
+    "reading": "……あまり、たかくいくな。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, a quiet, affectionate warning] ……あまり、たかくいくな。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL"
+  },
+  "57_01_penguin": {
+    "file": "voice/story2/penguin-37fe1cfb0968.wav",
+    "sha256": "cedc01e7daee9dba9c3ccbb5b31d0610e9205f1e4b95326d19ee7086061a572e",
+    "text": "公平な勝負で、止めるまでの回数に上限があるなら、止めたときの持ち金の期待値は、はじめと同じだ。",
+    "reading": "こうへいなしょうぶで、とめるまでのかいすうにじょうげんがあるなら、とめたときのもちがねのきたいちは、はじめとおなじだ。",
+    "voice": "Sarah",
+    "model": "eleven_v4",
+    "provider": "ElevenCreative",
+    "prompt": "[quiet, androgynous, unhurried with a soft falling cadence, measured and warm, a clear summary] こうへいなしょうぶで、とめるまでのかいすうにじょうげんがあるなら、とめたときのもちがねのきたいちは、はじめとおなじだ。",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "flow_id": "dYevgLhAXnPd1Z2D8E3B",
+    "node_id": "dKOCpk6AOkhPhzs9qTqe",
+    "source_take_sha256": "68e814b4e572a8bda0a48374d6ba21454fbc12ebdf9ed53b736636aada9b8c86"
+  },
+  "09_02_bear": {
+    "file": "voice/story2/bear-43c0008ccea1.mp3",
+    "sha256": "5dae7dd116d001949ab5f4794c41a1594ea0b25f6a10596f823f41e31a807d01",
+    "text": "たとえば、1壺、2壺、4壺と賭けて全部負けたら、なくしたのは合わせて7壺。次は8壺を賭ける。",
+    "reading": "たとえば、ひとつぼ、ふたつぼ、よんつぼとかけてぜんぶまけたら、なくしたのはあわせてななつぼ。つぎははちつぼをかける。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, clear and friendly, count each amount with a small pause] たとえば、ひとつぼ、ふたつぼ、よんつぼとかけてぜんぶまけたら、なくしたのはあわせてななつぼ。つぎははちつぼをかける。"
+  },
+  "09_03_bear": {
+    "file": "voice/story2/bear-3034c1e23e38.mp3",
+    "sha256": "5827ef20645466ea3b9eb1432ad26c77cd455daf8369b6992c12ee4a106dabdd",
+    "text": "ここで表なら、賭けた8壺が戻って、さらに8壺もらえる。勝ち分の8壺から、前に負けた7壺を引くと、もうけは1壺だ！",
+    "reading": "ここでおもてなら、かけたはちつぼがもどって、さらにはちつぼもらえる。かちぶんのはちつぼから、まえにまけたななつぼをひくと、もうけはひとつぼだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, clear Japanese, explain the two amounts separately, pleased at the result] ここでおもてなら、かけたはちつぼがもどって、さらにはちつぼもらえる。かちぶんのはちつぼから、まえにまけたななつぼをひくと、もうけはひとつぼだ！"
+  },
+  "09_04_bear": {
+    "file": "voice/story2/bear-b5b0b38527c4.mp3",
+    "sha256": "2cb01c94a65a9e290edfd4824fa15f2ac0a5c85d4ec449a7b586541e32f6c245",
+    "text": "8壺の賭けも裏なら、失った壺は7足す8で15壺。次は16壺を賭けるんだ。",
+    "reading": "はちつぼのかけもうらなら、うしなったつぼは、ななたすはちでじゅうごつぼ。つぎはじゅうろくつぼをかけるんだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, explaining one more loss, a clear pause between the two amounts] はちつぼのかけもうらなら、うしなったつぼは、ななたすはちでじゅうごつぼ。つぎはじゅうろくつぼをかけるんだ。"
+  },
+  "09_05_bear": {
+    "file": "voice/story2/bear-a284335d8938.mp3",
+    "sha256": "ac36b7262e3c778b45b6efcca6dc5267152fe5dc5c3067e484de26fa89609190",
+    "text": "最初は、負けが0壺で賭けは1壺。負けるたびに、負けの合計と次の賭けは同じ数ずつ増える。だから、賭け続けて勝てば、もうけはいつでも1壺だ！",
+    "reading": "さいしょは、まけがぜろつぼでかけはひとつぼ。まけるたびに、まけのごうけいとつぎのかけはおなじかずずつふえる。だから、かけつづけてかてば、もうけはいつでもひとつぼだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, warm and deliberate for the explanation, then proudly conclusive] さいしょは、まけがぜろつぼでかけはひとつぼ。まけるたびに、まけのごうけいとつぎのかけはおなじかずずつふえる。だから、かけつづけてかてば、もうけはいつでもひとつぼだ！"
+  },
+  "43_02_bear": {
+    "file": "voice/story2/bear-3117519c9ffd.mp3",
+    "sha256": "2e16fd49ae7e6c3a4801a2f003bec3df2e12318d3d5c78c2c45fe52daba17e6a",
+    "text": "めったに出ない大きな賞金まで全部入れると、計算上の平均は無限大だ！",
+    "reading": "めったにでないおおきなしょうきんまでぜんぶいれると、けいさんじょうのへいきんはむげんだいだ！",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, excited belief in his game, clear diction] めったにでないおおきなしょうきんまでぜんぶいれると、けいさんじょうのへいきんはむげんだいだ！"
+  },
+  "49_03_bear": {
+    "file": "voice/story2/bear-399514fac616.mp3",
+    "sha256": "7a0dc4c03c7be2396ccbe29822ea3f09b3df548dc970725a3e185d8ec3e2d307",
+    "text": "100壺もらって、16壺払ったから、俺の手元には84壺が残ったぞ。",
+    "reading": "ひゃくつぼもらって、じゅうろくつぼはらったから、おれのてもとにははちじゅうよんつぼがのこったぞ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, relieved, slowly checking the stall's ledger] ひゃくつぼもらって、じゅうろくつぼはらったから、おれのてもとにははちじゅうよんつぼがのこったぞ。"
+  },
+  "53_01_bear": {
+    "file": "voice/story2/bear-17cf00524e46.mp3",
+    "sha256": "11b530b80bbae482f7ac0d8245353b9980e3c47b6903a7f6a50c4925e72b48f0",
+    "text": "約束した賞金を払えない屋台は、おしまいだ。ルリ、この84壺も返すよ。さっきの16壺と合わせて100壺だ。",
+    "reading": "やくそくしたしょうきんをはらえないやたいは、おしまいだ。るり、このはちじゅうよんつぼもかえすよ。さっきのじゅうろくつぼとあわせてひゃくつぼだ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, sincere, explaining his decision, gently counting the refund] やくそくしたしょうきんをはらえないやたいは、おしまいだ。るり、このはちじゅうよんつぼもかえすよ。さっきのじゅうろくつぼとあわせてひゃくつぼだ。"
+  },
+  "53_02_blue_bird": {
+    "file": "voice/story2/blue_bird-7be008d44d30.mp3",
+    "sha256": "276a4f3ae1c3008dc283ed8287fbbd0e57116ef50e2dea71723e504eac2af69d",
+    "text": "じゃあ、わたしも、きのう勝った壺を全部、元の持ち主に返すね。ミミちゃん、これでまたパンケーキが焼けるよ！",
+    "reading": "じゃあ、わたしも、きのうかったつぼをぜんぶ、もとのもちぬしにかえすね。みみちゃん、これでまたぱんけーきがやけるよ！",
+    "voice": "Hope",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[bright, clear high voice, generous and warm, smiling as she gives the jars back] じゃあ、わたしも、きのうかったつぼをぜんぶ、もとのもちぬしにかえすね。みみちゃん、これでまたぱんけーきがやけるよ！"
+  },
+  "10_03_bear": {
+    "file": "voice/story2/bear-23a7ae3f6a3e.mp3",
+    "sha256": "c8f154bf49c3ff319134987af0c938264e977fdf396915a042622e3c3b95fd03",
+    "text": "試しにやってみよう。終わったら、壺は持ち主に戻すぞ。",
+    "reading": "ためしにやってみよう。おわったら、つぼはもちぬしにもどすぞ。",
+    "voice": "James",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[warm middle-aged man, inviting the group to try the game together] ためしにやってみよう。おわったら、つぼはもちぬしにもどすぞ。"
+  },
+  "17_02_chick": {
+    "file": "voice/story2/chick-333b952f6155.mp3",
+    "sha256": "a7b06da643673d9d79740768209b75f71d2ffa7ae25057873c5b58b216120e58",
+    "text": "裏が2回続くのは4分の1、3回なら8分の1。少なくなるけど、次も裏かもしれないんだね。",
+    "reading": "うらがにかいつづくのはよんぶんのいち、さんかいならはちぶんのいち。すくなくなるけど、つぎもうらかもしれないんだね。",
+    "voice": "Kuon",
+    "model": "ElevenLabs-v3",
+    "provider": "Poe",
+    "prompt": "[very high-pitched, chirpy, counting thoughtfully, then a small worried realization] うらがにかいつづくのはよんぶんのいち、さんかいならはちぶんのいち。すくなくなるけど、つぎもうらかもしれないんだね。"
+  },
+  "53_03_rabbit": {
+    "file": "voice/story2/rabbit-ddbe2db18c55.mp3",
+    "sha256": "91abc367de257fd60a553cfd1ae419306bef7bb6180e2ead12dec95e0975d3cb",
+    "text": "みんなの壺、全部そろいました。ゴローさん、これで借りた分は返せましたよ。",
+    "reading": "みんなのつぼ、ぜんぶそろいました。ごろーさん、これでかりたぶんはかえせましたよ。",
+    "voice": "River",
+    "model": "ElevenLabs-v2.5-Turbo",
+    "provider": "Poe",
+    "prompt": "みんなのつぼ、ぜんぶそろいました。ごろーさん、これでかりたぶんはかえせましたよ。"
+  }
+}

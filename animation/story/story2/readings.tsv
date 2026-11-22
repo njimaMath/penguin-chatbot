@@ -1,0 +1,92 @@
+# cut.line 	 speaker 	 on-screen dialogue 	 reviewed speech 	 delivery direction
+02.1	ゴロー	頼む……頼む……！	たのむ……たのむ……！	pleading under his breath
+03.1	ピヨ	運命の、10投目ぇーーっ！！	うんめいの、じゅっとうめぇーっ！	calling the toss like an excited sports announcer
+06.1	ゴロー	みんな起きろ！ 絶対に負けない必勝法を見つけたぞ！	みんなおきろ！ ぜったいにまけないひっしょうほうをみつけたぞ！	bursting with pride after an all-nighter
+07.1	ケロ	朝からうるさいケロ……	あさからうるさいけろ……	sleepy
+07.2	ピヨ	ひっしょうほう！？ なになに！？	ひっしょうほう！？ なになに！？	bright and intensely curious
+08.1	ルリ	勝負なら、わたしが相手するよっ！ 崖のはちみつ、いーっぱい集めたんだからっ！ 表なら倍返し、裏なら没収！	しょうぶなら、わたしがあいてするよっ！ がけのはちみつ、いーっぱいあつめたんだからっ！ おもてならばいがえし、うらならぼっしゅう！	confident, calling out the rules clearly
+09.1	ゴロー	負けたら、次は賭け金を倍にする。どこかで1回でも勝てば、それまでの負けを全部取り返して、1壺得する！	まけたら、つぎはかけきんをばいにする。どこかでいっかいでもかてば、それまでのまけをぜんぶとりかえして、ひとつぼとくする！	explaining his discovery with growing excitement
+09.2	ゴロー	たとえば、1壺、2壺、4壺と賭けて全部負けたら、なくしたのは合わせて7壺。次は8壺を賭ける。	たとえば、ひとつぼ、ふたつぼ、よんつぼとかけてぜんぶまけたら、なくしたのはあわせてななつぼ。つぎははちつぼをかける。	clear and friendly, count each amount with a small pause
+09.3	ゴロー	ここで表なら、賭けた8壺が戻って、さらに8壺もらえる。勝ち分の8壺から、前に負けた7壺を引くと、もうけは1壺だ！	ここでおもてなら、かけたはちつぼがもどって、さらにはちつぼもらえる。かちぶんのはちつぼから、まえにまけたななつぼをひくと、もうけはひとつぼだ！	clear Japanese, explain the two amounts separately, pleased at the result
+09.4	ゴロー	8壺の賭けも裏なら、失った壺は7足す8で15壺。次は16壺を賭けるんだ。	はちつぼのかけもうらなら、うしなったつぼは、ななたすはちでじゅうごつぼ。つぎはじゅうろくつぼをかけるんだ。	explaining one more loss, a clear pause between the two amounts
+09.5	ゴロー	最初は、負けが0壺で賭けは1壺。負けるたびに、負けの合計と次の賭けは同じ数ずつ増える。だから、賭け続けて勝てば、もうけはいつでも1壺だ！	さいしょは、まけがぜろつぼでかけはひとつぼ。まけるたびに、まけのごうけいとつぎのかけはおなじかずずつふえる。だから、かけつづけてかてば、もうけはいつでもひとつぼだ！	warm and deliberate for the explanation, then proudly conclusive
+10.1	ピー	……それ、いつ止まる？	……それ、いつとまる？	a quiet, curious aside
+10.2	ゴロー	勝ったら止まる！	かったらとまる！	quick and sure of himself
+10.3	ゴロー	試しにやってみよう。終わったら、壺は持ち主に戻すぞ。	ためしにやってみよう。おわったら、つぼはもちぬしにもどすぞ。	inviting the group to try the game together
+11.1	ルリ	裏だよっ！	うらだよっ！	announcing a result brightly
+12.1	ゴロー	ほらな！ +1だ！	ほらな！ ぷらすいちだ！	triumphant
+12.2	ピヨ	ほんとに増えたー！	ほんとにふえたー！	delighted surprise
+13.1	ピヨ	また+1！ また+1ーっ！	またぷらすいち！ またぷらすいちーっ！	an excited play-by-play call
+13.2	ゴロー	この調子なら、はちみつがどんどん増えるぞ！	このちょうしなら、はちみつがどんどんふえるぞ！	boastful and delighted
+13.3	ケロ	この山、ちょうどいいベッドケロ	このやま、ちょうどいいべっどけろ。	content and drowsy
+14.1	ミミ	このまま毎日続けたら……パンケーキ、焼き放題です……！	このまままいにちつづけたら……ぱんけーき、やきほうだいです……！	dreamily pleased
+15.1	ピー	1回ごとのゲームの期待値は？	いっかいごとのげーむのきたいちは？	asking an unhurried question
+15.2	ケロ	表と裏が半々だから、0ケロ	おもてとうらがはんはんだから、ぜろけろ。	relaxed, matter-of-fact
+16.1	ピー	勝負を終えるまでの回数に上限を決めておけば、平均のもうけは0のままだ。	しょうぶをおえるまでのかいすうにじょうげんをきめておけば、へいきんのもうけはぜろのままだ。	patient and even
+16.2	ゴロー	でも俺は勝ってるぞ！	でもおれはかってるぞ！	incredulous and proud
+17.1	ピー	ああ。はちみつが尽きなければ、いつか勝つ確率は1だ。……尽きなければ、な	ああ。はちみつがつきなければ、いつかかつかくりつはいちだ。……つきなければ、な。	gentle warning, let the last phrase land
+17.2	ピヨ	裏が2回続くのは4分の1、3回なら8分の1。少なくなるけど、次も裏かもしれないんだね。	うらがにかいつづくのはよんぶんのいち、さんかいならはちぶんのいち。すくなくなるけど、つぎもうらかもしれないんだね。	counting thoughtfully, then a small worried realization
+18.1	ゴロー	よし、ここから本番だ！ みんな、はちみつを貸してくれ！	よし、ここからほんばんだ！ みんな、はちみつをかしてくれ！	eager to start the real game, asking his friends for a loan
+18.2	ミミ	……全部、書いておきますからね	……ぜんぶ、かいておきますからね。	careful, slightly suspicious
+19.1	ゴロー	ピー、お前も貸してくれ！	ぴー、おまえもかしてくれ！	asking a friend for a favor
+19.2	ピー	貸さない。返ってこないから	かさない。かえってこないから。	dry and firm
+20.1	ミミ	借りた壺は、合わせて1023壺です。負け続けたら、賭けられるのは10投目までですよ。	かりたつぼは、あわせてせんにじゅうさんつぼです。まけつづけたら、かけられるのはじゅっとうめまでですよ。	reading the borrowing total, then emphasizing the limit
+20.2	ゴロー	10連敗なんて、あるわけない！	じゅうれんぱいなんて、あるわけない！	cheerfully dismissive
+21.1	ルリ	裏だよっ	うらだよっ。	a casual call
+21.2	ゴロー	想定内！	そうていない！	brisk and untroubled
+22.1	ピヨ	さ、3連敗！ でも、まだまだぁ！	さ、さんれんぱい！ でも、まだまだぁ！	recovering her announcer's energy
+23.1	ケロ	ベッドが……なくなっていくケロ……	べっどが……なくなっていくけろ……	bewildered
+23.2	ミミ	わ、わたしのパンケーキの壺が……	わ、わたしのぱんけーきのつぼが……	anxious
+24.1	ルリ	……う、裏、だよ……	……う、うら、だよ……	reluctant to announce the bad news
+24.2	ピヨ	きゅ、9連敗ーーっ！！	きゅ、きゅうれんぱいーっ！	a much more worried call
+25.1	ゴロー	全部だ……512壺、全部賭ける！	ぜんぶだ……ごひゃくじゅうにつぼ、ぜんぶかける！	tense, trying to sound decisive
+26.1	ミミ	ゴローさん……これに勝っても、もうけは……1壺です	ごろーさん……これにかっても、もうけは……ひとつぼです。	quiet and serious
+26.2	ゴロー	…………		silence
+27.1	ルリ	いっくよーーっ！	いっくよーっ！	calling out high in the sky
+28.1	ピヨ	運命の、10投目ぇーーっ！！	うんめいの、じゅっとうめぇーっ！	calling the toss like an excited sports announcer
+29.1	ピヨ	た、立ったーー！？	た、たったー！？	stunned disbelief
+30.1	ケロ	ふちっこで、がんばってるケロ……	ふちっこで、がんばってるけろ……	fascinated by the edge
+30.2	ピー	まだ立ってる。表か裏に倒れたところで決まりだ。	まだたってる。おもてかうらにたおれたところできまりだ。	a quiet observation, watching the coin
+31.1	ゴロー	ふうぅ〜……セーフ……	ふうぅ〜……せーふ……	a long sigh of relief
+32.1	ピヨ	……裏	……うら。	a single quiet word, dismayed
+33.1	ゴロー	次は1024壺……俺の手元には、もう1壺もない……	つぎはせんにじゅうよんつぼ……おれのてもとには、もうひとつぼもない……	shaken and defeated
+34.1	ピー	99.9%の確率で1壺得をする。0.1%の確率で1023壺を失う。期待値は、ぴったり0だ	きゅうじゅうきゅうてんきゅうぱーせんとのかくりつでひとつぼとくをする。れいてんいちぱーせんとのかくりつでせんにじゅうさんつぼをうしなう。きたいちは、ぴったりぜろだ。	explain the two numbers clearly
+35.1	ピヨ	その0.1%が、たまたま今日来ちゃったの……？	そのれいてんいちぱーせんとが、たまたまきょうきちゃったの……？	softly, struggling to believe it
+35.2	ピー	毎回10投までで、同じ勝負を独立に繰り返すなら、いつか10連敗にぶつかる確率は1だ。	まいかいじゅっとうまでで、おなじしょうぶをどくりつにくりかえすなら、いつかじゅうれんぱいにぶつかるかくりつはいちだ。	quiet certainty, pronounce both numbers distinctly
+36.1	ゴロー	じゃあ、はちみつが無限にあったら……？	じゃあ、はちみつがむげんにあったら……？	cautiously hopeful
+37.1	ピー	たしかに、いつかは勝てる。でも、勝つまでに要る元手の期待値は無限大だ。そんな財布は、どこにもない	たしかに、いつかはかてる。でも、かつまでにいるもとでのきたいちはむげんだいだ。そんなさいふは、どこにもない。	patiently explaining, soft falling cadence
+38.1	ピー	これまでの結果を全部知っていても、次の持ち金の期待値は"今の持ち金"と同じ。それが公平なゲーム、マルチンゲールだ	これまでのけっかをぜんぶしっていても、つぎのもちがねのきたいちは、いまのもちがねとおなじ。それがこうへいなげーむ、まるちんげーるだ。	measured, clear diction on the name
+39.1	ピー	どんなルールで止めても、止める時刻があらかじめ決めた回数以内なら、期待値は増えない	どんなるーるでとめても、とめるじこくがあらかじめきめたかいすういないなら、きたいちはふえない。	thoughtful explanation
+40.1	ピー	勝つまで続けるには、何投かかるかに上限を置けない。だから、この定理の条件から外れるんだ。	かつまでつづけるには、なんとうかかるかにじょうげんをおけない。だから、このていりのじょうけんからはずれるんだ。	gently explaining, leave a short pause between sentences
+41.1	ゴロー	みんなに借りたはちみつ、返さなきゃ。……そうだ。今度は俺が、ゲームを開こう！	みんなにかりたはちみつ、かえさなきゃ。……そうだ。こんどはおれが、げーむをひらこう！	regretful, a beat of thought, then a spark of determination
+42.1	ゴロー	さあさあ！ 期待値無限大のゲームだよ！	さあさあ！ きたいちむげんだいのげーむだよ！	a genial market seller
+43.1	ゴロー	表が出るまでコインを投げる。1回目に表なら2壺、2回目なら4壺。裏が出るたび、次の賞金が倍になるぞ！	おもてがでるまでこいんをなげる。いっかいめにおもてならふたつぼ、にかいめならよんつぼ。うらがでるたび、つぎのしょうきんがばいになるぞ！	an inviting sales pitch, name the amounts clearly
+43.2	ゴロー	めったに出ない大きな賞金まで全部入れると、計算上の平均は無限大だ！	めったにでないおおきなしょうきんまでぜんぶいれると、けいさんじょうのへいきんはむげんだいだ！	excited belief in his game, clear diction
+44.1	ミミ	でも……半分の確率で、もらえるのは2壺ですよね？	でも……はんぶんのかくりつで、もらえるのはふたつぼですよね？	polite objection
+44.2	ケロ	それに、ゴローは負けても払えるケロ？	それに、ごろーはまけてもはらえるけろ？	genuinely curious
+44.3	ゴロー	……参加料で払う！	……さんかりょうではらう！	a moment of hesitation, then bluster
+45.1	ルリ	おもしろそうっ！ やるやるっ！	おもしろそうっ！ やるやるっ！	eager to play
+45.2	ゴロー	ま、まいどあり！	ま、まいどあり！	surprised to have a customer
+46.1	ピヨ	裏！ 裏！ また裏ーっ！	うら！ うら！ またうらーっ！	three distinct calls
+46.2	ルリ	いけいけーっ！	いけいけーっ！	cheering from the counter
+47.1	ゴロー	待てよ。裏が続けば、賞金は32壺、64壺、その次は128壺だ！ 俺には100壺しかないぞ！	まてよ。うらがつづけば、しょうきんはさんじゅうにつぼ、ろくじゅうよんつぼ、そのつぎはひゃくにじゅうはちつぼだ！ おれにはひゃくつぼしかないぞ！	counting the rising prizes, suddenly frightened at the last amount
+48.1	ゴロー	表……表、出てくれぇ！	おもて……おもて、でてくれぇ！	pleading just as he did yesterday
+48.2	ケロ	きのうと同じ顔ケロ	きのうとおなじかおけろ。	deadpan
+49.1	ゴロー	表だ、助かった……。4投目だから、ルリに16壺だ。	おもてだ、たすかった……。よんとうめだから、るりにじゅうろくつぼだ。	exhaling with relief, then counting out the prize
+49.2	ルリ	あれっ？ 100払って、16……？	あれっ？ ひゃくはらって、じゅうろく……？	puzzled, counting up the winnings
+49.3	ゴロー	100壺もらって、16壺払ったから、俺の手元には84壺が残ったぞ。	ひゃくつぼもらって、じゅうろくつぼはらったから、おれのてもとにははちじゅうよんつぼがのこったぞ。	relieved, slowly checking the stall's ledger
+50.1	ケロ	約束どおりなら、最初の6回が全部裏のとき、賞金は128壺以上。確率は64分の1ケロ。	やくそくどおりなら、さいしょのろっかいがぜんぶうらのとき、しょうきんはひゃくにじゅうはちつぼいじょう。かくりつはろくじゅうよんぶんのいちけろ。	relaxed and precise
+51.1	ピー	賞金が100壺を超えたら、100壺だけ払うとしよう。それで計算すると、賞金の平均は約7.6壺だ。	しょうきんがひゃくつぼをこえたら、ひゃくつぼだけはらうとしよう。それでけいさんすると、しょうきんのへいきんはやくななてんろくつぼだ。	calmly explaining, separate the rule and the result
+52.1	ピヨ	じゃあ、ゴローは84壺もうけたの？	じゃあ、ごろーははちじゅうよんつぼもうけたの？	curious, checking that he understood
+52.2	ピー	屋台のもうけは84壺。きのうの勝負で1023壺を失って、借りたはちみつはまだ返せていない。	やたいのもうけははちじゅうよんつぼ。きのうのしょうぶでせんにじゅうさんつぼをうしなって、かりたはちみつはまだかえせていない。	gently connecting yesterday's loss to today's stall, with a clear pause
+53.1	ゴロー	約束した賞金を払えない屋台は、おしまいだ。ルリ、この84壺も返すよ。さっきの16壺と合わせて100壺だ。	やくそくしたしょうきんをはらえないやたいは、おしまいだ。るり、このはちじゅうよんつぼもかえすよ。さっきのじゅうろくつぼとあわせてひゃくつぼだ。	sincere, explaining his decision, gently counting the refund
+53.2	ルリ	じゃあ、わたしも、きのう勝った壺を全部、元の持ち主に返すね。ミミちゃん、これでまたパンケーキが焼けるよ！	じゃあ、わたしも、きのうかったつぼをぜんぶ、もとのもちぬしにかえすね。みみちゃん、これでまたぱんけーきがやけるよ！	generous and warm, smiling as she gives the jars back
+53.3	ミミ	みんなの壺、全部そろいました。ゴローさん、これで借りた分は返せましたよ。	みんなのつぼ、ぜんぶそろいました。ごろーさん、これでかりたぶんはかえせましたよ。	ticking off the last jar and closing the ledger, relieved
+54.1	ケロ	ぼくの2壺が戻ってきたケロ。1壺はゴローにあげるケロ。	ぼくのふたつぼがもどってきたけろ。ひとつぼはごろーにあげるけろ。	quiet generosity
+55.1	ゴロー	俺の必勝法じゃ、1壺も残せなかったな。ケロ、この1壺をありがとう。……うん、甘いなあ。	おれのひっしょうほうじゃ、ひとつぼものこせなかったな。けろ、このひとつぼをありがとう。……うん、あまいなあ。	gently rueful, thanking his friend, then tasting the honey
+55.2	ミミ	パンケーキ、焼きましょうか	ぱんけーき、やきましょうか。	a warm invitation
+56.1	ルリ	空のもっと上にも、はちみつの崖があるかもっ！ 見てくるねーっ！	そらのもっとうえにも、はちみつのがけがあるかもっ！ みてくるねーっ！	calling back while flying away
+56.2	ピー	……あまり、高く行くな	……あまり、たかくいくな。	a quiet, affectionate warning
+57.1	ピー	公平な勝負で、止めるまでの回数に上限があるなら、止めたときの持ち金の期待値は、はじめと同じだ。	こうへいなしょうぶで、とめるまでのかいすうにじょうげんがあるなら、とめたときのもちがねのきたいちは、はじめとおなじだ。	measured and warm, a clear summary
+58.1	ケロ	迷子は得意ケロ。次回『カエルは、おうちにかえる』	まいごはとくいけろ。じかい、かえるは、おうちにかえる。	wry, then an inviting preview
+58.2	ピヨ	次回も、ほとんど確実に見てね！	じかいも、ほとんどかくじつに、みてね！	very high-pitched, chirpy, happily

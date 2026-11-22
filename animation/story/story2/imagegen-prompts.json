@@ -1,0 +1,226 @@
+{
+  "episode": "第2話「クマのはちみつ必勝法」",
+  "tool": "OpenAI built-in image_gen",
+  "notes": "カット番号は story2.txt に対応。references はプロンプトに渡した順。draft: で始まる参照は下の下描き記録に対応。字幕と定理の数式は動画編集時に重ねる。コインの表は太陽、裏は葉の模様。",
+  "keyframes": [
+    {
+      "title": "運命の10投目",
+      "image": "keyframes/c001-003_10th-toss.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png"
+      ],
+      "prompt": "Use case: illustration-story. Professional animation keyframe from the Japanese children's short クマのはちみつ必勝法. A single full-bleed widescreen 16:9 cinematic frame. Input image 1 is the official cast model sheet for the exact facial construction, colors, silhouettes and height ratios of the pictured cast only. Image 2 is the series background painting, reference for location, palette and paper/gouache surface. Redraw the chosen characters in the shot's poses; do not depict the reference sheet or a border. Art direction: appealing graphic 2D mascot cels with clear steady black contours, tiny black dot eyes, very simple round limbs, soft single cel shadow against a finely hand-painted island background. Match scale at equal depth: tall black-and-white penguin Pii has a tiny black T-shaped antenna and stands about 1.65 times the little honey-brown teddy Goro's height; pink long-ear bunny Mimi is taller than Goro including ears; green frog Kero (round eye bumps, white belly), Goro, smooth-crown yellow chick Piyo and blue songbird Ruri have comparable small bodies. Draw ONLY the cast called for in the shot. Props used when called for: a honey pot is a small squat rounded warm ochre glazed earthenware pot, cream cloth tied with brown cord at the rim, unlabelled; the single gold coin has a raised circular rim and an embossed single leaf on its tails face. Wide TV safe composition, enough breathing room to pan or crop to 16:9. No subtitles, superimposed text, watermarks or panels. Avan, evening before the outcome. Medium close-up, the subject is Goro at left of center, facing screen right in three-quarter view. Frightened and sweating, his two round paws clasped together tight directly below his chin, hunched shoulders; his eyes track a single airborne gold coin well above him near upper right, with a slender glint on its rim. It is a small falling coin, not a sun. A single long, one-pot-high row of staked pots recedes into distance behind him. Underplay with stillness, a tiny breeze and salmon-colored island sky. The bear has no clothes. No other characters. Keep the entire head, clasped paws and coin clearly in frame."
+    },
+    {
+      "title": "徹夜で思いついた必勝法",
+      "image": "keyframes/c006-007_goros-notebook.png",
+      "references": [
+        "../../characters/bear/08.png",
+        "keyframes/c009-010_doubling-plan.png",
+        "keyframes/c018-020_jar-mountain.png",
+        "../../production/art/meadow.png"
+      ],
+      "prompt": "Use case: illustration-story. Japanese children's animation, one 16:9 widescreen keyframe. Official Goro bear model reference 1 is mandatory for his rounded twin ears, dot eyes and tiny black oval nose in cream muzzle, cream belly patch and rounded mitten paws; ignore surrounding tile. Ref 2 shows his teal notebook and linework. Ref 3 shows Mimi's ivory kitchen apron and Kero's face. Ref 4 is sunny island location. On first light at the meadow, energetic little Goro lifts his scuffed teal notebook over his head with one paw, tired crescent shadows under both eyes from an all-nighter, barely able to contain his proud grin. He is half a step in front of the others. Kero, a little round lime green frog with protruding round eyes, rubs one sleepy eye, standing beside him. At his other side yellow chick Piyo is on tiptoe, head smoothly round, white belly and tiny orange beak, neck stretched with curiosity to see the notebook, no prop yet. Each a distinct pose, faces visible near each other. Graphic mascot cels with clean black contours and restrained soft shading over gentle gouache meadow. Three figures only, Goro foreground about same body size as his companions. No lettering, no symbols suspended in the air, no pots or chalkboard. Leave small clear margin over the lifted book."
+    },
+    {
+      "title": "ルリが広場に舞い降りる",
+      "image": "keyframes/c008_ruri-arrives.png",
+      "references": [
+        "../../characters/blue_bird/08.png",
+        "../../characters/blue_bird/03.png",
+        "../../production/art/meadow.png",
+        "keyframes/c001-003_10th-toss.png"
+      ],
+      "prompt": "Use case: illustration-story. A full bleed widescreen 16:9 character introduction for Ruri, the bold, generous little blue songbird who brings her own honey to the game. References 1 and 2 are the OFFICIAL Ruri model front and side, trace her identity and her specific wing and tail color blocks: cobalt-blue angular swept-back tuft, short golden pointed beak, charcoal round eyes, pale-blue breast and clear white belly crescent, two-tier blue wings with pale tapered feather flashes and jagged tips, long blue tail. Keep her toy-like proportions; the crest and tail are essential. Ref 3 provides the painted island environment and ref 4 the coin and tiny honey pot design. A single dramatic low-angle three-quarter close shot from grass level, as she swoops in to land with both wings fully extended for balance, sun catching the crown. One little golden claw grips one gold coin at its rim, her opposite foot reaches toward the grass. A compact earth-brown, pot-filled traveling sack, secured on her back, shows two cream cloth jar covers at the top. Make the sack sit safely away from spread wings. Her eyes are open and intent and her beak is open in a cheeky greeting. Ruri alone. Clear sharp graphic linework for her silhouette over a softly painted sunny meadow. No speech or text, no frames. Give space for her next movement."
+    },
+    {
+      "title": "ピー「それ、いつ止まる？」",
+      "image": "keyframes/c009-010_doubling-plan.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/meadow.png"
+      ],
+      "prompt": "Use case: illustration-story. Professional animation keyframe from the Japanese children's short クマのはちみつ必勝法. A single full-bleed widescreen 16:9 cinematic frame. Input image 1 is the official cast model sheet for the exact facial construction, colors, silhouettes and height ratios of the pictured cast only. Image 2 is the series background painting, reference for location, palette and paper/gouache surface. Redraw the chosen characters in the shot's poses; do not depict the reference sheet or a border. Art direction: appealing graphic 2D mascot cels with clear steady black contours, tiny black dot eyes, very simple round limbs, soft single cel shadow against a finely hand-painted island background. Match scale at equal depth: tall black-and-white penguin Pii has a tiny black T-shaped antenna and stands about 1.65 times the little honey-brown teddy Goro's height; pink long-ear bunny Mimi is taller than Goro including ears; green frog Kero (round eye bumps, white belly), Goro, smooth-crown yellow chick Piyo and blue songbird Ruri have comparable small bodies. Draw ONLY the cast called for in the shot. Props used when called for: a honey pot is a small squat rounded warm ochre glazed earthenware pot, cream cloth tied with brown cord at the rim, unlabelled; the single gold coin has a raised circular rim and an embossed single leaf on its tails face. Wide TV safe composition, enough breathing room to pan or crop to 16:9. No subtitles, superimposed text, watermarks or panels. Morning in the same island clearing, green and bright. Goro has very faint weary shadows under the eyes after a sleepless night but is bursting with confidence. Medium-wide composition. At left, he holds a scuffed teal notebook under one arm, points a stub of white chalk with the other paw at a large matte green portable wood-framed chalkboard. Clearly write just the simple sequence “1 → 2 → 4 → 8” on ONE line in white chalk. At the right edge of the board the taller composed black-and-white penguin Pii, with a short black T stalk on his head, leans out and tilts his head inquisitively. Goro turns his eyes to him, startled mid-gesture. The contrast of their expressions carries the gag. No pots, no extra writing, no other characters."
+    },
+    {
+      "title": "最初の勝ちに沸く広場",
+      "image": "keyframes/c012-015_first-win.png",
+      "references": [
+        "draft:c011-014_first-win",
+        "../../characters/blue_bird/08.png",
+        "../../characters/chick/08.png"
+      ],
+      "prompt": "Use case: identity-preserve. Reference 1 is the edit target, a widescreen daytime shot in the meadow. References 2 and 3 fix Ruri's and Piyo's exact designs; ignore the source tile backgrounds. Preserve the 16:9 frame and the original landscape, framing, pot props, and cast positions. The edit is about individual acting: at far left the taller T-antenna penguin Pii now keeps his flippers down and is looking thoughtfully at the jars with a relaxed small closed beak. Next to him, the pink rabbit Mimi wearing her plain ivory apron with waist tie glances down animatedly at her small brown wooden abacus. Little green Kero lounges behind the pots. Goro the teddy is still leaping with both paws up. Piyo enthusiastically calls it into the rolled green leaf. In the air, draw Ruri with the accurate swept-back crest, pointed yellow beak, smooth darker-blue and light-blue layered feather markings with angular tips, pale cyan breast over a white belly as in reference 2. Ruri holds a SINGLE small GOLD coin in her beak; the face on this winning toss shows a simple embossed SUN, round disc with short rays. The leaf symbol appears on the reverse of this coin and is not visible in this shot. Each animal appears once. Replace the yellow floating excitement symbols with their facial and body acting. No text."
+    },
+    {
+      "title": "1023壺の山",
+      "image": "keyframes/c018-020_jar-mountain.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/meadow.png",
+        "draft:c011-014_first-win"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 is continuity for the golden ochre honey pots with cream cloth lids and brown twine. The monumental pile of 1,023 borrowed pots towers over the characters. Establishing long shot: nested ranks by the dozens visually suggest more beyond view, their silhouettes form a tall triangular mound against the sky. A tiny contented lime-green frog Kero lies stretched at its summit, white belly to the sky, a very readable little green silhouette. At the base on the right, Mimi the long-eared pink bunny wears a plain ivory kitchen apron; she stands with a small open dark ledger and looks up from her count. Beside her the short smug teddy Goro stretches his arms toward the collection. Only these three. Use scale, not written numbers, to tell this shot."
+    },
+    {
+      "title": "最後の512壺を賭ける",
+      "image": "keyframes/c024-028_last-stake.png",
+      "references": [
+        "keyframes/c018-020_jar-mountain.png",
+        "keyframes/c001-003_10th-toss.png",
+        "../../characters/rabbit/02.png",
+        "../../characters/chick/08.png"
+      ],
+      "prompt": "Use case: illustration-story. Widescreen 16:9 episode still. References 1 and 2 establish same pots, location and cast before/after the losses; match the dusk of ref 2. Refs 3 and 4 lock Mimi and Piyo, ignore their tile backgrounds. Character-focused medium-wide reaction shot in the meadow. The jar mountain has shrunk to a SINGLE one-pot-high row trailing sideways out of frame. In the center Mimi the upright pink bunny in a plain ivory apron gently sets her little wooden abacus down on a low crate in front of her with both paws. Ears tipping forward, she looks very soberly into Goro's eyes, with her brown ledger beside her; he is on the left, hunched, pushing the remaining line of pots toward the clearing with trembling paws. At right Piyo, the smooth-crowned yellow chick, grips his rolled green leaf megaphone against his little chest and has fallen silent. Show three different expressions and clear eye directions. Goro's round teddy ears are little round discs, black dot eyes and cream muzzle; he is shorter than Mimi including her ears. Preserve paper-painted sunset island and crisp mascot linework. NO additional characters. No writing."
+    },
+    {
+      "title": "コインがふちで立つ",
+      "image": "keyframes/c029-030_coin-on-edge.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png",
+        "keyframes/c001-003_10th-toss.png"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 fixes the gold coin design, the bear model and evening light. Ground level, CINEMATIC MACRO close-up of the one shining gold coin STOPPED perfectly upright on its narrow rim on a small packed-earth patch. Its face is a slim vertical ellipse at a dramatic three-quarter angle showing just enough leaf emblem; coin is touching ground, no hovering or motion marks. Place coin just right of center. To its left, the giant-looking face of Kero the small lime green frog with two raised white-ringed eye bumps peers in closely at ground level, cheek nearly on the dirt; his eyes fixed on that very small coin. A soft out-of-focus evening hill in back. Just one frog and one coin, an arrested silent moment. The coin is the size of a frog eye. No pots in frame."
+    },
+    {
+      "title": "ゴローのため息で裏に倒れる",
+      "image": "keyframes/c031-032_sigh-and-tails.png",
+      "references": [
+        "keyframes/c029-030_coin-on-edge.png",
+        "keyframes/c001-003_10th-toss.png",
+        "../../characters/bear/08.png"
+      ],
+      "prompt": "Use case: illustration-story. Next shot in this sequence, same widescreen 16:9 format. Reference 1 gives the GROUND surface, gold coin and its screen-right position, reference 2 the evening light and Goro, reference 3 is Goro's exact teddy face, round ear geometry, black oval nose and cream muzzle. Change to a tight low macro-like insert, lens high enough to see the top surface of the coin on the ground. Goro's still unmistakable bear face leans into frame from the LEFT, lips puckered, eyes microscopically relaxed as he lets out a sigh of relief. A single faint curved breath wisp travels from his mouth toward the coin. At the right the little gold coin has just toppled completely FLAT, one face UP, elliptical in perspective with a single clearly embossed LEAF as tails. The bottom face is flush to the ground, very short contact shadow, tiny dust puff at one edge. Compose character and coin on the same eye-line; make it read that his breath tipped it over. No frog, no jars, no additional coins, no upright coin, no sun emblem, no text. Warm sunset palette from previous frame. Clear simple mascot forms; original character, no dog ears or fingers."
+    },
+    {
+      "title": "壺の消えた広場",
+      "image": "keyframes/c033_empty-square.png",
+      "references": [
+        "draft:c033_empty-square",
+        "../../characters/bear/08.png"
+      ],
+      "prompt": "Use case: identity-preserve. Reference 1 is the full widescreen edit target. Reference 2 is the official Goro teddy bear model, particularly the two small round tan bear ears with semicircular inners on TOP of his head and the rounded cream muzzle. Match the existing shot and washed-out shocked coloring. Adjust Goro's ears back to exactly recognizable rounded teddy ears, positioned a little low but still firmly on top, never long or hanging at the sides. Keep his tiny form sitting slumped with little paws down, pale face stunned. Preserve the square, single drifting leaf, scale, empty space, 16:9 framing and salmon sunset. No other changes."
+    },
+    {
+      "title": "ピーが公平なゲームを説明する",
+      "image": "keyframes/c034-040_fair-game.png",
+      "references": [
+        "draft:c034-040_fair-game",
+        "../../characters/bear/04.png"
+      ],
+      "prompt": "Use case: identity-preserve. Reference 1 is the widescreen edit target. Reference 2 is the official rear-view Goro model. Redraw just the little seated bear's two ears in the lower left to match the small, upright round TEDDY BEAR ears from reference 2 on top of his head; keep the rest of his head and silhouette unmistakably a bear. He faces the board, quietly listening. Match his existing color and black outline. Retain the penguin Pii with T antenna, blank green writing board, chalk in flipper, identical angle, crop, and sunset. Keep board clear for compositing. No text."
+    },
+    {
+      "title": "期待値∞の屋台",
+      "image": "keyframes/c042-045_game-stall.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/meadow.png",
+        "draft:c011-014_first-win"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 for the pot design and Ruri the cobalt songbird. The next clear morning in the same meadow. A comic establishing shot of a little improvised game stall made of unpainted rough warm pine boards, two straight vertical posts and a shallow pale yellow-and-ivory striped canvas awning. A prominent rectangular hanging plank sign under the awning reads in two centered lines, exactly “期待値∞ゲーム” then “参加料100壺”. No other writing. Goro, the small warm brown bear, stands behind the counter on the LEFT of frame welcoming his first player. From the RIGHT, the little crested blue songbird Ruri flares her wings and lands next to a bulging brown sack open at the top with many small golden ochre cloth-covered pots, bringing the entry fee. The two look at each other across the counter. Clear the rest of the meadow of any other characters; it's a quiet stall with only a single customer."
+    },
+    {
+      "title": "胴元になっても同じ祈り",
+      "image": "keyframes/c046-048_same-prayer.png",
+      "references": [
+        "keyframes/c001-003_10th-toss.png",
+        "keyframes/c042-045_game-stall.png",
+        "../../characters/bear/08.png"
+      ],
+      "prompt": "Use case: illustration-story. Widescreen 16:9 MATCH CUT. Reference 1 supplies the EXACT camera scale, screen LEFT character placement, right-facing three-quarter pose and silhouette: small brown bear Goro with BOTH short rounded paws clasped together directly under his chin, hunched shoulders, cast-dot eyes tracking a single small airborne gold coin toward the upper right, same sweat and petrified look. Keep that pose and crop as closely matched as possible. Reference 3 locks the original bear's round ears, oval cream patch and nose. Reference 2 establishes the new context: now he is on the house's side at the same pale yellow/ivory striped, rough pine game stall the next bright morning. Crop tightly enough that we see a hint of striped awning and counter front instead of the big hanging sign; a sack of fee pots in a corner. Strongest emphasis on the bear face and clasped paws. Same gesture, different day and stakes. He is the only figure. One coin only, no on-screen lettering or numbers."
+    },
+    {
+      "title": "100壺を払い、16壺を受け取る",
+      "image": "keyframes/c049_16-jar-payout.png",
+      "references": [
+        "draft:c049_16-jar-payout"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit the attached widescreen animation still. The central tray currently contains TWELVE small honey pots in THREE ROWS OF FOUR. Preserve those twelve existing jars exactly as they are. Add FOUR more small matching honey jars in a separate TWO-BY-TWO square just OUTSIDE the tray ON THE EMPTY WOOD COUNTER to its LEFT IN THE LOWER LEFT FOREGROUND, well below the relieved bear’s head. All four new jars and their lids must be wholly visible with a little daylight between them, in two front/back pairs. Deliver sixteen actual visible lids altogether: the original tray of 12 plus the separate group of 4 on the left counter. Do not put any additional jars on the tray. Retain all characters, their poses, the smile on Goro, Ruri's curious tilted head and blue plumage, sun-stamp winning coin, background, camera framing, light and color. No lettering."
+    },
+    {
+      "title": "はちみつをみんなに返す",
+      "image": "keyframes/c053_returning-the-jars.png",
+      "references": [
+        "keyframes/c042-045_game-stall.png",
+        "keyframes/c008_ruri-arrives.png",
+        "keyframes/c018-020_jar-mountain.png",
+        "../../production/art/dusk.png"
+      ],
+      "prompt": "Use case: illustration-story. Single widescreen 16:9 production frame for this children's anime. Reference 1 for Goro and the little timber game stall; reference 2 for Ruri's exact swept-back cobalt crest, long two-tone wings, light blue chest band above white belly, gold bill/feet; reference 3 for pink Mimi in ivory kitchen apron and the round pot design. Ref 4 for evening island palette. Return of the honey, immediately before Kero's gift. A warm, intimate medium shot of Ruri hovering at Mimi's shoulder height, lowering ONE little cream cloth-tied ochre honey pot with both feet to the pink rabbit's open paws. Mimi has long upright pink ears and a small happy smile. On the opposite side of the frame beside the stall, Goro, small round-eared honey-brown teddy with black dot eyes, gently pushes his own sack of remaining pots forward to give it back, head bowed, visibly sincere. The handover from Ruri to Mimi is main focus, the bear's second gesture read at a glance. Three characters only, no megaphone, no coin, no text. Local cels, black graphic contours, simple coloring, hand-painted evening background."
+    },
+    {
+      "title": "ゴローがルリに参加料を返す",
+      "image": "keyframes/c053_refund-at-the-stall.png",
+      "references": ["keyframes/c053_returning-the-jars.png"],
+      "prompt": "Preceding cel at the same sunset stall. The orange bear at left and bluebird at right look at each other, both standing on the grass. Goro grips the left side of the sack of honey jars, and Ruri rests one wing on the opposite side to accept it. Show its broad base and contact shadow on the ground. Empty kiosk on the left, open sky above the bird, no other characters, no text. Match the reference models, palette, linework and widescreen framing."
+    },
+    {
+      "title": "ケロがくれた1壺",
+      "image": "keyframes/c054-055_gift-of-honey.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png",
+        "keyframes/c001-003_10th-toss.png"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 supplies Goro and the small ochre cloth-capped pot. Emotional close two-shot at their eye level: smiling green frog Kero stands on the left and still hugs one of his TWO small honey pots under an arm; with his free palm he offers the OTHER pot to little brown teddy Goro on the right. Goro receives it gently with both paws. A total of exactly two separate pots visible, the gift between them is the focal point and has both characters touching it, their black outlines distinct from its golden glaze and cream cloth. A quiet smile has just reached the bear’s eyes. Their bodies near-equal in size. Warm low peach light, quiet coastal grass behind, clean graphic silhouettes. No one else, no coin, no stall, no lettering or symbols."
+    },
+    {
+      "title": "贈り物のはちみつを味見するゴロー",
+      "image": "keyframes/c055_tasting-honey.png",
+      "references": [
+        "keyframes/c054-055_gift-of-honey.png",
+        "keyframes/c053_returning-the-jars.png"
+      ],
+      "prompt": "Continue the first cel a moment after the gift in the same sunset meadow. The frog on the left holds his one tied jar. The bear cradles his one open jar and tastes a dab of honey on his other paw. The pink rabbit in her cream apron from the second reference stands on the right inviting her friends to make pancakes. Exactly two jars, three full figures sharing the same ground plane, matching ink contours and painted landscape, widescreen, no text."
+    },
+    {
+      "title": "ルリを見送るピー",
+      "image": "keyframes/c056_farewell-flight.png",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Lyrical final extreme-wide shot. In the lower left foreground tall black-and-white penguin Pii, seen alone from three-quarter rear, looks up: small T-shaped black antenna, long black flippers, glimpse of white cheek and golden beak at profile, yellow feet. His eye-line leads diagonally across a great salmon-and-apricot sky to the distant tiny, still recognizable cobalt-blue songbird Ruri with pointed beak and layered wings ascending toward the upper right cloud bank, feather tips fading into warm light. The blue bird is visibly airborne, a separate smaller silhouette. Low horizon and a thin ocean glint, no other characters, props or lettering. Make sky abundant and keep the large sun well apart from the little bird."
+    }
+  ],
+  "drafts": [
+    {
+      "id": "draft:c011-014_first-win",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/meadow.png"
+      ],
+      "prompt": "Use case: illustration-story. Professional animation keyframe from the Japanese children's short クマのはちみつ必勝法. A single full-bleed widescreen 16:9 cinematic frame. Input image 1 is the official cast model sheet for the exact facial construction, colors, silhouettes and height ratios of the pictured cast only. Image 2 is the series background painting, reference for location, palette and paper/gouache surface. Redraw the chosen characters in the shot's poses; do not depict the reference sheet or a border. Art direction: appealing graphic 2D mascot cels with clear steady black contours, tiny black dot eyes, very simple round limbs, soft single cel shadow against a finely hand-painted island background. Match scale at equal depth: tall black-and-white penguin Pii has a tiny black T-shaped antenna and stands about 1.65 times the little honey-brown teddy Goro's height; pink long-ear bunny Mimi is taller than Goro including ears; green frog Kero (round eye bumps, white belly), Goro, smooth-crown yellow chick Piyo and blue songbird Ruri have comparable small bodies. Draw ONLY the cast called for in the shot. Props used when called for: a honey pot is a small squat rounded warm ochre glazed earthenware pot, cream cloth tied with brown cord at the rim, unlabelled; the single gold coin has a raised circular rim and an embossed single leaf on its tails face. Wide TV safe composition, enough breathing room to pan or crop to 16:9. No subtitles, superimposed text, watermarks or panels. Airy, playful daytime action medium-wide shot. Ruri, the cobalt-blue songbird with swept crown, pale breast, pointed golden beak and long layered tail, has just flipped in the air and caught the gold coin sideways with the very tip of her beak. Below her Goro the little warm brown teddy jumps with both paws raised beside a few squat honey pots, visibly celebrating his successful second wager. At screen edge little yellow chick Piyo is cheering into a small green leaf rolled into a megaphone, its leaf veins visible. Use a very clear arcing action silhouette up against the blue sky; plants and distant coastline in soft gouache. No board and no numbers."
+    },
+    {
+      "id": "draft:c033_empty-square",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png",
+        "keyframes/c001-003_10th-toss.png"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 shows Goro and the plaza before the loss. Recompose in the opposite emotional register: an extreme wide, patient, almost empty shot with much quiet negative space. After losing every honey pot, Goro is the ONLY character, tiny and collapsed sitting on bare earth, legs out, shoulders sunk, ears low, face stunned and colors washed to pale cream gray like a comic shock. A single loose brown tree leaf blows through the former site of the pile, and warm oblique evening light grazes the ground. Only a few faint circular pot-bottom impressions remain. Green and orange coastal hills in evening mist. No honey pots anywhere, no coin, no ropes, no posts, no text."
+    },
+    {
+      "id": "draft:c034-040_fair-game",
+      "references": [
+        "../../characters/character.png",
+        "../../production/art/dusk.png",
+        "keyframes/c009-010_doubling-plan.png"
+      ],
+      "prompt": "Use case: illustration-story. Single full-bleed widescreen 16:9 animation keyframe for the Japanese children's short クマのはちみつ必勝法. Reference 1 is the official cast model sheet, only for the characters explicitly named in this shot. Keep the rounded proportions, graphic coloring, short limbs, thick near-black contour, small black eyes, soft cel shading and unadorned design. Reference 2 is the island location and hand-painted gouache background. Preserve the series art while composing a fresh camera angle and readable silhouettes, frame safe for video. No border, subtitles, watermark, layout panels or decorative typography. Reference 3 is the same chalkboard prop and Pii design earlier that day. Now use the salmon dusk light from reference 2. The tall black-and-white penguin Pii with tiny black T-shaped stalk and yellow feet stands beside the very large dark-green chalkboard on the right, facing left, lifts one stubby flipper with a short chalk toward its surface, explains gently. Low at left foreground we glimpse the little brown teddy Goro from behind listening, ears lowered. Hold a wide, straight-on view of the board so the video editor can place the exact expected-value equation and optional-stopping theorem on it. Leave its ENTIRE central rectangular writing surface BLANK, smooth matte dark green, uninterrupted, no chalk marks, no symbols, no numbers or formula. Board occupies the central 70% of frame. Only these two figures."
+    },
+    {
+      "id": "draft:c049_16-jar-payout",
+      "references": [
+        "keyframes/c042-045_game-stall.png",
+        "../../characters/blue_bird/03.png",
+        "../../characters/bear/08.png"
+      ],
+      "prompt": "Use case: illustration-story. Fresh 16:9 camera direction, same stall from reference 1, continuing on same bright afternoon. References 2 and 3 lock Ruri's bird plumage and Goro's teddy shapes, ignore tile backgrounds. Low oblique view along the counter. In the left background, spent little Goro has sunk down behind the counter so only his cream-muzzled face and two round teddy ears peer over it with immense relief. On right, Ruri the cobalt songbird with a swept crest, pale blue upper breast, white lower belly and long tail, perches next to her winnings, inclining her head hard to one side, one eyebrow slightly raised, just realizing what 100 paid versus 16 received. Medium shot, the two faces and emotions are the story. Winnings are shown as EXACTLY SIXTEEN small ochre cream-cloth covered pots arranged on a simple square shallow wooden tray in a clean four-by-four array. Four rows of four, all visible and countable in perspective, no other pots anywhere in shot. Set a small upturned gold coin with a SUN stamp beside the tray for the 4th toss. No signage visible in this closer angle, no numbers or captions, no other figures."
+    }
+  ]
+}

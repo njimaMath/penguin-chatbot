@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>第2話「クマのはちみつ必勝法」</title>
+<style>
+  html, body { margin: 0; background: #203e38; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+  #equations { position: absolute; left: -12000px; top: 0; font-size: 48px; }
+</style>
+<canvas width="1280" height="720" aria-label="クマのはちみつ必勝法"></canvas>
+<div id="equations" aria-hidden="true">
+  <div id="betLadder">$1\longrightarrow 2\longrightarrow 4\longrightarrow 8\longrightarrow 16$</div>
+  <div id="lossSeven">$1+2+4=7$</div>
+  <div id="exampleGain">$8-7=+1$</div>
+  <div id="gain">$-1+2=+1$</div>
+  <div id="lossStreak">$\left(\dfrac12\right)^k\longrightarrow 0$</div>
+  <div id="tailOne">$\dfrac12$</div>
+  <div id="tailTwo">$\dfrac14$</div>
+  <div id="tailThree">$\dfrac18$</div>
+  <div id="capital">$1+2+4+\cdots+512=1023$</div>
+  <div id="expectation">$\dfrac{1023}{1024}(+1)+\dfrac{1}{1024}(-1023)=0$</div>
+  <div id="infiniteCapital">$\displaystyle\sum_{k=1}^{\infty}(2^k-1)\,2^{-k}=\infty$</div>
+  <div id="martingale">$\mathbb{E}[M_{n+1}\mid\mathcal{F}_n]=M_n$</div>
+  <div id="stopping">$\mathbb{E}[M_\tau]=\mathbb{E}[M_0]$</div>
+  <div id="bounded">$0\leq\tau\leq N$</div>
+  <div id="payout">$\displaystyle\mathbb{E}[X]=\sum_{n=1}^{\infty}2^n\,2^{-n}=1+1+\cdots=\infty$</div>
+  <div id="stallBalance">$100-16=84$</div>
+  <div id="feeReturned">$16+84=100$</div>
+  <div id="odds">$\left(\dfrac{1}{2}\right)^6=\dfrac{1}{64}$</div>
+  <div id="cap">$1\times6+100\times\dfrac{1}{64}=7.5625$</div>
+</div>
+<script>
+  window.MathJax = {tex: {inlineMath: [['$', '$']]}, svg: {fontCache: 'none'},
+                    options: {enableMenu: false}, startup: {typeset: false}};
+</script>
+<script src="/mathjax/tex-svg.js"></script>
+<script src="stage.js"></script>
+<script src="../../browser/stage.js"></script>
+</html>

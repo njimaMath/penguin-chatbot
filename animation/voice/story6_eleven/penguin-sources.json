@@ -1,0 +1,200 @@
+{
+  "04_02_penguin": {
+    "reading": "はるのこおりは、おひるまでにとける。……いそぐぞ。",
+    "prompt": "[quiet urgency] はるのこおりは、おひるまでにとける。……いそぐぞ。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "rNPCDQ5q9aXNOVn5ruMm",
+    "duration": 3.76,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "6ba071aace1b6d96d350f7ddea133372feb9c840b69ef31051e07e1ebbbe300d"
+  },
+  "08_01_penguin": {
+    "reading": "どのはしがのこるかは、はしごとにばらばら。となりのはしがのこっても、きえても、かんけいない。これを、ぱーこれーしょんという。",
+    "prompt": "[patiently] どのはしがのこるかは、はしごとにばらばら。となりのはしがのこっても、きえても、かんけいない。これを、ぱーこれーしょんという。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "AcIzjYSnC8SoP88VYDVY",
+    "duration": 9.52,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "306627bea86828f8bd67ab1bb7c3471066326bd8017f5fcff369e2df85d76ecc"
+  },
+  "08_02_penguin": {
+    "reading": "どのはしがのこるかは、はしごとにばらばら。となりのはしがのこっても、きえても、かんけいない。これを、ぱーこれーしょんという。",
+    "prompt": "[patiently] どのはしがのこるかは、はしごとにばらばら。となりのはしがのこっても、きえても、かんけいない。これを、ぱーこれーしょんという。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "AcIzjYSnC8SoP88VYDVY",
+    "duration": 9.52,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "306627bea86828f8bd67ab1bb7c3471066326bd8017f5fcff369e2df85d76ecc"
+  },
+  "10_01_penguin": {
+    "reading": "どこまでもつづくみちがあるかは、はしをなんぼんかかえても、かわらない。こういうできごとのかくりつは、ぜろかいちしかない。ほとんどかくじつにあるか、ほとんどかくじつにないか、どっちかだ。",
+    "prompt": "[calmly] どこまでもつづくみちがあるかは、はしをなんぼんかかえても、かわらない。こういうできごとのかくりつは、ぜろかいちしかない。ほとんどかくじつにあるか、ほとんどかくじつにないか、どっちかだ。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "2YE2zSI5Lg5tihtiNfs2",
+    "duration": 14,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "be09910c8cd5077b1fe9548cfd733f14792820ceca12a6c2d44ae9a8073f6772"
+  },
+  "11_02_penguin": {
+    "reading": "はしののこるわりあいが、あるさかいめよりおおきいかどうかできまる。",
+    "prompt": "[reassuringly] はしののこるわりあいが、あるさかいめよりおおきいかどうかできまる。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "Itksp24oQyMrOvbiz70P",
+    "duration": 4.8,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "285b21f76f5e680dd7a0f694de713c40f3a390a3b2f714e3a322ef8d1fac2aa3"
+  },
+  "13_01_penguin": {
+    "reading": "けろのいうとおりだ。こおりのはしがいっぽんきえるたびに、みずのみちがいっぽんつながる。こおりのあみとみずのあみは、うらおもてなんだ。",
+    "prompt": "[warmly] けろのいうとおりだ。こおりのはしがいっぽんきえるたびに、みずのみちがいっぽんつながる。こおりのあみとみずのあみは、うらおもてなんだ。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "b6nBScP3U7BOjOE1UpBJ",
+    "duration": 9.84,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "3a66eab531cc2d3e3161ee4c9249ac68aae50c0a1c4db0902cf40a395ace0cdb"
+  },
+  "14_01_penguin": {
+    "reading": "このかたちのばんなら、さゆうをつなぐこおりのみちと、じょうげをつなぐみずのみちは、かならずどちらかかたほうだけができる。ほら、このいっぽんをけすと、かちまけがいれかわる。",
+    "prompt": "[patiently] このかたちのばんなら、さゆうをつなぐこおりのみちと、じょうげをつなぐみずのみちは、かならずどちらかかたほうだけができる。ほら、このいっぽんをけすと、かちまけがいれかわる。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "tboeVQGxRxi2CJ6vde8I",
+    "duration": 12.24,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "ddce3641fb14b406d913c4bc0eec1e2d1a3c24567d8ec1804d0a54ac106e2f30"
+  },
+  "15_01_penguin": {
+    "reading": "はしがのこるかくりつが、ちょうどにぶんのいちなら、こおりとみずは、まったくおなじじょうけんだ。ばんをまわせば、たちばがいれかわる。だから、こおりがかつかくりつは、ちょうどにぶんのいち。",
+    "prompt": "[quiet confidence] はしがのこるかくりつが、ちょうどにぶんのいちなら、こおりとみずは、まったくおなじじょうけんだ。ばんをまわせば、たちばがいれかわる。だから、こおりがかつかくりつは、ちょうどにぶんのいち。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "HqLLE3DxTPUhK72poTG6",
+    "duration": 13.12,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "bb1dbedb2c85b803d6e92aded718a1008b81cc4b02d46e2269ad9e5666d24fc9"
+  },
+  "16_01_penguin": {
+    "reading": "ばんをおおきくするほど、にぶんのいちをはさんで、きゅうにきりかわる。むげんにひろいひょうげんでは、さかいめは、ちょうどにぶんのいちのいってんになる。これが、そうてんいだ。",
+    "prompt": "[thoughtfully] ばんをおおきくするほど、にぶんのいちをはさんで、きゅうにきりかわる。むげんにひろいひょうげんでは、さかいめは、ちょうどにぶんのいちのいってんになる。これが、そうてんいだ。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "s6fEF4OSo0C0xYWYCF2p",
+    "duration": 12.08,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "d9bf621cc0bf007d0e12afa1910eeba56c17bff51f336a15e3116c59b3017d46"
+  },
+  "17_01_penguin": {
+    "reading": "さかいめは、ちょうどにぶんのいち。はりすとけすてんというすうがくしゃがしょうめいした。にぶんのいちをこえていれば、こおりのみちはどこまでもつづく。にぶんのいちいかなら、あみはばらばらのこじまになる。",
+    "prompt": "[calmly] さかいめは、ちょうどにぶんのいち。はりすとけすてんというすうがくしゃがしょうめいした。にぶんのいちをこえていれば、こおりのみちはどこまでもつづく。にぶんのいちいかなら、あみはばらばらのこじまになる。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "Ymk3XLztvslZ5nqky3c9",
+    "duration": 14.96,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "4f871cbe490faf0d3f5df7e2b6945119d4c9a52d820d86dfd73b54ca44201f38"
+  },
+  "18_02_penguin": {
+    "reading": "にぶんのいちをきるまえに、わたりきるんだ！",
+    "prompt": "[firmly] にぶんのいちをきるまえに、わたりきるんだ！",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "XvTUpwGkekDqV9SvQKn1",
+    "duration": 2.88,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "ae48dec89c350a7f25e644068b132fc10701483f6b9f440bdeb0a7cee60e0afd"
+  },
+  "23_02_penguin": {
+    "reading": "……にぶんのいちを、きった。",
+    "prompt": "[quietly] ……にぶんのいちを、きった。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "zhgGoS1IZncbfXhS1XeM",
+    "duration": 2.56,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "a8e097d7709f1941467920932ecffa3dfdb4e79104d208ac2a871a9dbc45d924"
+  },
+  "31_01_penguin": {
+    "reading": "さかいめのちかくでは、たったいっぽんのはしが、つながるかどうかをぜんぶきめる。……ごろー、おまえがそのいっぽんだった。",
+    "prompt": "[with quiet gratitude] さかいめのちかくでは、たったいっぽんのはしが、つながるかどうかをぜんぶきめる。……ごろー、おまえがそのいっぽんだった。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "FscXPfpBj9qmpz7NNb82",
+    "duration": 8.8,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "6f5b5b89cf6230ebbdaa0727ae2be1a2548b6a5954996d6e424119a6ee360f35"
+  },
+  "34_01_penguin": {
+    "reading": "ひとつひとつが、はんぶんよりすこしだけたしかなら……つながりは、どこまでもつづく。",
+    "prompt": "[gently] ひとつひとつが、はんぶんよりすこしだけたしかなら……つながりは、どこまでもつづく。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "NK6yc819giVsRG6kbTt8",
+    "duration": 7.2,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "8f9f66de9f893cdbf8aad9542d253c689cf07b36ac8143702d246c5f7f8c2915"
+  },
+  "39_01_penguin": {
+    "reading": "……それ、かそく？",
+    "prompt": "[dryly] ……それ、かそく？",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "RFb32BjrEMB42813NY4N",
+    "duration": 2.4,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "365f397c91824d2b283e79bc24a6aa5263b361498f85df802fc5189ff7a99481"
+  },
+  "40_01_chorus_penguin": {
+    "reading": "えーーっ！",
+    "prompt": "[surprised] えーーっ！",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "EWtqVASRLh5rBmIqItwW",
+    "duration": 1.28,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "2ad9129d45ce8fd318e688da7140e84563153415501bb3fe81ae3302c193bf42"
+  },
+  "41_01_penguin": {
+    "reading": "……かそくだ。こたえるのに、ちょうどろくわかかったな。",
+    "prompt": "[warmly] ……かそくだ。こたえるのに、ちょうどろくわかかったな。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "tDXwwj6spRclemCuwY3w",
+    "duration": 4.24,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "c6c395eb9749c9bcf472d214f3003af4e22d2897a7e59a1e2b09a4bfdfc4be6d"
+  },
+  "43_01_penguin": {
+    "reading": "はんぶんよりすこしだけ、つながっていれば、せかいはどこまでもつながる。",
+    "prompt": "[gently] はんぶんよりすこしだけ、つながっていれば、せかいはどこまでもつながる。",
+    "flow_id": "hlp1s9POlriqlLBpkSxa",
+    "generation_id": "ljKxe7GVhwirBjqwn5Ae",
+    "duration": 5.52,
+    "voice": "Sarah",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v4",
+    "sha256": "067a631128001409ae52c6511efa6b4f9c58dbe28c01bd49baa608c0b82f2bf7"
+  }
+}

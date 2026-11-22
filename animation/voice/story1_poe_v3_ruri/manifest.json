@@ -1,0 +1,27 @@
+{
+  "model": "eleven_v3",
+  "provider": "Poe",
+  "voices": {
+    "blue_bird": "Hope"
+  },
+  "entries": {
+    "03_01_blue_bird": {
+      "file": "03_01_blue_bird.mp3",
+      "sha256": "8256b76e948c259ec9ea709869486e58b404e7720af529d5bed8cd18d46efec4",
+      "reading": "しんいりさんだ！ ようこそだよ！ このしまはね、てんきも、きのみのかずも……ぜーんぶ、さいころできまるんだよ！",
+      "prompt": "[bright and cheerful, with crisp pronunciation] しんいりさんだ！ ようこそだよ！ この島はね、天気も木の実の数も、ぜーんぶ、さいころで決まるんだよ！"
+    },
+    "13_01_blue_bird": {
+      "file": "13_01_blue_bird.mp3",
+      "sha256": "ce230e5b7a3d06d11fb5ad3e3d17d38e7b0623b5709a8b182c2df3e8547d9ab4",
+      "reading": "わたしはおそらにいるから、あとでわけてね！",
+      "prompt": "[brightly, in a clear high voice] わたしは、おそらにいるから……あとで、わけてね！"
+    },
+    "47_01_blue_bird": {
+      "file": "47_01_blue_bird.mp3",
+      "sha256": "81d99a64ddd3753e592fd14cd2189111ecf70388727ae1de7afb968d8b4fc5f5",
+      "reading": "みんなー！ そらからだと、ぱんけーきが、てんに、みえるよ！",
+      "prompt": "[calling out brightly, in a clear high voice] みんなー！ そらからだと、パンケーキが、てんにみえるよ！"
+    }
+  }
+}
