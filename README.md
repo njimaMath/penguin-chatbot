@@ -4,7 +4,7 @@ Chatbot: https://penguin-chatbot-5mee.onrender.com
 
 Official schedule: https://sites.google.com/view/tokyo-probability-seminar23
 
-The default OpenRouter model is `deepseek/deepseek-v4.1-flash-1017`, the October 17, 2026 snapshot of DeepSeek V4.1 Flash. Model details: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017
+The default OpenRouter model is `deepseek/deepseek-v4.1-flash-1214`, the December 14, 2026 snapshot of DeepSeek V4.1 Flash. Model details: https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214
 
 To run locally, install dependencies with `npm ci`, copy `.env.example` to `.env`, set `OPENROUTER_API_KEY`, then run `npm start`. Open http://localhost:3000. Keep the API key on the server.
 
@@ -18,13 +18,13 @@ Conversation memory stays in the current browser tab, including page reloads, us
 
 The model receives all accepted prior message text and source links. To bound request size and cost, a conversation can contain up to 1,000 prior messages, 250,000 total characters, and 16,000 characters per message. Oversized conversations produce a visible request to start a new chat rather than silently discarding earlier turns. Fresh official seminar information takes precedence over older answers in the conversation. Replies remain capped at 100 words.
 
-Math answers use general mathematical knowledge independently of seminar data. Recent advances, mathematical attribution, explicit reference searches, and public academic profiles of mathematicians or seminar participants enable OpenRouter web search with up to three results using Parallel Turbo. Practical seminar questions can search official venue, university, and transport pages when directions are requested, facts are missing, or a lookup is explicit. Current official seminar dates and rooms take precedence over other sources. Routine explanations and proofs skip search, and unrelated topics stay outside scope. Search is charged to the existing OpenRouter account; no additional API key is required. Current search details and pricing: https://openrouter.ai/docs/guides/features/plugins/web-search
+Math answers use general mathematical knowledge independently of seminar data. OpenRouter web search, with up to five results using Parallel Turbo, runs whenever current or citable sources would help: research progress, open problems, history and attribution, prizes, papers and textbooks, public academic profiles, and any request to look something up, even when the topic is not a recognized mathematical term. Practical seminar questions can search official venue, university, and transport pages when directions are requested, facts are missing, or a lookup is explicit. Current official seminar dates and rooms take precedence over other sources. Calculations, proofs, and standard definitions skip search. Private details are never searched, and recognized unrelated topics such as elections, weather, or sports stay outside scope. Search is charged to the existing OpenRouter account; no additional API key is required. Current search details and pricing: https://openrouter.ai/docs/guides/features/plugins/web-search
 
 Returned search citations appear as source links beneath the reply. A search with no valid source URLs produces a short verification failure instead of an unverified research answer. The policy asks for primary sources, correct dimensions and critical regimes, and no invented authors or results. Empty seminar metadata is omitted from mathematical prompts.
 
 The supported web plugin performs one search before inference; OpenRouter also offers server tools that allow model-directed searches. This app uses the plugin to bound the number of searches and ensure a requested lookup is performed. Formula output uses dollar delimiters and MathJax, loaded from jsDelivr when formula rendering is needed.
 
-On Render, set `OPENROUTER_API_KEY` in the service environment. Remove any old `OPENROUTER_MODEL` override or set it to `deepseek/deepseek-v4.1-flash-1017`, then deploy the updated code. Keep `NODE_ENV=production`; the fixed `PENGUIN_TEST_NOW` clock is honored only with `NODE_ENV=test`.
+On Render, set `OPENROUTER_API_KEY` in the service environment. Remove any old `OPENROUTER_MODEL` override or set it to `deepseek/deepseek-v4.1-flash-1214`, then deploy the updated code. Keep `NODE_ENV=production`; the fixed `PENGUIN_TEST_NOW` clock is honored only with `NODE_ENV=test`.
 
 For a fast-loading Google Sites embed, deploy the frontend as a separate Render Static Site. [render.yaml](render.yaml) defines the new `penguin-chatbot-ui` static service, publishing only `public/`. The existing backend at https://penguin-chatbot-5mee.onrender.com and its API key remain separately managed. Static hosting has no compute charge, subject to Render's bandwidth and build allowances. See [Render Static Sites](https://render.com/docs/static-sites) and the [Blueprint reference](https://render.com/docs/blueprint-spec).
 

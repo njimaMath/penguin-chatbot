@@ -1,7 +1,7 @@
 import { extractWebSources, webSearchPlugin } from "../chat/web-search.js";
 import { sanitizeConversationHistory } from "../chat/conversation-history.js";
 
-export const DEFAULT_MODEL = "deepseek/deepseek-v4.1-flash-1017";
+export const DEFAULT_MODEL = "deepseek/deepseek-v4.1-flash-1214";
 export const REASONING_EFFORT = "medium";
 export const MAX_COMPLETION_TOKENS = 2000;
 

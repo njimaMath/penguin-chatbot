@@ -159,6 +159,7 @@ test("chat routes select current seminars and send localized math or seminar con
         "Who is Raphaël Lefevere?", "What is Raphaël Lefevere's research?",
         "数学者の山田氏の所属を調べて", "会場への行き方を調べて",
         "Search the seminar history", "Search registration information for the seminar",
+        "Who is Hairer?", "Search for papers on rough paths",
       ]) {
         const before = requests.length;
         const data = await ask(message);
@@ -245,7 +246,7 @@ test("chat routes select current seminars and send localized math or seminar con
         assert.equal(request.plugins[0].id, "web");
         assert.equal(request.plugins[0].engine, "parallel");
         assert.equal(request.plugins[0].mode, "turbo");
-        assert.equal(request.plugins[0].max_results, 3);
+        assert.equal(request.plugins[0].max_results, 5);
         assert.equal(request.max_tokens, 2000);
         assert.deepEqual(request.reasoning, { effort: "medium", exclude: true });
         assert.equal(data.language, "en");

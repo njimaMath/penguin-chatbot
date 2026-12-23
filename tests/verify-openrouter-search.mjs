@@ -25,7 +25,7 @@ test("research requests enable the bounded web plugin and return verified citati
       assert.equal(plugin.id, "web");
       assert.equal(plugin.engine, "parallel");
       assert.equal(plugin.mode, "turbo");
-      assert.equal(plugin.max_results, 3);
+      assert.equal(plugin.max_results, 5);
       assert.equal(typeof plugin.search_prompt, "string");
       assert.ok(plugin.search_prompt.trim());
       return success("  Verified answer with sources.\n", [

@@ -15,7 +15,7 @@ const failure = (status, message = "Provider rejected the request") => ({
 });
 
 test("model defaults to the verified snapshot and accepts a trimmed override", () => {
-  assert.equal(DEFAULT_MODEL, "deepseek/deepseek-v4.1-flash-1017");
+  assert.equal(DEFAULT_MODEL, "deepseek/deepseek-v4.1-flash-1214");
   for (const config of [{}, { OPENROUTER_MODEL: "" }, { OPENROUTER_MODEL: "  " }]) {
     assert.equal(getOpenRouterModel(config), DEFAULT_MODEL);
   }

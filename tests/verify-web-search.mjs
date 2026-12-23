@@ -107,6 +107,32 @@ test("people and seminar context never authorize unrelated profiles or private i
   assert.equal(shouldSearchWeb("Prove the quadratic formula", { peopleContext: true }), false);
 });
 
+test("lookups, literature, surnames and research status search beyond a fixed list of math words", () => {
+  for (const question of [
+    "Search for papers on rough paths", "Search SLE", "Who is Hairer?", "What is Hairer's research?",
+    "What are the open problems in percolation?", "Has the Riemann hypothesis been proved?",
+    "Who won the Fields Medal in 2026?", "Recommend a textbook on ergodic theory",
+    "When was the KPZ equation introduced?", "Search for news about the Riemann hypothesis",
+    // "Singer" is a mathematician here, not an unrelated celebrity topic.
+    "Who proved the Atiyah-Singer index theorem?",
+    "ラフパスの論文を探して", "パーコレーションの未解決問題は？", "リーマン予想は証明されましたか", "SLEについて調べて",
+  ]) assert.equal(shouldSearchWeb(question), true, question);
+  assert.equal(shouldSearchWeb("What are the open problems on KPZ from that talk?", { seminarContext: true }), true);
+});
+
+test("wider search still skips exercises, small talk, declined subjects and saved seminar records", () => {
+  for (const question of [
+    "Who are you?", "hello", "Explain binary search", "Explain large deviations", "What is an open set?",
+    "Does a random walk return to the origin?", "Find a matrix whose entries sum to 1", "Compute 2024 mod 7",
+    "級数の収束を調べて", "関数の連続性を調べて", "エルゴード定理を証明して",
+    "Search the weather in Tokyo", "Search the latest news", "東京の天気を調べて", "Who is the singer Jane Doe?",
+    "Find Hairer's home address",
+  ]) assert.equal(shouldSearchWeb(question), false, question);
+  for (const question of ["Search the next talk", "Search for talks about polymers", "次の講演を検索して"]) {
+    assert.equal(shouldSearchWeb(question, { seminarContext: true, seminarFactsMissing: true }), false, question);
+  }
+});
+
 const citation = (url, title, content) => ({
   type: "url_citation",
   url_citation: { url, title, content },

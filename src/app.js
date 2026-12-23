@@ -17,7 +17,7 @@ import { createScheduleStore } from "./seminars/store.js";
 import { isNextSeminarQuestion } from "./seminars/intent.js";
 import { buildChatSystemPrompt } from "./chat/policy.js";
 import { detectReplyLanguage, getTokyoNowParts, buildCurrentDateTimeReply, buildNextSeminarReply } from "./chat/reply-language.js";
-import { shouldSearchWeb } from "./chat/web-search.js";
+import { shouldSearchWeb, MAX_WEB_RESULTS } from "./chat/web-search.js";
 import { limitReplyWords, MAX_REPLY_WORDS } from "./chat/reply-limit.js";
 import { sanitizeConversationHistory, buildConversationRoutingContext, MAX_HISTORY_MESSAGE_CHARACTERS } from "./chat/conversation-history.js";
 
@@ -218,7 +218,7 @@ app.get("/health", (req, res) => {
     model: getOpenRouterModel(),
     reasoningEffort: REASONING_EFFORT,
     maxReplyWords: MAX_REPLY_WORDS,
-    webSearch: { engine: "parallel", mode: "turbo", maxResults: 3 },
+    webSearch: { engine: "parallel", mode: "turbo", maxResults: MAX_WEB_RESULTS },
     seminarCount: seminars.length,
     abstractCount: searchIndex.corpus.length,
     dataAsOf: meta.dataAsOf,
