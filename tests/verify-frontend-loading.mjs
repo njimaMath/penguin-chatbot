@@ -215,6 +215,73 @@ test("failed warmup and same-origin hosting leave the chat controls independent"
   }
 });
 
+test("a question sent while the backend wakes gets a longer deadline and a waking message", { timeout: 1000 }, async () => {
+  let wake;
+  let answer;
+  const page = browser({ fetchImpl: (url) => new Promise((resolve) => {
+    if (url.endsWith("/health")) wake = () => resolve({ ok: true });
+    else answer = (response) => resolve(response);
+  }) });
+  const delays = () => [...page.timers.values()].map((timer) => timer.delay);
+  const chat = page.elements.get("chat");
+  const reply = { ok: true, status: 200, json: async () => ({ reply: "A short answer.", language: "en" }) };
+  page.frame(); page.frame(); await flush();
+
+  // A proxy error is not evidence that the backend is awake.
+  for (const response of [{ ok: false, status: 502, json: async () => ({}) }, reply]) {
+    page.elements.get("user-input").value = "What is a martingale?";
+    const sending = page.context.handleSend();
+    await flush();
+    assert.ok(delays().includes(135000));
+    page.fireTimers((delay) => delay === 3000);
+    assert.match(chat.textContent, /just waking up/u);
+    answer(response);
+    await sending;
+    assert.doesNotMatch(chat.textContent, /just waking up/u);
+    assert.ok(!delays().includes(135000));
+  }
+  wake();
+  await flush();
+
+  page.elements.get("user-input").value = "確率とは？";
+  const awake = page.context.handleSend();
+  await flush();
+  assert.ok(delays().includes(60000));
+  page.fireTimers((delay) => delay === 3000);
+  assert.match(chat.textContent, /もう少し待っててね/u);
+  answer(reply);
+  await awake;
+
+  // An open tab outlives the backend's 15-minute idle limit.
+  const later = Date.now() + 15 * 60 * 1000;
+  page.context.Date = class extends Date { static now() { return later; } };
+  page.elements.get("user-input").value = "期待値とは？";
+  const idle = page.context.handleSend();
+  await flush();
+  assert.ok(delays().includes(135000));
+  page.fireTimers((delay) => delay === 3000);
+  assert.match(chat.textContent, /今起きたところなの/u);
+  answer(reply);
+  await idle;
+});
+
+test("a completed warmup or a same-origin backend keeps the normal reply deadline", { timeout: 1000 }, async () => {
+  for (const options of [{}, { url: "http://localhost:3000/" }]) {
+    let answer;
+    const page = browser({ ...options, fetchImpl: (url) => url.endsWith("/health")
+      ? Promise.resolve({ ok: true })
+      : new Promise((resolve) => { answer = resolve; }) });
+    page.frame(); page.frame(); await flush();
+    page.elements.get("user-input").value = "What is a martingale?";
+    const sending = page.context.handleSend();
+    await flush();
+    const delays = [...page.timers.values()].map((timer) => timer.delay);
+    assert.ok(delays.includes(60000) && !delays.includes(135000));
+    answer({ ok: true, json: async () => ({ reply: "A short answer.", language: "en" }) });
+    await sending;
+  }
+});
+
 test("math loads once, waits for startup, and typesets only the new messages", async () => {
   const page = browser();
   const first = page.context.appendMessage("bot", "The result is $x+y$.");

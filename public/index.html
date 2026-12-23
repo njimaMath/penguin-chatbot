@@ -139,6 +139,7 @@ const CONVERSATION_KEY = "penguin-chatbot:conversation:v1";
 let isSending = false;
 let mathJaxPromise = null;
 let warmupScheduled = false;
+let backendSeenAt = 0;
 let conversation = loadConversation();
 
 function storedTurn(turn){
@@ -214,14 +215,24 @@ function apiUrl(path){
     return `${getApiBase()}/${path.replace(/^\/+/, "")}`;
 }
 
+function isRemoteBackend(){
+    return new URL(apiUrl("/health"), window.location.origin).origin !== window.location.origin;
+}
+
+// Render stops a free backend after 15 idle minutes and needs about a minute to restart it.
+function backendMayBeAsleep(){
+    return isRemoteBackend() && Date.now() - backendSeenAt > 14 * 60 * 1000;
+}
+
 function scheduleBackendWarmup(){
     if(warmupScheduled) return;
     warmupScheduled = true;
-    if(new URL(apiUrl("/health"), window.location.origin).origin === window.location.origin) return;
+    if(!isRemoteBackend()) return;
     const wake = ()=>{
         const controller = new AbortController();
         const timer = setTimeout(()=>controller.abort(), 75000);
         fetch(apiUrl("/health"), { method: "GET", signal: controller.signal, cache: "no-store", credentials: "omit" })
+            .then(res=>{ if(res.ok) backendSeenAt = Date.now(); })
             .catch(()=>{})
             .finally(()=>clearTimeout(timer));
     };
@@ -346,7 +357,8 @@ function appendMessage(role, text, abstracts, sources, checkedAt, language = "ja
 
 async function askChatGPT(message, history = conversationHistory()){
     const controller = new AbortController();
-    const timer = setTimeout(()=>controller.abort(), 60000);  // フォールバック無し方針=60s
+    // フォールバック無し方針=60s。バックエンドが起動中かもしれない時は起動待ちの75sを足す
+    const timer = setTimeout(()=>controller.abort(), backendMayBeAsleep() ? 135000 : 60000);
     try{
         const res = await fetch(apiUrl("/chat"),{
             method:"POST",
@@ -354,6 +366,7 @@ async function askChatGPT(message, history = conversationHistory()){
             body:JSON.stringify({message, history}),
             signal: controller.signal,
         });
+        if(res.ok) backendSeenAt = Date.now();
         if(!res.ok){
             const data = await res.json().catch(()=>({}));
             const err = new Error(data.error || `HTTP ${res.status}`);
@@ -380,7 +393,11 @@ async function handleSend(){
     mouth.classList.add('mouth-moving');          // 応答が返るまで口パク継続(固定3秒タイマー廃止)
 
     const typing = appendMessage("bot", language === "en" ? "Thinking…" : "考え中…");
-    const slowTimer = setTimeout(()=>{ typing.textContent = language === "en" ? "Still working on your question…" : "もう少し待っててね…"; }, 3000);
+    const slowTimer = setTimeout(()=>{
+        typing.textContent = backendMayBeAsleep()
+            ? (language === "en" ? "I'm just waking up. My first answer can take about a minute…" : "今起きたところなの。最初のお返事は1分くらいかかるかも…")
+            : (language === "en" ? "Still working on your question…" : "もう少し待っててね…");
+    }, 3000);
 
     try{
         const data = await askChatGPT(message, history);
