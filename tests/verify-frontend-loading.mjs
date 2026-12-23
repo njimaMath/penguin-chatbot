@@ -19,7 +19,7 @@ function sessionStorage(initial = {}) {
   };
 }
 
-function browser({ url = "https://embed.example.org/seminar", override, fetchImpl, storage = sessionStorage() } = {}) {
+function browser({ url = "https://embed.example.org/seminar", override, fetchImpl, storage = sessionStorage(), awake = true } = {}) {
   const elements = new Map();
   const createdScripts = [];
   const requests = [];
@@ -111,6 +111,7 @@ function browser({ url = "https://embed.example.org/seminar", override, fetchImp
   sandbox.window = sandbox;
   const context = vm.createContext(sandbox);
   vm.runInContext(inlineScripts, context, { filename: "public/index.html", timeout: 1000 });
+  if (awake) vm.runInContext("backendSeenAt = Date.now()", context);
 
   return {
     context, document, elements, createdScripts, requests, timers, storage,
@@ -161,124 +162,117 @@ test("API routing supports embedded production, local development and explicit o
   }
 });
 
-test("a delayed health warmup runs after two frames and never blocks sending", { timeout: 1000 }, async () => {
-  let healthAborted = false;
-  const page = browser({ fetchImpl: (url, options) => {
-    if (url.endsWith("/health")) {
-      return new Promise((_resolve, reject) => options.signal.addEventListener("abort", () => {
-        healthAborted = true;
-        reject(new DOMException("Timed out", "AbortError"));
-      }, { once: true }));
-    }
-    return Promise.resolve({ ok: true, json: async () => ({ reply: "The next seminar is on Monday.", language: "en" }) });
-  } });
+test("a question asked while the backend wakes waits for the one health request, then is sent once", { timeout: 1000 }, async () => {
+  let wake;
+  const page = browser({ awake: false, fetchImpl: (url) => url.endsWith("/health")
+    ? new Promise((resolve) => { wake = () => resolve({ ok: true }); })
+    : Promise.resolve({ ok: true, json: async () => ({ reply: "The next seminar is on Monday.", language: "en" }) }) });
+  const chat = page.elements.get("chat");
   page.frame();
   await flush();
   assert.equal(page.requests.length, 0);
   page.frame();
   await flush();
-  assert.equal(page.requests.length, 1);
-  assert.equal(page.requests[0].url, `${API_BASE}/health`);
+  assert.deepEqual(page.requests.map((request) => request.url), [`${API_BASE}/health`]);
   assert.notEqual(page.requests[0].options.method, "POST");
-  assert.ok([...page.timers.values()].some((timer) => timer.delay === 75000));
   assert.equal(page.elements.get("send-btn").disabled, false);
+
   page.elements.get("user-input").value = "What is the next talk?";
-  await page.context.handleSend();
-  assert.equal(page.requests.filter((request) => request.url.endsWith("/chat")).length, 1);
-  assert.equal(page.requests[1].url, `${API_BASE}/chat`);
-  assert.equal(page.requests[1].options.method, "POST");
-  assert.equal(page.elements.get("send-btn").disabled, false);
-  assert.ok(page.elements.get("chat").textContent.includes("The next seminar is on Monday."));
-  page.fireTimers((delay) => delay === 75000);
+  const sending = page.context.handleSend();
   await flush();
-  assert.equal(healthAborted, true);
-  assert.equal(page.requests.filter((request) => request.url.endsWith("/health")).length, 1);
-});
-
-test("failed warmup and same-origin hosting leave the chat controls independent", { timeout: 1000 }, async () => {
-  const page = browser({ fetchImpl: async (url) => {
-    if (url.endsWith("/health")) throw new TypeError("Backend asleep");
-    return { ok: true, json: async () => ({ reply: "2", language: "en" }) };
-  } });
-  page.frame(); page.frame(); await flush();
   assert.equal(page.requests.length, 1);
-  assert.equal(page.elements.get("send-btn").disabled, false);
-  page.elements.get("user-input").value = "1+1?";
-  await page.context.handleSend();
-  assert.equal(page.elements.get("send-btn").disabled, false);
-  assert.ok(page.elements.get("chat").textContent.includes("2"));
+  assert.ok(chat.textContent.includes("What is the next talk?"));
+  page.fireTimers((delay) => delay === 3000);
+  assert.match(chat.textContent, /just waking up/u);
 
-  for (const options of [{ url: "http://localhost:3000/" }, { override: "" }, { override: "https://embed.example.org/" }]) {
-    const local = browser(options);
-    local.frame(); local.frame(); await flush();
-    assert.equal(local.requests.length, 0);
+  wake();
+  await sending;
+  assert.deepEqual(page.requests.map((request) => request.url), [`${API_BASE}/health`, `${API_BASE}/chat`]);
+  assert.equal(page.requests[1].options.method, "POST");
+  assert.ok(chat.textContent.includes("The next seminar is on Monday."));
+  assert.doesNotMatch(chat.textContent, /just waking up/u);
+  assert.equal(page.elements.get("send-btn").disabled, false);
+});
+
+test("a rejected or timed-out wake-up request is repeated after a pause", { timeout: 1000 }, async () => {
+  const attempts = [
+    () => Promise.reject(new TypeError("Failed to fetch")),
+    () => Promise.resolve({ ok: false, status: 502 }),
+    (options) => new Promise((_resolve, reject) => options.signal.addEventListener("abort", () => reject(new DOMException("Timed out", "AbortError")), { once: true })),
+    () => Promise.resolve({ ok: true }),
+  ];
+  const page = browser({ awake: false, fetchImpl: (url, options) => url.endsWith("/health")
+    ? attempts.shift()(options)
+    : Promise.resolve({ ok: true, json: async () => ({ reply: "2", language: "en" }) }) });
+  page.elements.get("user-input").value = "1+1?";
+  const sending = page.context.handleSend();
+  for (let sent = 1; sent <= 3; sent += 1) {
+    await flush();
+    assert.equal(page.requests.length, sent);
+    page.fireTimers((delay) => delay === 75000);
+    await flush();
+    assert.equal(page.requests.length, sent, "no request during the pause");
+    page.fireTimers((delay) => delay === 30000);
+  }
+  await sending;
+  assert.deepEqual(page.requests.map((request) => request.url.split("/").at(-1)), ["health", "health", "health", "health", "chat"]);
+  assert.match(page.elements.get("chat").textContent, /2$/u);
+});
+
+test("a backend that does not wake gives a direct link and keeps the question for a retry", { timeout: 1000 }, async () => {
+  for (const [question, notice] of [["What is a martingale?", /trouble waking up/u], ["確率とは？", /まだ起きられない/u]]) {
+    let asleep = true;
+    const page = browser({ awake: false, fetchImpl: async (url) => {
+      if (asleep) throw new TypeError("Failed to fetch");
+      return { ok: true, json: async () => ({ reply: "A short answer.", language: "en" }) };
+    } });
+    let now = Date.now();
+    page.context.Date = class extends Date { static now() { return now; } };
+    const chat = page.elements.get("chat");
+    page.elements.get("user-input").value = question;
+    const sending = page.context.handleSend();
+    for (let pause = 0; pause < 5; pause += 1) {
+      await flush();
+      now += 30000;
+      page.fireTimers((delay) => delay === 30000);
+    }
+    await sending;
+    assert.ok(page.requests.every((request) => request.url.endsWith("/health")));
+    assert.match(chat.textContent, notice);
+    assert.deepEqual(descendants(chat).filter((element) => element.tagName === "A").map((link) => link.href), [`${API_BASE}/`]);
+    assert.equal(page.elements.get("send-btn").disabled, false);
+
+    asleep = false;
+    page.elements.get("user-input").value = question;
+    await page.context.handleSend();
+    assert.ok(chat.textContent.includes("A short answer."));
+    assert.deepEqual(JSON.parse(page.storage.getItem(CONVERSATION_KEY)).map((message) => message.role), ["user", "assistant"]);
   }
 });
 
-test("a question sent while the backend wakes gets a longer deadline and a waking message", { timeout: 1000 }, async () => {
-  let wake;
-  let answer;
-  const page = browser({ fetchImpl: (url) => new Promise((resolve) => {
-    if (url.endsWith("/health")) wake = () => resolve({ ok: true });
-    else answer = (response) => resolve(response);
-  }) });
-  const delays = () => [...page.timers.values()].map((timer) => timer.delay);
-  const chat = page.elements.get("chat");
-  const reply = { ok: true, status: 200, json: async () => ({ reply: "A short answer.", language: "en" }) };
+test("an awake backend gets the question immediately, and an idle tab checks it again after 14 minutes", { timeout: 1000 }, async () => {
+  const page = browser({ awake: false });
   page.frame(); page.frame(); await flush();
-
-  // A proxy error is not evidence that the backend is awake.
-  for (const response of [{ ok: false, status: 502, json: async () => ({}) }, reply]) {
-    page.elements.get("user-input").value = "What is a martingale?";
-    const sending = page.context.handleSend();
-    await flush();
-    assert.ok(delays().includes(135000));
-    page.fireTimers((delay) => delay === 3000);
-    assert.match(chat.textContent, /just waking up/u);
-    answer(response);
-    await sending;
-    assert.doesNotMatch(chat.textContent, /just waking up/u);
-    assert.ok(!delays().includes(135000));
-  }
-  wake();
-  await flush();
-
-  page.elements.get("user-input").value = "確率とは？";
-  const awake = page.context.handleSend();
-  await flush();
-  assert.ok(delays().includes(60000));
-  page.fireTimers((delay) => delay === 3000);
-  assert.match(chat.textContent, /もう少し待っててね/u);
-  answer(reply);
-  await awake;
-
-  // An open tab outlives the backend's 15-minute idle limit.
+  const ask = async (question) => { page.elements.get("user-input").value = question; await page.context.handleSend(); };
+  const paths = () => page.requests.map((request) => request.url.split("/").at(-1));
+  await ask("What is a martingale?");
+  await ask("What is expectation?");
+  assert.deepEqual(paths(), ["health", "chat", "chat"]);
   const later = Date.now() + 15 * 60 * 1000;
   page.context.Date = class extends Date { static now() { return later; } };
-  page.elements.get("user-input").value = "期待値とは？";
-  const idle = page.context.handleSend();
-  await flush();
-  assert.ok(delays().includes(135000));
-  page.fireTimers((delay) => delay === 3000);
-  assert.match(chat.textContent, /今起きたところなの/u);
-  answer(reply);
-  await idle;
+  await ask("What is variance?");
+  assert.deepEqual(paths(), ["health", "chat", "chat", "health", "chat"]);
 });
 
-test("a completed warmup or a same-origin backend keeps the normal reply deadline", { timeout: 1000 }, async () => {
-  for (const options of [{}, { url: "http://localhost:3000/" }]) {
-    let answer;
-    const page = browser({ ...options, fetchImpl: (url) => url.endsWith("/health")
-      ? Promise.resolve({ ok: true })
-      : new Promise((resolve) => { answer = resolve; }) });
+test("same-origin hosting never sends a wake-up request", { timeout: 1000 }, async () => {
+  for (const options of [{ url: "http://localhost:3000/" }, { override: "" }, { override: "https://embed.example.org/" }]) {
+    const page = browser({ ...options, awake: false });
     page.frame(); page.frame(); await flush();
-    page.elements.get("user-input").value = "What is a martingale?";
-    const sending = page.context.handleSend();
-    await flush();
-    const delays = [...page.timers.values()].map((timer) => timer.delay);
-    assert.ok(delays.includes(60000) && !delays.includes(135000));
-    answer({ ok: true, json: async () => ({ reply: "A short answer.", language: "en" }) });
-    await sending;
+    assert.equal(page.requests.length, 0);
+    page.elements.get("user-input").value = "1+1?";
+    await page.context.handleSend();
+    assert.equal(page.requests.length, 1);
+    assert.ok(page.requests[0].url.endsWith("/chat"));
   }
 });
 

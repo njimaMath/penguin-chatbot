@@ -75,16 +75,17 @@ function parseQueryDate(query) {
   return null;
 }
 
-function speakerCandidates(speaker) {
-  const noSpace = speaker.replace(/\s+/g, "");
-  const parts = speaker.split(/\s+/).filter((p) => p.length >= 2);
-  return [noSpace, ...parts].map((x) => x.toLowerCase()).filter(Boolean);
-}
-
+// Latin names must match whole words: "the" is not Jimmy He, and "month" is not Mo Dick Wong.
 function speakerMatches(query, speaker) {
-  if (!speaker) return false;
-  const q = query.toLowerCase().replace(/\s+/g, "");
-  return speakerCandidates(speaker).some((c) => q.includes(c.replace(/\s+/g, "")));
+  const name = String(speaker ?? "").replace(/[（(].*$/u, "").replace(/氏\s*$/u, "").trim();
+  if (!name) return false;
+  const compact = query.replace(/\s+/gu, "");
+  return [name.replace(/\s+/gu, ""), ...name.split(/\s+/u)].some((part) => {
+    if (part.length < 2 || part === "He") return false;
+    if (!/\p{Script=Latin}/u.test(part)) return compact.includes(part);
+    const escaped = part.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+    return new RegExp(`(?<!\\p{Script=Latin})${escaped}(?!\\p{Script=Latin})`, part.length <= 3 ? "u" : "iu").test(query);
+  });
 }
 
 // --- #5 特定講演の要旨を1件だけ返す(日付>タイトル>講師の優先) ---

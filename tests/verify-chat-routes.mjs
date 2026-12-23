@@ -255,6 +255,21 @@ test("chat routes select current seminars and send localized math or seminar con
       assert.doesNotMatch(requests.at(-1).messages[0].content, /要約:/u);
     });
 
+    await t.test("schedule questions send only the talks from the period asked about", async () => {
+      await ask("Who has talked about random matrices?");
+      const fullMemo = sourceFacts(requests.at(-1).messages[0].content).memo;
+      for (const message of ["先月のスケジュールの内容は？", "What were the seminars last month about?"]) {
+        await ask(message);
+        const facts = sourceFacts(requests.at(-1).messages[0].content);
+        assert.match(facts.memo, /【質問の期間】2026年10月1日〜2026年10月31日/u, message);
+        assert.match(facts.memo, /2026年10月19日[\s\S]*2026年10月5日/u, message);
+        assert.doesNotMatch(facts.memo, /2026年9月|2025年/u, message);
+        assert.match(facts.memo, /2026年12月7日/u, message);
+        assert.ok(facts.memo.length < fullMemo.length / 5, message);
+        assert.equal(facts.abstractsText, undefined, "unrelated abstracts are not attached");
+      }
+    });
+
     await t.test("recent KPZ research and attribution use one low-cost search with safe paper sources", async () => {
       for (const message of ["what is the recent advance of 2D critical kpz", "who constructed critical kpz process"]) {
         const before = requests.length;

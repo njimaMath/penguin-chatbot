@@ -15,6 +15,7 @@ import { buildIndex, retrieveAbstracts, needsAbstractRetrieval } from "./seminar
 import { callOpenRouterWithSources, getOpenRouterModel, REASONING_EFFORT } from "./services/openrouter.js";
 import { createScheduleStore } from "./seminars/store.js";
 import { describeTalk, loadTalkNotes } from "./seminars/talk-notes.js";
+import { selectTalks } from "./seminars/talk-lookup.js";
 import { isNextSeminarQuestion } from "./seminars/intent.js";
 import { buildChatSystemPrompt } from "./chat/policy.js";
 import { detectReplyLanguage, getTokyoNowParts, buildCurrentDateTimeReply, buildNextSeminarReply } from "./chat/reply-language.js";
@@ -163,10 +164,12 @@ app.post("/chat", async (req, res) => {
   // 3) それ以外 → コンパクトメモ + (必要時)要旨 を渡して LLM
   try {
     let memo = "";
+    let selection = null;
     if (useSeminarContext) {
       const notes = loadTalkNotes();
+      selection = selectTalks(routingMessage, seminars, now);
       memo = buildCompactMemo(seminars, now, {
-        ...freshnessMeta(now), describeTalk: (seminar, talk) => describeTalk(notes, seminar, talk, language),
+        ...freshnessMeta(now), selection, describeTalk: (seminar, talk) => describeTalk(notes, seminar, talk, language),
       });
     }
 
@@ -174,7 +177,8 @@ app.post("/chat", async (req, res) => {
     let abstractsText = "";
     if (useSeminarContext && needsAbstractRetrieval(userMessage)) {
       const { items, confidence, kind } = retrieveAbstracts(routingMessage, searchIndex, { nextSeminar: getNextSeminar(seminars, now) });
-      if (items.length) {
+      // Without a topic there is nothing to search for, so similar abstracts would be noise.
+      if (items.length && (kind === "lookup" || selection.topic)) {
         abstractsText = items
           .map((it) => `・${it.dateLabel} ${it.speaker}「${it.title}」\n${it.abstractMissing ? "（要旨は未掲載）" : it.abstract}`)
           .join("\n\n");

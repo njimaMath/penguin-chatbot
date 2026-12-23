@@ -294,7 +294,8 @@ function memoLine(s, describeTalk) {
   return `- ${s.dateLabel} ${t.timeText || DEFAULT_TIME_RANGE} 講師:${t.speaker || "未掲載"} 会場:${venue} ｜タイトル:${t.title || "未掲載"}${summary(t)}`;
 }
 
-// LLM に渡す構造化メモ(full-rich)。要旨は含めない。
+// LLM に渡す構造化メモ。要旨は含めない。
+// meta.selection(talk-lookup.js)があれば、過去の講演は質問に関係する分だけを載せる。
 export function buildCompactMemo(seminars, now = new Date(), meta = {}) {
   const nowText = fmtTokyo(now);
   const t = now.getTime();
@@ -303,6 +304,8 @@ export function buildCompactMemo(seminars, now = new Date(), meta = {}) {
     .sort((a, b) => b.startTimestamp - a.startTimestamp); // 新しい順
   const next = future[0] ?? null;
   const asOf = meta.dataAsOf || "不明";
+  const { selection } = meta;
+  const talkCount = (list) => list.reduce((total, s) => total + s.talks.length, 0);
 
   const lines = [];
   lines.push(`【現在日時】${nowText} JST`);
@@ -316,13 +319,17 @@ export function buildCompactMemo(seminars, now = new Date(), meta = {}) {
     lines.push("【次回セミナー】現在のデータに今後の開催予定はありません。過去の回を次回として案内せず、最新情報は公式サイトをご確認ください。");
   }
 
+  lines.push(`【登録件数】今後${talkCount(future)}講演、過去${talkCount(past)}講演`);
+  if (selection?.periodNote) lines.push(`【質問の期間】${selection.periodNote}`);
+
   lines.push("【今後の予定】");
   if (future.length) future.forEach((s) => lines.push(memoLine(s, meta.describeTalk)));
   else lines.push("（現在、確定済みの今後の予定はありません）");
   if (seminars._tbdCount) lines.push(`（日程調整中の枠: ${seminars._tbdCount}件）`);
 
-  lines.push("【過去のセミナー一覧（新しい順）】");
-  past.forEach((s) => lines.push(memoLine(s, meta.describeTalk)));
+  lines.push(`【過去のセミナー一覧（新しい順${selection ? `。${selection.note}` : ""}）】`);
+  const describePast = !selection || selection.describePast ? meta.describeTalk : undefined;
+  (selection?.past ?? past).forEach((s) => lines.push(memoLine(s, describePast)));
 
   return lines.join("\n");
 }

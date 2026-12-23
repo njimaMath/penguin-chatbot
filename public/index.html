@@ -139,6 +139,7 @@ let isSending = false;
 let mathJaxPromise = null;
 let warmupScheduled = false;
 let backendSeenAt = 0;
+let wakePromise = null;
 let conversation = loadConversation();
 
 function storedTurn(turn){
@@ -224,20 +225,40 @@ function backendMayBeAsleep(){
     return isRemoteBackend() && Date.now() - backendSeenAt > 14 * 60 * 1000;
 }
 
+async function backendAnswers(){
+    const controller = new AbortController();
+    const timer = setTimeout(()=>controller.abort(), 75000);
+    try{
+        const res = await fetch(apiUrl("/health"), { method: "GET", signal: controller.signal, cache: "no-store", credentials: "omit" });
+        if(res.ok) backendSeenAt = Date.now();
+        return res.ok;
+    }catch(_){
+        return false;
+    }finally{
+        clearTimeout(timer);
+    }
+}
+
+// While a free backend starts, Render rejects extra requests before they reach it (HTTP 429 without
+// CORS headers). So only one request at a time wakes it, and a rejected one pauses before the next.
+function wakeBackend(){
+    wakePromise ||= (async ()=>{
+        const deadline = Date.now() + 150000;
+        while(!(await backendAnswers())){
+            if(Date.now() + 30000 > deadline) return false;
+            await new Promise(resolve=>setTimeout(resolve, 30000));
+        }
+        return true;
+    })().finally(()=>{ wakePromise = null; });
+    return wakePromise;
+}
+
 function scheduleBackendWarmup(){
     if(warmupScheduled) return;
     warmupScheduled = true;
     if(!isRemoteBackend()) return;
-    const wake = ()=>{
-        const controller = new AbortController();
-        const timer = setTimeout(()=>controller.abort(), 75000);
-        fetch(apiUrl("/health"), { method: "GET", signal: controller.signal, cache: "no-store", credentials: "omit" })
-            .then(res=>{ if(res.ok) backendSeenAt = Date.now(); })
-            .catch(()=>{})
-            .finally(()=>clearTimeout(timer));
-    };
     // Allow the widget to paint before waking the independent API service.
-    requestAnimationFrame(()=>requestAnimationFrame(wake));
+    requestAnimationFrame(()=>requestAnimationFrame(wakeBackend));
 }
 
 function replyLanguage(message){
@@ -332,9 +353,14 @@ function appendMessage(role, text, abstracts, language = "ja"){
 }
 
 async function askChatGPT(message, history = conversationHistory()){
+    // 起動中のバックエンドに質問を送っても拒否されるので、起きてから1回だけ送る
+    if(backendMayBeAsleep() && !(await wakeBackend())){
+        const err = new Error("The backend did not wake up");
+        err.name = "BackendAsleepError";
+        throw err;
+    }
     const controller = new AbortController();
-    // フォールバック無し方針=60s。バックエンドが起動中かもしれない時は起動待ちの75sを足す
-    const timer = setTimeout(()=>controller.abort(), backendMayBeAsleep() ? 135000 : 60000);
+    const timer = setTimeout(()=>controller.abort(), 60000);   // フォールバック無し方針=60s
     try{
         const res = await fetch(apiUrl("/chat"),{
             method:"POST",
@@ -383,7 +409,11 @@ async function handleSend(){
     }catch(e){
         clearTimeout(slowTimer);
         typing.remove();
-        const msg = e.userReply || (language === "en"
+        const msg = e.userReply || (e.name === "BackendAsleepError"
+            ? (language === "en"
+                ? `I'm having trouble waking up. Please try again in a minute, or open ${apiUrl("/")} directly.`
+                : `ごめんね、まだ起きられないみたい。1分ほどしてからもう一度試すか、 ${apiUrl("/")} を直接開いてみてね。`)
+            : language === "en"
             ? (e.name === "AbortError" ? "The reply took too long. Please try again." : "I couldn't send your question. Please try again shortly.")
             : (e.name === "AbortError")
             ? "ごめんね、お返事に時間がかかりすぎちゃったみたい。もう一度試してね。"

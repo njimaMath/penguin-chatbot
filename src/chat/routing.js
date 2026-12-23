@@ -1,4 +1,5 @@
 import { isNextSeminarQuestion } from "../seminars/intent.js";
+import { isDatedTalkQuestion } from "../seminars/talk-lookup.js";
 
 function requestText(message) {
   const text = String(message ?? "").normalize("NFKC");
@@ -45,10 +46,11 @@ export function needsSeminarContext(message, index) {
   const seminarWebsite = !hasNamedProfileRequest(text)
     && /\b(?:the|this|official)\s+website\b|\bwebsite\s+(?:updates?|changes?)\b|^\s*website[?.!]*\s*$/iu.test(text);
   return isNextSeminarQuestion(text)
+    || isDatedTalkQuestion(text)
     || namedSpeaker
     || seminarWebsite
     || /[’']s\s+(?:talk|lecture)\b/iu.test(text)
-    || /\b(?:tps|seminars?|schedules?|speakers?|speaking|venues?|organizers?|participants?|campus|komaba|hiyoshi|waseda|locations?|directions|access|workshops?|talks|lectures)\b|\b(?:the|this|that|next|past|previous|whose|which)\s+(?:talk|lecture)\b|セミナー|講演|講師|先生|登壇|参加者|会場|幹事|キャンパス|アクセス|場所|行き方|日時|予定|日程|公式サイト|最寄り駅|tokyo-probability-seminar23/iu.test(text);
+    || /\b(?:tps|seminars?|schedules?|calendars?|timetables?|speakers?|speaking|venues?|organizers?|participants?|campus|komaba|hiyoshi|waseda|locations?|directions|access|workshops?|talks|lectures)\b|\b(?:the|this|that|next|past|previous|whose|which)\s+(?:talk|lecture)\b|セミナー|講演|講師|先生|登壇|参加者|会場|幹事|キャンパス|アクセス|場所|行き方|日時|予定|日程|スケジュール|カレンダー|公式サイト|最寄り駅|tokyo-probability-seminar23/iu.test(text);
 }
 
 const OBJECT_WORDS = new Set((

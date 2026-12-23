@@ -53,3 +53,19 @@ test("an unannounced upcoming abstract remains missing", () => {
   assert.equal(result.items[0].abstractMissing, true);
   assert.equal(result.items[0].abstract, "");
 });
+
+test("ordinary words are not mistaken for short speaker names", () => {
+  const talk = (speaker, day) => ({
+    year: 2025, month: 6, day, dateLabel: `2025年6月${day}日`, talks: [{ speaker, title: "Title", abstract: "An abstract about particles." }],
+  });
+  const people = buildIndex([talk("Jimmy He", 2), talk("Mo Dick Wong (Durham)", 9), talk("Freddy Delbaen氏 (professor at ETH)", 16)]);
+  for (const question of ["What were the seminars last month about?", "What did he say about the month?"]) {
+    assert.equal(retrieveAbstracts(question, people).kind, "search", question);
+  }
+  for (const [question, speaker] of [["Summarize Jimmy He's talk", /Jimmy He/u], ["delbaen's abstract", /Delbaen/u], ["Mo Dick Wongさんの要旨", /Wong/u]]) {
+    const { kind, items } = retrieveAbstracts(question, people);
+    assert.equal(kind, "lookup", question);
+    assert.equal(items.length, 1, question);
+    assert.match(items[0].speaker, speaker);
+  }
+});
