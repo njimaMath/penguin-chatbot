@@ -73,6 +73,30 @@ export function extractWebSources(annotations) {
   return sources;
 }
 
+const ASKS_FOR_LINKS = /\b(?:links?|urls?|sources?|references?|citations?|papers?|preprints?|arxiv|books?|textbooks?|web\s?(?:sites?|pages?)|homepages?)\b|リンク|出典|文献|論文|教科書|参考書|サイト|ホームページ/iu;
+const DOMAIN = /^(?:https?:\/\/)?(?:[\w-]+\.)+[a-z]{2,}(?:\/\S*)?$/iu;
+const CITATION = "\u0000";
+
+// Replies show no sources unless the user asks for them. The search prompt still requests
+// citations, because an answer without citation data is rejected as unverified.
+export function removeCitations(reply, message, { webSearchUsed = false } = {}) {
+  if (ASKS_FOR_LINKS.test(String(message ?? "").normalize("NFKC"))) return reply;
+  let text = String(reply ?? "");
+  if (webSearchUsed) {
+    text = text
+      .replace(/(\b(?:according to|from|on|at|by|in)\s+)?\[([^\]\n]*)\]\(https?:\/\/[^\s)]+\)/giu,
+        (_match, lead = "", label) => (lead || !DOMAIN.test(label.trim()) ? lead + label : CITATION))
+      .replace(/https?:\/\/[^\s、。，）)\]]*[^\s、。，）)\].,;:!?]/gu, CITATION);
+  }
+  text = text
+    .replace(/(?:^|\n)[ \t]*(?:sources?|references?|出典|参考文献|参考)[ \t]*[:：][\s\S]*$/iu, "")
+    .replace(/\s*[（(][\s,;、，]*\0[\s\0,;、，]*[)）]/gu, "")
+    .replace(/([.。!?！？]?)[ \t]*(?:\b(?:see|sources?)\b|出典|参照)?[ \t]*[:：]?[ \t]*\0(?:[\s,;、，]*\0)*([.。]?)/giu,
+      (_match, before, after) => before || after)
+    .trim();
+  return text || reply;
+}
+
 // One pre-inference search is predictable in cost and cannot be skipped by the model.
 export function webSearchPlugin() {
   return {

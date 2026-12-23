@@ -14,10 +14,11 @@ import {
 import { buildIndex, retrieveAbstracts, needsAbstractRetrieval } from "./seminars/abstract-search.js";
 import { callOpenRouterWithSources, getOpenRouterModel, REASONING_EFFORT } from "./services/openrouter.js";
 import { createScheduleStore } from "./seminars/store.js";
+import { describeTalk, loadTalkNotes } from "./seminars/talk-notes.js";
 import { isNextSeminarQuestion } from "./seminars/intent.js";
 import { buildChatSystemPrompt } from "./chat/policy.js";
 import { detectReplyLanguage, getTokyoNowParts, buildCurrentDateTimeReply, buildNextSeminarReply } from "./chat/reply-language.js";
-import { shouldSearchWeb, MAX_WEB_RESULTS } from "./chat/web-search.js";
+import { removeCitations, shouldSearchWeb, MAX_WEB_RESULTS } from "./chat/web-search.js";
 import { limitReplyWords, MAX_REPLY_WORDS } from "./chat/reply-limit.js";
 import { sanitizeConversationHistory, buildConversationRoutingContext, MAX_HISTORY_MESSAGE_CHARACTERS } from "./chat/conversation-history.js";
 
@@ -161,7 +162,13 @@ app.post("/chat", async (req, res) => {
 
   // 3) それ以外 → コンパクトメモ + (必要時)要旨 を渡して LLM
   try {
-    const memo = useSeminarContext ? buildCompactMemo(seminars, now, freshnessMeta(now)) : "";
+    let memo = "";
+    if (useSeminarContext) {
+      const notes = loadTalkNotes();
+      memo = buildCompactMemo(seminars, now, {
+        ...freshnessMeta(now), describeTalk: (seminar, talk) => describeTalk(notes, seminar, talk, language),
+      });
+    }
 
     let abstractField;
     let abstractsText = "";
@@ -186,7 +193,7 @@ app.post("/chat", async (req, res) => {
     const systemPrompt = buildChatSystemPrompt({ language, memo, sourceUrl: useSeminarContext ? sourceUrl : "", abstractsText, siteInfo: useSeminarContext ? siteInfo : "", webSearch, currentDate });
     const result = await callOpenRouterWithSources(systemPrompt, webSearch ? lookupMessage : userMessage, { webSearch, history });
     const payload = {
-      reply: result.reply,
+      reply: removeCitations(result.reply, userMessage, { webSearchUsed: result.webSearchUsed }),
       sources: [...sources, ...result.sources],
       checkedAt: result.webSearchUsed ? new Date().toISOString() : useSeminarContext ? checkedAt : null,
       webSearchUsed: result.webSearchUsed,

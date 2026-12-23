@@ -84,7 +84,6 @@ body {
 .message.bot details{margin-top:6px; font-size:0.92em;}
 .message.bot summary{cursor:pointer; color:#0a5cbf;}
 .abstract-original{margin-top:4px; color:#333; white-space:pre-wrap; line-height:1.5;}
-.source-note{margin-top:6px; font-size:0.85em; color:#4d6174;}
 .chat-actions{display:flex; justify-content:flex-end; margin-bottom:4px;}
 #new-chat-btn{border:0; background:transparent; color:#4d6174; font-size:12px; padding:2px 0; cursor:pointer;}
 #new-chat-btn:disabled{opacity:0.5; cursor:default;}
@@ -179,6 +178,7 @@ function persistConversation(){
 
 function conversationHistory(turns = conversation){
     return turns.map(turn=>{
+        // Sources are not displayed, but the model needs them if the user asks for a link.
         const citations = (turn.sources || []).map(source=>`${source.title}: ${source.url}`).join("\n");
         return { role: turn.role, content: turn.content + (citations ? `\nSources:\n${citations}` : "") };
     });
@@ -189,11 +189,11 @@ function rememberMessage(role, content, metadata = {}){
     if(!entry) return;
     conversation.push(entry);
     persistConversation();
-    return appendMessage(role === "assistant" ? "bot" : "user", content, entry.abstract, entry.sources, entry.checkedAt, entry.language || replyLanguage(content));
+    return appendMessage(role === "assistant" ? "bot" : "user", content, entry.abstract, entry.language || replyLanguage(content));
 }
 
 function restoreConversation(){
-    for(const turn of conversation) appendMessage(turn.role === "assistant" ? "bot" : "user", turn.content, turn.abstract, turn.sources, turn.checkedAt, turn.language || replyLanguage(turn.content));
+    for(const turn of conversation) appendMessage(turn.role === "assistant" ? "bot" : "user", turn.content, turn.abstract, turn.language || replyLanguage(turn.content));
 }
 
 function clearConversation(){
@@ -304,7 +304,7 @@ function appendLinkedText(parent, text){
     }
 }
 
-function appendMessage(role, text, abstracts, sources, checkedAt, language = "ja"){
+function appendMessage(role, text, abstracts, language = "ja"){
     const div = document.createElement('div');
     div.className = `message ${role}`;
     if(role === "user"){
@@ -323,30 +323,6 @@ function appendMessage(role, text, abstracts, sources, checkedAt, language = "ja
                 d.appendChild(s); d.appendChild(body);
                 div.appendChild(d);
             }
-        }
-        if(Array.isArray(sources) && sources.length){
-            const note = document.createElement("div");
-            note.className = "source-note";
-            note.appendChild(document.createTextNode(language === "en" ? "Source: " : "出典: "));
-            for(const source of sources){
-                try{
-                    const url = new URL(source.url);
-                    if(!["http:", "https:"].includes(url.protocol) || url.username || url.password) continue;
-                    const link = document.createElement("a");
-                    link.href = url.href;
-                    link.textContent = source.title || (language === "en" ? "Official website" : "公式サイト");
-                    link.target = "_blank";
-                    link.rel = "noopener noreferrer";
-                    if(note.childNodes.length > 1) note.appendChild(document.createTextNode(" · "));
-                    note.appendChild(link);
-                }catch(_){ /* ignore invalid source links */ }
-            }
-            const checked = new Date(checkedAt || "");
-            if(Number.isFinite(checked.getTime())){
-                const label = language === "en" ? "Data checked" : "データ確認";
-                note.appendChild(document.createTextNode(` · ${label}: ${checked.toLocaleString(language === "en" ? "en-GB" : "ja-JP", { timeZone: "Asia/Tokyo" })} JST`));
-            }
-            div.appendChild(note);
         }
     }
     chat.appendChild(div);

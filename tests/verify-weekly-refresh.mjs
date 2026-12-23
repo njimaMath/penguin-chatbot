@@ -86,6 +86,9 @@ test("a weekly refresh updates current talks and retains an unavailable, unlinke
   assert.equal(freshness.futureCount, 1);
   assert.equal(freshness.latestFutureDate, "2026年12月7日（月）");
   assert.ok(Number.isFinite(Date.parse(freshness.scrapedAtJST)));
+  const talks = fs.readFileSync(path.join(outputDir, "talks.md"), "utf8");
+  assert.match(talks, /## Upcoming talks[^#]*#### 2026年12月7日（月）[^\n]*\| Updated Speaker/u);
+  assert.doesNotMatch(talks, /Removed Speaker/u);
 });
 
 test("an unavailable current page preserves both saved files", async (t) => {

@@ -27,9 +27,19 @@ function mentionsKnownSpeaker(text, index) {
   });
 }
 
+// Questions about who spoke, or what a speaker presented, are answered from the talk records.
+function asksAboutRecordedTalks(text, index) {
+  return /\b(?:gave|give|given|gives|giving)\s+(?:a|an|any)\s+(?:\w+\s+)?(?:talk|lecture)\b/iu.test(text)
+    || /\b(?:who|anyone|anybody|someone)\b[^?.!]*\b(?:talked|spoken?|spoke|lectured|presented\s+(?:on|about))\b/iu.test(text)
+    || /\bwhat\s+(?:did|will|does|is|was)\s+(?!(?:you|we|i|it|this|that)\b)[^?.!]{2,60}?\s+(?:talk(?:ing)?|speak(?:ing)?|lectur(?:e|ing)|present(?:ing)?)\b/iu.test(text)
+    || /(?:話した|話す|発表した|発表する)(?:人|方|研究者)|(?:さん|氏|先生|教授)(?:は|が|って)?[^。？?]*(?:話した|話す|話して|発表)|発表(?:は|が)(?:あった|ある|あります)/u.test(text)
+    || (/\b(?:talk(?:ed|ing)?|spoke|speak|present(?:ed|ing)?)\b|話した|話す|発表/iu.test(text) && mentionsKnownSpeaker(text, index));
+}
+
 export function needsSeminarContext(message, index) {
   const { text, current } = requestText(message);
   if (outsidePeopleScope(current)) return false;
+  if (asksAboutRecordedTalks(current, index)) return true;
   const namedSpeaker = /\b(?:when|where|who|speaking|presenting)\b|いつ|どこ|誰|登壇/iu.test(text)
     && mentionsKnownSpeaker(text, index);
   const seminarWebsite = !hasNamedProfileRequest(text)

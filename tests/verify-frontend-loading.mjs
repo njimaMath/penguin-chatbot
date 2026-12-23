@@ -337,18 +337,13 @@ test("MathJax load errors and timeouts preserve text and allow a later retry", a
   }
 });
 
-test("external paper citations remain clickable without loading math or injecting markup", () => {
+test("links a visitor asked for remain clickable without loading math or injecting markup", () => {
   const page = browser();
-  const message = page.context.appendMessage("bot", "Here is a verified reference.", undefined, [
-    { title: "A mathematical paper", url: "https://arxiv.org/abs/2601.01234" },
-    { title: "<script>unsafe()</script>", url: "https://example.org/paper" },
-    { title: "Bad", url: "javascript:alert(1)" },
-  ], "2026-11-16T01:00:00Z", "en");
+  const message = page.context.appendMessage("bot", "Here: https://arxiv.org/abs/2601.01234 <script>unsafe()</script> javascript:alert(1)", undefined, "en");
   const links = descendants(message).filter((element) => element.tagName === "A");
-  assert.equal(links.length, 2);
+  assert.equal(links.length, 1);
   assert.equal(links[0].href, "https://arxiv.org/abs/2601.01234");
-  assert.equal(links[0].textContent, "A mathematical paper");
-  assert.equal(links[1].textContent, "<script>unsafe()</script>");
+  assert.equal(descendants(message).filter((element) => element.tagName === "SCRIPT").length, 0);
   for (const link of links) {
     assert.equal(link.target, "_blank");
     assert.ok(link.rel.includes("noopener") && link.rel.includes("noreferrer"));
@@ -365,6 +360,7 @@ test("each request includes completed earlier turns and source URLs but not its 
   const page = browser({ fetchImpl: async () => ({ ok: true, json: async () => replies.shift() }) });
   page.elements.get("user-input").value = "Tell me about this mathematical paper.";
   await page.context.handleSend();
+  assert.doesNotMatch(page.elements.get("chat").textContent, /Source|A mathematical paper|Data checked/u);
   const first = JSON.parse(page.requests[0].options.body);
   assert.deepEqual(first, { message: "Tell me about this mathematical paper.", history: [] });
   const saved = JSON.parse(page.storage.getItem(CONVERSATION_KEY));
@@ -385,7 +381,7 @@ test("each request includes completed earlier turns and source URLs but not its 
   assert.equal(JSON.parse(page.storage.getItem(CONVERSATION_KEY)).length, 4);
 });
 
-test("reload restores the current tab transcript and citation metadata without sharing it with another tab", async () => {
+test("reload restores the current tab transcript and undisplayed citation metadata without sharing it with another tab", async () => {
   const storage = sessionStorage({ [CONVERSATION_KEY]: JSON.stringify([
     { role: "user", content: "Which paper discusses this process?" },
     { role: "assistant", content: "This paper discusses it.", language: "en",
@@ -399,16 +395,15 @@ test("reload restores the current tab transcript and citation metadata without s
   assert.ok(chat.textContent.includes("This paper discusses it."));
   assert.ok(chat.textContent.includes("The original abstract describes the construction."));
   const links = descendants(chat).filter((element) => element.tagName === "A");
-  assert.equal(links.length, 1);
-  assert.equal(links[0].href, "https://arxiv.org/abs/2601.01234");
-  assert.equal(links[0].textContent, "The paper");
+  assert.equal(links.length, 0);
+  assert.doesNotMatch(chat.textContent, /Source|Data checked/u);
   assert.equal(restored.requests.length, 0);
   assert.equal(JSON.parse(storage.getItem(CONVERSATION_KEY)).length, 2);
   restored.elements.get("user-input").value = "Explain that result.";
   await restored.context.handleSend();
   const followup = JSON.parse(restored.requests[0].options.body);
   assert.equal(followup.history.length, 2);
-  assert.ok(followup.history[1].content.includes(links[0].href));
+  assert.ok(followup.history[1].content.includes("https://arxiv.org/abs/2601.01234"));
 
   const separate = browser();
   assert.equal(separate.elements.get("chat").textContent, "");

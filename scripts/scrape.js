@@ -5,6 +5,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { parseSeminarSchedule } from '../src/seminars/schedule.js';
 import { extractSections, getCurrentScheduleUrl } from '../src/seminars/source.js';
+import { TALKS_FILENAME, formatTalkNotes, parseTalkNotes } from '../src/seminars/talk-notes.js';
 import { DATA_DIR } from '../src/paths.js';
 
 // 壊れた/空のデータで data.txt を上書きしないためのサニティチェック
@@ -60,14 +61,15 @@ function savedPages(text) {
   return pages;
 }
 
-function saveSnapshot(outputDir, text, freshness) {
+function saveSnapshot(outputDir, text, talks, freshness) {
   const files = [
     [path.join(outputDir, 'data.txt'), text],
+    [path.join(outputDir, TALKS_FILENAME), talks],
     [path.join(outputDir, 'freshness.json'), JSON.stringify(freshness, null, 2)],
   ];
   const temporary = files.map(([filename]) => `${filename}.${process.pid}.tmp`);
   try {
-    // Prepare both files before replacing either; freshness is replaced last.
+    // Prepare every file before replacing any; freshness is replaced last.
     files.forEach(([, content], index) => fs.writeFileSync(temporary[index], content));
     files.forEach(([filename], index) => fs.renameSync(temporary[index], filename));
   } finally {
@@ -221,10 +223,14 @@ export async function scrape({ now = new Date(), outputDir = DATA_DIR, fetchPage
     futureCount: future.length,
     latestFutureDate: future[0]?.dateLabel ?? null,
   };
+  // Keep the existing summaries and refresh everything else from the official site.
+  const talksPath = path.join(outputDir, TALKS_FILENAME);
+  const notes = parseTalkNotes(fs.existsSync(talksPath) ? fs.readFileSync(talksPath, 'utf-8') : '');
+  const talks = formatTalkNotes(seminars, notes, { now, sourceUrl: ROOT_URL });
   fs.mkdirSync(outputDir, { recursive: true });
-  saveSnapshot(outputDir, text, freshness);
+  saveSnapshot(outputDir, text, talks, freshness);
 
-  console.log('✅ セミナー情報を data.txt に保存完了！');
+  console.log('✅ セミナー情報を data.txt と talks.md に保存完了！');
   console.log(`  セミナー ${seminars.length}件 / 今後の予定 ${future.length}件`);
   console.log('内容プレビュー:', text.substring(0, 200) + '...');
 

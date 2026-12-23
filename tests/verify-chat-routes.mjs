@@ -222,8 +222,12 @@ test("chat routes select current seminars and send localized math or seminar con
       assert.equal(afterTalk.language, "en");
       assert.equal(afterTalk.sources.length, 1);
       assert.match(missingFacts.abstractsText, /Raphaël Lefevere/u);
-      assert.ok(afterTalk.abstract.length >= 1);
-      assert.ok(afterTalk.abstract.some((entry) => entry.abstractMissing && entry.original === ""));
+      assert.equal(afterTalk.abstract.length, 2);
+
+      app.locals.testNow = "2026-01-20T00:00:00Z";
+      const untitled = await ask("What is the next seminar about?");
+      assert.match(sourceFacts(requests.at(-1).messages[0].content).abstractsText, /George Yin/u);
+      assert.ok(untitled.abstract.every((entry) => entry.abstractMissing && entry.original === ""));
 
       app.locals.testNow = "2026-11-16T01:00:00Z";
       const beforeTalk = await ask("What is the next seminar about?");
@@ -234,6 +238,21 @@ test("chat routes select current seminars and send localized math or seminar con
       assert.equal(beforeTalk.abstract[0].abstractMissing, false);
       assert.equal(beforeTalk.sources.length, 1);
       app.locals.testNow = "2026-11-16T09:00:00Z";
+    });
+
+    await t.test("questions about recorded talks send every talk summary in the reply language", async () => {
+      for (const [message, summary] of [
+        ["Who has talked about random matrices?", /要約:Expectations of products of traces of smooth functions of classical random matrices/u],
+        ["What did Nakajima talk about?", /要約:The KPZ equation describes randomly growing interfaces/u],
+        ["中島さんは何を話したの？", /要約:界面成長を記述する KPZ 方程式は/u],
+        ["過去にパーコレーションの講演をした人は？", /要約:Oriented percolation における定まった長さの路の数/u],
+      ]) {
+        const data = await ask(message);
+        assert.match(sourceFacts(requests.at(-1).messages[0].content).memo, summary, message);
+        assert.equal(data.sources[0].url, "https://sites.google.com/view/tokyo-probability-seminar23");
+      }
+      await ask("What is a martingale?");
+      assert.doesNotMatch(requests.at(-1).messages[0].content, /要約:/u);
     });
 
     await t.test("recent KPZ research and attribution use one low-cost search with safe paper sources", async () => {
@@ -254,6 +273,16 @@ test("chat routes select current seminars and send localized math or seminar con
         assert.deepEqual(data.sources, [{ url: "https://arxiv.org/abs/2610.31614", title: "The Critical 2D KPZ Process" }]);
         assert.ok(data.checkedAt);
       }
+    });
+
+    await t.test("web answers omit citations unless the visitor asks for a link", async () => {
+      forcedReply = "It was constructed recently ([arxiv.org](https://arxiv.org/abs/2610.31614)).\n\nSources: https://arxiv.org/abs/2610.31614";
+      const plain = await ask("who constructed critical kpz process");
+      assert.equal(plain.webSearchUsed, true);
+      assert.equal(plain.reply, "It was constructed recently.");
+      const requested = await ask("Find a paper on the critical 2D KPZ process");
+      assert.match(requested.reply, /https:\/\/arxiv\.org\/abs\/2610\.31614/u);
+      forcedReply = null;
     });
 
     await t.test("missing research citations give truthful localized fallback without another paid call", async () => {

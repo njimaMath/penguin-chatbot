@@ -67,7 +67,10 @@ test("memo preserves explicit rooms and keeps ended talks out of upcoming sectio
 });
 
 test("current first occurrence wins over richer stale archive duplicates", () => {
-  const staleArchive = `2026年11月16日（月）
+  const staleArchive = `【ホームページ - 過去のセミナー】
+URL: https://sites.google.com/view/tokyo-probability-seminar23/archive
+
+2026年11月16日（月）
 場所：東京大学大学院数理科学研究科（駒場）１２６号室
 講師：Old Speaker 氏
 時間：14:00 - 15:30
@@ -84,6 +87,35 @@ Abstract: This cancelled talk must not return.
   assert.equal(current.talks[0].speaker, "Federica Iacovissi");
   assert.equal(current.talks[0].title, "");
   assert.match(current.venue, /002号室/u);
+});
+
+test("irregular entries keep every speaker, venue and time", () => {
+  const seminars = parseSeminarSchedule(`今後の予定
+2024年6月17日（月）15:40 -16:40講師：First Speaker 氏 場所：駒場126号室題目 : First アブストラクト: First abstract.
+2024年6月17日（月）16:50 -17:50講師：Second Speaker 氏場所：駒場126号室題目 : Second アブストラクト: Second abstract.
+2024年4月22、24日（月、水）講師： Lecturer 氏https://example.org/news場所：早稲田大学 日時: ４月２２日 (月) 16:00-18:00 Title : Lectures Abstract: Two days.
+2025年4月21日（月）講師 蛯名 真久 氏時間: 16:00 - 17:30 場所：駒場126号室タイトル Local limitsアブストラクト A method.
+2022年5月30日（月）＠Zoom熊谷隆 氏（早稲田大学） 題目：ポテンシャル論概要：飛躍型過程。
+2022年6月6日（月）＠Zoom16:45～17:30講師： A 氏題目：One概要：First.17:30～18:15講師：B 氏題目：Two概要：Second.
+2023年5月22日（月）講師：C氏 (立命館大学)講演形式：対面 (慶應義塾大学日吉キャンパス D310教室)題目 : Three 概要: Third.
+2025年11月26日（水）合同セミナー場所：Waseda University.プログラム：13:10-13:40: D (Waseda U.) 13:50-14:20: E (Bielefeld)(Break)15:30-16:00: F (U. of Tokyo)18:00- : Dinner
+2019年4月22日（月）講師：G 氏題目：Four概要：Last on the page.
+
+【ホームページ - 2022年度】
+URL: https://sites.google.com/view/tokyo-probability-seminar23/2022
+`);
+  const on = (year, month) => seminars.filter((seminar) => seminar.year === year && seminar.month === month);
+  assert.deepEqual(on(2024, 6)[0].talks.map((talk) => [talk.speaker, talk.timeText]), [["First Speaker", "15:40 - 16:40"], ["Second Speaker", "16:50 - 17:50"]]);
+  assert.equal(on(2024, 4)[0].dateLabel, "2024年4月22、24日（月、水）");
+  assert.equal(on(2024, 4)[0].talks[0].speaker, "Lecturer");
+  assert.deepEqual([on(2025, 4)[0].talks[0].speaker, on(2025, 4)[0].talks[0].title], ["蛯名 真久", "Local limits"]);
+  assert.equal(on(2022, 5)[0].talks[0].speaker, "熊谷隆 氏（早稲田大学）");
+  assert.equal(on(2022, 5)[0].venue, "オンライン（Zoom）");
+  assert.deepEqual(on(2022, 6)[0].talks.map((talk) => [talk.timeText, talk.abstract]), [["16:45 - 17:30", "First."], ["17:30 - 18:15", "Second."]]);
+  assert.equal(on(2023, 5)[0].venue, "慶應義塾大学日吉キャンパス D310教室");
+  assert.deepEqual(on(2025, 11)[0].talks.map((talk) => talk.speaker), ["D (Waseda U.)", "E (Bielefeld)", "F (U. of Tokyo)"]);
+  assert.equal(on(2019, 4)[0].talks[0].abstract, "Last on the page.");
+  assert.equal(on(2019, 4)[0].venueListed, false);
 });
 
 test("date parsing accepts fullwidth digits and rejects impossible calendar dates", () => {

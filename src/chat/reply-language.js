@@ -1,3 +1,5 @@
+import { shortenVenue } from "../seminars/schedule.js";
+
 const TOKYO_TIME_ZONE = "Asia/Tokyo";
 const OFFICIAL_URL = "https://sites.google.com/view/tokyo-probability-seminar23";
 
@@ -104,6 +106,11 @@ function venueText(venue, language) {
   return `University of Tokyo, Komaba Campus${room ? `, Room ${room}` : ""}`;
 }
 
+// Naming several talks must fit the reply limit, so the long Komaba address is shortened.
+function compactVenue(venue) {
+  return /駒場|数理科学研究科/u.test(venue ?? "") ? shortenVenue(venue) : venueText(venue, "ja");
+}
+
 export function buildNextSeminarReply(seminar, {
   language = "ja", dataAsOf, isStale = false, sourceUrl = OFFICIAL_URL,
 } = {}) {
@@ -141,10 +148,10 @@ export function buildNextSeminarReply(seminar, {
         const speaker = talk.speaker ? `${talk.speaker}さん` : "講師未掲載";
         const time = talk.timeText || "時間未掲載";
         const title = talk.title ? `タイトルは「${talk.title}」だよ。` : "タイトルはまだ未掲載なの。";
-        const location = differentVenues ? `会場は${venueText(talk.venue || seminar.venue, language)}で、` : "";
+        const location = differentVenues ? `会場は${compactVenue(talk.venue || seminar.venue)}で、` : "";
         return `${time}、${location}${speaker}の講演があるの。${title}`;
       });
-      answer = `次のセミナーは${date}、${differentVenues ? "" : `会場は${venue}で`}ダブルヘッダーだよ。${descriptions.join("")}`;
+      answer = `次のセミナーは${date}、${differentVenues ? "" : `会場は${compactVenue(seminar.venue)}で`}ダブルヘッダーだよ。${descriptions.join("")}`;
     }
   } else {
     const talk = talks[0] || {};

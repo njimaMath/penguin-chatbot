@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { shouldSearchWeb, extractWebSources } from "../src/chat/web-search.js";
+import { shouldSearchWeb, extractWebSources, removeCitations } from "../src/chat/web-search.js";
 
 test("research questions search for recent mathematical advances and attribution", () => {
   for (const question of [
@@ -178,5 +178,24 @@ test("malformed, executable and credential-bearing citation URLs are rejected", 
 test("missing or non-array annotations yield no sources", () => {
   for (const annotations of [undefined, null, "[]", {}, { length: 1 }]) {
     assert.deepEqual(extractWebSources(annotations), []);
+  }
+});
+
+test("citations are removed cleanly while formulas, names and other text stay", () => {
+  const url = "https://arxiv.org/abs/2601.01234";
+  for (const [reply, expected] of [
+    [`The limit exists [arxiv.org](${url}).`, "The limit exists."],
+    [`The limit exists ([arxiv.org](${url}), [example.org](https://example.org/a)). It is random.`, "The limit exists. It is random."],
+    [`According to [arxiv.org](${url}), it is random.`, "According to arxiv.org, it is random."],
+    [`[Caravenna, Sun and Zygouras](${url}) constructed it.`, "Caravenna, Sun and Zygouras constructed it."],
+    [`極限は存在するよ（${url}）。`, "極限は存在するよ。"],
+    [`It holds for $f(x) \\in [0,1]$ and $g()$. See ${url}.`, "It holds for $f(x) \\in [0,1]$ and $g()$."],
+    [`It is random.\n\nReferences:\n- [A paper](${url})`, "It is random."],
+  ]) assert.equal(removeCitations(reply, "Who constructed it?", { webSearchUsed: true }), expected);
+  const list = "It is random.\nSources: Tokyo Probability Seminar";
+  assert.equal(removeCitations(list, "Is it random?"), "It is random.");
+  assert.equal(removeCitations("Register at https://example.org/form.", "How do I register?"), "Register at https://example.org/form.");
+  for (const question of ["Give me the link", "What is the source?", "論文を教えて", "出典は？"]) {
+    assert.equal(removeCitations(`See ${url}.`, question, { webSearchUsed: true }), `See ${url}.`, question);
   }
 });

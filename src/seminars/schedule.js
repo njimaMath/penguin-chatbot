@@ -11,7 +11,7 @@ const DEFAULT_TIME_RANGE = "16:00 - 17:30";
 const DEFAULT_VENUE_SHORT = "東京大学大学院数理科学研究科 数理科学研究科棟（駒場）126号室";
 
 // 抽出フィールドの境界に使う全ラベル(全角/半角コロンは事前に統一)
-const FIELD_LABELS = ["場所", "講師", "時間", "日時", "Title", "題目", "タイトル", "Abstract", "概要", "アブストラクト"];
+const FIELD_LABELS = ["場所", "講師", "時間", "日時", "Title", "題目", "タイトル", "Abstract", "概要", "アブストラクト", "講演形式", "参考資料"];
 const STOP_LOOKAHEAD = `(?=(?:${FIELD_LABELS.join("|")})\\s*:|$)`;
 
 export function normalizeText(value) {
@@ -79,8 +79,34 @@ function cleanVenue(raw) {
   return v;
 }
 
+const ONLINE_VENUE = "オンライン（Zoom）";
+const CLOCK_RANGE = "\\d{1,2}:\\d{2}\\s*[-–~〜～]\\s*\\d{1,2}:\\d{2}";
+
+// Some pages omit the 講師 label or its colon. Restore it so that the speaker is not lost.
+function restoreLabels(body) {
+  if (/講師\s*:/u.test(body)) return body;
+  if (/^\s*講師\s/u.test(body)) {
+    return body.replace(/(^\s*講師|\s*タイトル|\s*アブストラクト)\s+(?!:)/gu, "$1: ");
+  }
+  return body.replace(/^(\s*(?:[@＠]\s*Zoom)?\s*)([^:]{2,60}?\s*氏(?:\s*[（(][^）)]*[）)])?)(?=\s*(?:題目|タイトル|Title)\s*:)/iu, "$1講師: $2 ");
+}
+
+// A joint workshop lists "13:10-13:40: Name (Affiliation)" instead of speaker fields.
+function parseProgram(body, venue) {
+  const marker = body.search(/プログラム\s*:/u);
+  if (marker < 0 || /講師\s*:/u.test(body)) return [];
+  const title = normalizeText(body.slice(0, body.search(new RegExp(`(?:${FIELD_LABELS.join("|")}|プログラム)\\s*:`, "u"))));
+  const entries = body.slice(marker).matchAll(new RegExp(`(${CLOCK_RANGE})\\s*:\\s*([^:]+?)(?=\\s*(?:\\(Break\\)|\\d{1,2}:\\d{2}|$))`, "gu"));
+  return [...entries].map(([, time, speaker]) => {
+    const timeRange = parseTimeRange(time);
+    return { speaker: normalizeText(speaker), title, abstract: "", venue, timeText: timeRange.display, timeRange, timeListed: true };
+  });
+}
+
 // 1ブロック本文から talks[](1件 or ダブルヘッダーで複数)を作る
 function parseTalks(body, sharedVenue) {
+  const program = parseProgram(body, sharedVenue);
+  if (program.length) return program;
   const speakerLabel = /(?:講師)\s*:/gu;
   const indices = [];
   let m;
@@ -89,7 +115,7 @@ function parseTalks(body, sharedVenue) {
   // 講師ラベルが0/1個 → 単一講演として扱う
   const segments = [];
   if (indices.length <= 1) {
-    segments.push({ text: body, venue: sharedVenue });
+    segments.push({ text: body, venue: sharedVenue, before: body.slice(0, indices[0] ?? 0) });
   } else {
     // A new venue just before the next speaker belongs to that speaker.
     const head = body.slice(0, indices[0]);
@@ -101,22 +127,24 @@ function parseTalks(body, sharedVenue) {
       const venue = venueMarker
         ? cleanVenue(extractField(preceding.slice(venueMarker.index), "場所")) || sharedVenue
         : sharedVenue;
-      segments.push({ text: head + body.slice(start, end), venue });
+      segments.push({ text: head + body.slice(start, end), venue, before: preceding });
     }
   }
 
-  return segments.map(({ text: seg, venue }) => {
-    const speaker = extractField(seg, "講師").replace(/\s*(氏|先生|教授)\s*$/u, "").trim();
-    const timeText = extractField(seg, "時間|日時") || DEFAULT_TIME_RANGE;
+  return segments.map(({ text: seg, venue, before }) => {
+    const speaker = extractField(seg, "講師").replace(/https?:\/\/\S+/gu, "").replace(/\s*(氏|先生|教授)\s*$/u, "").trim();
+    // A bare time range just before the speaker label belongs to that speaker.
+    const listedTime = extractField(seg, "時間|日時") || before.match(new RegExp(`(${CLOCK_RANGE})\\s*$`, "u"))?.[1] || "";
+    const timeText = listedTime || DEFAULT_TIME_RANGE;
     const title = extractField(seg, "Title|題目|タイトル");
-    const abstract = extractField(seg, "Abstract|概要|アブストラクト");
+    const abstract = extractField(seg, "Abstract|概要|アブストラクト").replace(new RegExp(`\\s*${CLOCK_RANGE}$`, "u"), "");
     const timeRange = parseTimeRange(timeText);
-    return { speaker, title, abstract, venue, timeText: timeRange.display, timeRange };
+    return { speaker, title, abstract, venue, timeText: timeRange.display, timeRange, timeListed: Boolean(listedTime) };
   });
 }
 
 // 会場の冗長な正式名称を短い正準表記に(情報は保持しつつトークンを圧縮)
-function shortenVenue(v) {
+export function shortenVenue(v) {
   if (!v) return "未掲載";
   if (/(駒場|数理科学研究科)/u.test(v)) {
     const room = v.match(/\d+号室/u)?.[0] || "";
@@ -138,6 +166,9 @@ function trimTrailingNoise(block) {
     const i = block.indexOf(s);
     if (i !== -1 && i < end) end = i;
   }
+  // The next scraped page's header is not part of the last talk on this page.
+  const nextPage = block.search(/【[^】\n]+】\s*URL\s*:/u);
+  if (nextPage !== -1 && nextPage < end) end = nextPage;
   return block.slice(0, end).trim();
 }
 
@@ -151,10 +182,12 @@ export function parseSeminarSchedule(rawText) {
   const digit = "[0-9０-９]";
   const yearDigits = `${digit}(?:\\s*${digit}){3}`;
   const dateDigits = `${digit}(?:\\s*${digit})?`;
-  const markerPattern = new RegExp(`(${yearDigits})\\s*年\\s*(${dateDigits}|\\*+)\\s*月\\s*(${dateDigits}|\\*+)\\s*日\\s*[（(]([^）)]+)[）)]`, "gu");
+  const markerPattern = new RegExp(`(${yearDigits})\\s*年\\s*(${dateDigits}|\\*+)\\s*月\\s*(${dateDigits}|\\*+)((?:\\s*[、,，・]\\s*${dateDigits})*)\\s*日\\s*[（(]([^）)]+)[）)]`, "gu");
   const markers = [...source.matchAll(markerPattern)];
 
+  const pageStarts = [...source.matchAll(/【[^】\n]+】\s*URL\s*:/gu)].map((match) => match.index);
   const byKey = new Map();
+  const pageOf = new Map();
   let tbdCount = 0;
 
   for (let i = 0; i < markers.length; i += 1) {
@@ -172,15 +205,19 @@ export function parseSeminarSchedule(rawText) {
     const year = dateNumber(dateMatch[1]);
     const month = dateNumber(dateMatch[2]);
     const day = dateNumber(dateMatch[3]);
-    const weekday = normalizeText(dateMatch[4]);
+    const laterDays = asciiDigits(dateMatch[4]).replace(/\s/gu, ""); // "22、24日" is one lecture series
+    const weekday = normalizeText(dateMatch[5]);
     const calendarDate = new Date(Date.UTC(year, month - 1, day));
     if (calendarDate.getUTCFullYear() !== year || calendarDate.getUTCMonth() !== month - 1 || calendarDate.getUTCDate() !== day) {
       tbdCount += 1;
       continue;
     }
 
-    const body = rawBlock.slice(dateMatch[0].length);
-    const sharedVenue = cleanVenue(extractField(body, "場所")) || DEFAULT_VENUE_SHORT;
+    const body = restoreLabels(rawBlock.slice(dateMatch[0].length));
+    const listedVenue = cleanVenue(extractField(body, "場所"))
+      || (/^\s*[@＠]\s*Zoom/iu.test(body) ? ONLINE_VENUE : "")
+      || cleanVenue(extractField(body, "講演形式").match(/[（(](.+)[）)]/u)?.[1]);
+    const sharedVenue = listedVenue || DEFAULT_VENUE_SHORT;
     const talks = parseTalks(body, sharedVenue).map((t) => ({
       ...t,
       startTimestamp: toTokyoTimestamp(year, month, day, t.timeRange.start.hour, t.timeRange.start.minute),
@@ -189,8 +226,9 @@ export function parseSeminarSchedule(rawText) {
 
     const record = {
       year, month, day, weekday,
-      dateLabel: `${year}年${month}月${day}日（${weekday}）`,
+      dateLabel: `${year}年${month}月${day}${laterDays}日（${weekday}）`,
       venue: talks[0]?.venue || sharedVenue,
+      venueListed: Boolean(listedVenue),
       talks,
       isDoubleHeader: talks.length > 1,
       startTimestamp: toTokyoTimestamp(year, month, day, talks[0]?.timeRange.start.hour ?? 16, talks[0]?.timeRange.start.minute ?? 0),
@@ -200,7 +238,21 @@ export function parseSeminarSchedule(rawText) {
     // Current/root pages are scraped first. Older archives must not overwrite
     // corrections to the room, speaker or cancelled talks with richer old text.
     const key = `${year}-${month}-${day}`;
-    if (!byKey.has(key)) byKey.set(key, record);
+    const page = pageStarts.filter((start) => start <= startIndex).length;
+    const existing = byKey.get(key);
+    if (!existing) {
+      byKey.set(key, record);
+      pageOf.set(key, page);
+    } else if (pageOf.get(key) === page) {
+      // One page may list two talks on the same day as separate entries.
+      const added = talks.filter((talk) => talk.speaker && !existing.talks.some((known) => known.speaker === talk.speaker));
+      if (!added.length || !existing.talks.every((talk) => talk.speaker)) continue;
+      existing.talks = [...existing.talks, ...added].sort((a, b) => a.startTimestamp - b.startTimestamp);
+      existing.isDoubleHeader = true;
+      existing.venue = existing.talks[0].venue;
+      existing.startTimestamp = existing.talks[0].startTimestamp;
+      existing.endTimestamp = Math.max(...existing.talks.map((talk) => talk.endTimestamp));
+    }
   }
 
   const seminars = [...byKey.values()].sort((a, b) => a.startTimestamp - b.startTimestamp);
@@ -223,19 +275,23 @@ function fmtTokyo(now) {
   return `${Number(v.year)}年${Number(v.month)}月${Number(v.day)}日（${v.weekday}）${v.hour}:${v.minute}`;
 }
 
-// 1セミナーの1行表現(要旨は載せない)
-function memoLine(s) {
+// 1セミナーの1行表現(要旨は載せない。describeTalk があれば短い要約を添える)
+function memoLine(s, describeTalk) {
+  const summary = (talk) => {
+    const text = describeTalk?.(s, talk);
+    return text ? ` ｜要約:${text}` : "";
+  };
   const venue = shortenVenue(s.venue);
   if (s.isDoubleHeader) {
     const differentVenues = s.talks.some((t) => t.venue && t.venue !== s.venue);
     const head = `- ${s.dateLabel} ダブルヘッダー${differentVenues ? "（講演ごとに会場が異なります）" : ` 会場:${venue}`}`;
     const subs = s.talks.map(
-      (t) => `    ・${t.timeText} 講師:${t.speaker || "未掲載"}${differentVenues ? ` 会場:${shortenVenue(t.venue || s.venue)}` : ""} ｜タイトル:${t.title || "未掲載"}`
+      (t) => `    ・${t.timeText} 講師:${t.speaker || "未掲載"}${differentVenues ? ` 会場:${shortenVenue(t.venue || s.venue)}` : ""} ｜タイトル:${t.title || "未掲載"}${summary(t)}`
     );
     return [head, ...subs].join("\n");
   }
   const t = s.talks[0] ?? {};
-  return `- ${s.dateLabel} ${t.timeText || DEFAULT_TIME_RANGE} 講師:${t.speaker || "未掲載"} 会場:${venue} ｜タイトル:${t.title || "未掲載"}`;
+  return `- ${s.dateLabel} ${t.timeText || DEFAULT_TIME_RANGE} 講師:${t.speaker || "未掲載"} 会場:${venue} ｜タイトル:${t.title || "未掲載"}${summary(t)}`;
 }
 
 // LLM に渡す構造化メモ(full-rich)。要旨は含めない。
@@ -261,12 +317,12 @@ export function buildCompactMemo(seminars, now = new Date(), meta = {}) {
   }
 
   lines.push("【今後の予定】");
-  if (future.length) future.forEach((s) => lines.push(memoLine(s)));
+  if (future.length) future.forEach((s) => lines.push(memoLine(s, meta.describeTalk)));
   else lines.push("（現在、確定済みの今後の予定はありません）");
   if (seminars._tbdCount) lines.push(`（日程調整中の枠: ${seminars._tbdCount}件）`);
 
   lines.push("【過去のセミナー一覧（新しい順）】");
-  past.forEach((s) => lines.push(memoLine(s)));
+  past.forEach((s) => lines.push(memoLine(s, meta.describeTalk)));
 
   return lines.join("\n");
 }
